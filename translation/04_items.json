@@ -1,0 +1,6861 @@
+{
+  "items_04_14": [
+    {
+      "id": 0,
+      "name": {
+        "idx": 0,
+        "en": "Lesser Remedy",
+        "pt": "Remédio Menor"
+      },
+      "desc": {
+        "idx": 1,
+        "en": "Restores 30 HP to target.",
+        "pt": "Restaura 30 HP do alvo."
+      }
+    },
+    {
+      "id": 1,
+      "name": {
+        "idx": 2,
+        "en": "Remedy",
+        "pt": "Remédio"
+      },
+      "desc": {
+        "idx": 3,
+        "en": "Restores 100 HP to target.",
+        "pt": "Restaura 100 HP do alvo."
+      }
+    },
+    {
+      "id": 2,
+      "name": {
+        "idx": 4,
+        "en": "Greater Remedy",
+        "pt": "Remédio Maior"
+      },
+      "desc": {
+        "idx": 5,
+        "en": "Restores 300 HP to target.",
+        "pt": "Restaura 300 HP do alvo."
+      }
+    },
+    {
+      "id": 3,
+      "name": {
+        "idx": 6,
+        "en": "Water of Health",
+        "pt": "Água da Saúde"
+      },
+      "desc": {
+        "idx": 7,
+        "en": "Slightly restores party's HP.",
+        "pt": "Restaura pouco HP do grupo."
+      }
+    },
+    {
+      "id": 4,
+      "name": {
+        "idx": 8,
+        "en": "Water of Life",
+        "pt": "Água da Vida"
+      },
+      "desc": {
+        "idx": 9,
+        "en": "Moderately restores party's HP.",
+        "pt": "Restaura HP médio do grupo."
+      }
+    },
+    {
+      "id": 5,
+      "name": {
+        "idx": 10,
+        "en": "Water of Rebirth",
+        "pt": "Água do Renascer"
+      },
+      "desc": {
+        "idx": 11,
+        "en": "Greatly restores party's HP.",
+        "pt": "Restaura muito HP do grupo."
+      }
+    },
+    {
+      "id": 6,
+      "name": {
+        "idx": 12,
+        "en": "Lesser Tonic",
+        "pt": "Tônico Menor"
+      },
+      "desc": {
+        "idx": 13,
+        "en": "Restores 10 SP to target.",
+        "pt": "Restaura 10 SP do alvo."
+      }
+    },
+    {
+      "id": 7,
+      "name": {
+        "idx": 14,
+        "en": "Tonic",
+        "pt": "Tônico"
+      },
+      "desc": {
+        "idx": 15,
+        "en": "Restores 50 SP to target.",
+        "pt": "Restaura 50 SP do alvo."
+      }
+    },
+    {
+      "id": 8,
+      "name": {
+        "idx": 16,
+        "en": "Greater Tonic",
+        "pt": "Tônico Maior"
+      },
+      "desc": {
+        "idx": 17,
+        "en": "Restores 150 SP to target.",
+        "pt": "Restaura 150 SP do alvo."
+      }
+    },
+    {
+      "id": 9,
+      "name": {
+        "idx": 18,
+        "en": "Lesser Elixir",
+        "pt": "Elixir Menor"
+      },
+      "desc": {
+        "idx": 19,
+        "en": "Restores 20 HP and SP to target.",
+        "pt": "Restaura 20 HP e SP do alvo."
+      }
+    },
+    {
+      "id": 10,
+      "name": {
+        "idx": 20,
+        "en": "Elixir",
+        "pt": "Elixir"
+      },
+      "desc": {
+        "idx": 21,
+        "en": "Restores 40 HP and SP to target.",
+        "pt": "Restaura 40 HP e SP do alvo."
+      }
+    },
+    {
+      "id": 11,
+      "name": {
+        "idx": 22,
+        "en": "Greater Elixir",
+        "pt": "Elixir Maior"
+      },
+      "desc": {
+        "idx": 23,
+        "en": "Restores 100 HP and SP to target.",
+        "pt": "Restaura 100 HP e SP do alvo."
+      }
+    },
+    {
+      "id": 12,
+      "name": {
+        "idx": 24,
+        "en": "Drop of Wonder",
+        "pt": "Gota Prodigiosa"
+      },
+      "desc": {
+        "idx": 25,
+        "en": "Fully restores target's HP and SP.",
+        "pt": "Restaura todo HP e SP do alvo."
+      }
+    },
+    {
+      "id": 13,
+      "name": {
+        "idx": 26,
+        "en": "Flask of Wonder",
+        "pt": "Frasco Prodigioso"
+      },
+      "desc": {
+        "idx": 27,
+        "en": "Fully restores party's HP and SP.",
+        "pt": "Restaura todo HP e SP do grupo."
+      }
+    },
+    {
+      "id": 14,
+      "name": {
+        "idx": 28,
+        "en": "Smelling Salts",
+        "pt": "Sais Aromáticos"
+      },
+      "desc": {
+        "idx": 29,
+        "en": "Cures target of Stun, Addle, and Sleep.",
+        "pt": "Cura Atordoar, Confusão e Sono."
+      }
+    },
+    {
+      "id": 15,
+      "name": {
+        "idx": 30,
+        "en": "Antidote",
+        "pt": "Antídoto"
+      },
+      "desc": {
+        "idx": 31,
+        "en": "Cures target of Venom.",
+        "pt": "Cura Veneno do alvo."
+      }
+    },
+    {
+      "id": 16,
+      "name": {
+        "idx": 32,
+        "en": "Draught of Release",
+        "pt": "Poção da Soltura"
+      },
+      "desc": {
+        "idx": 33,
+        "en": "Cures target of Bind.",
+        "pt": "Cura Prisão do alvo."
+      }
+    },
+    {
+      "id": 17,
+      "name": {
+        "idx": 34,
+        "en": "Draught of Balance",
+        "pt": "Poção da Harmonia"
+      },
+      "desc": {
+        "idx": 35,
+        "en": "Cures target of Stone.",
+        "pt": "Cura Pedra do alvo."
+      }
+    },
+    {
+      "id": 18,
+      "name": {
+        "idx": 36,
+        "en": "Panacea",
+        "pt": "Panaceia"
+      },
+      "desc": {
+        "idx": 37,
+        "en": "Cures target of all debuffs.",
+        "pt": "Cura todas Penalidades do alvo."
+      }
+    },
+    {
+      "id": 19,
+      "name": {
+        "idx": 38,
+        "en": "Secret Remedy",
+        "pt": "Remédio Secreto"
+      },
+      "desc": {
+        "idx": 39,
+        "en": "Revives target.",
+        "pt": "Revive o alvo."
+      }
+    },
+    {
+      "id": 20,
+      "name": {
+        "idx": 40,
+        "en": "Miracle Remedy",
+        "pt": "Remédio Milagroso"
+      },
+      "desc": {
+        "idx": 41,
+        "en": "Revives target and fully restores HP.",
+        "pt": "Revive e restaura todo o HP."
+      }
+    },
+    {
+      "id": 21,
+      "name": {
+        "idx": 42,
+        "en": "Cube of Restoration",
+        "pt": "Cubo Restaurador"
+      },
+      "desc": {
+        "idx": 43,
+        "en": "Restores party's HP, SP and debuffs.",
+        "pt": "Restaura HP, SP e cura o grupo."
+      }
+    },
+    {
+      "id": 22,
+      "name": {
+        "idx": 44,
+        "en": "Stone of Silence",
+        "pt": "Pedra do Silêncio"
+      },
+      "desc": {
+        "idx": 45,
+        "en": "Reduces chance of battle.",
+        "pt": "Reduz a chance de batalhas."
+      }
+    },
+    {
+      "id": 23,
+      "name": {
+        "idx": 46,
+        "en": "Stone of Cacophony",
+        "pt": "Pedra da Algazarra"
+      },
+      "desc": {
+        "idx": 47,
+        "en": "Increases chance of battle.",
+        "pt": "Aumenta a chance de batalhas."
+      }
+    },
+    {
+      "id": 24,
+      "name": {
+        "idx": 48,
+        "en": "Book of Arms",
+        "pt": "Livro das Armas"
+      },
+      "desc": {
+        "idx": 49,
+        "en": "Resets target's attack customization.",
+        "pt": "Reinicia custom. de ataque."
+      }
+    },
+    {
+      "id": 25,
+      "name": {
+        "idx": 50,
+        "en": "Book of Mind",
+        "pt": "Livro da Mente"
+      },
+      "desc": {
+        "idx": 51,
+        "en": "Resets target's skill customization.",
+        "pt": "Reinicia custom. de habilidades."
+      }
+    },
+    {
+      "id": 26,
+      "name": {
+        "idx": 52,
+        "en": "Tome of Knowledge",
+        "pt": "Tomo do Saber"
+      },
+      "desc": {
+        "idx": 53,
+        "en": "Increases target's CP by 10.",
+        "pt": "Aumenta o CP do alvo em 10."
+      }
+    },
+    {
+      "id": 27,
+      "name": {
+        "idx": 54,
+        "en": "Tome of Secrets",
+        "pt": "Tomo dos Segredos"
+      },
+      "desc": {
+        "idx": 55,
+        "en": "Increases target's CP by 50.",
+        "pt": "Aumenta o CP do alvo em 50."
+      }
+    },
+    {
+      "id": 28,
+      "name": {
+        "idx": 56,
+        "en": "Tome of Mastery",
+        "pt": "Tomo da Maestria"
+      },
+      "desc": {
+        "idx": 57,
+        "en": "Increases target's CP by 100.",
+        "pt": "Aumenta o CP do alvo em 100."
+      }
+    },
+    {
+      "id": 29,
+      "name": {
+        "idx": 58,
+        "en": "Smoke Bomb",
+        "pt": "Bomba de Fumaça"
+      },
+      "desc": {
+        "idx": 59,
+        "en": "Enables party to flee from battle.",
+        "pt": "Permite ao grupo fugir da luta."
+      }
+    },
+    {
+      "id": 30,
+      "name": {
+        "idx": 60,
+        "en": "Herculean Potion",
+        "pt": "Poção Hercúlea"
+      },
+      "desc": {
+        "idx": 61,
+        "en": "Increases target's stats.",
+        "pt": "Aumenta os atributos do alvo."
+      }
+    },
+    {
+      "id": 31,
+      "name": {
+        "idx": 62,
+        "en": "Strength Potion",
+        "pt": "Poção de Força"
+      },
+      "desc": {
+        "idx": 63,
+        "en": "Increases target's ATK.",
+        "pt": "Aumenta o ATK do alvo."
+      }
+    },
+    {
+      "id": 32,
+      "name": {
+        "idx": 64,
+        "en": "Stoneskin Potion",
+        "pt": "Poção Pele-Pedra"
+      },
+      "desc": {
+        "idx": 65,
+        "en": "Increases target's DEF.",
+        "pt": "Aumenta a DEF do alvo."
+      }
+    },
+    {
+      "id": 33,
+      "name": {
+        "idx": 66,
+        "en": "Swiftness Potion",
+        "pt": "Poção de Rapidez"
+      },
+      "desc": {
+        "idx": 67,
+        "en": "Increases target's AGI.",
+        "pt": "Aumenta a AGI do alvo."
+      }
+    },
+    {
+      "id": 34,
+      "name": {
+        "idx": 68,
+        "en": "Renewal Potion",
+        "pt": "Poção Renovadora"
+      },
+      "desc": {
+        "idx": 69,
+        "en": "Enables target to regenerate HP.",
+        "pt": "Faz o alvo regenerar HP."
+      }
+    },
+    {
+      "id": 35,
+      "name": {
+        "idx": 70,
+        "en": "Grenade",
+        "pt": "Granada"
+      },
+      "desc": {
+        "idx": 71,
+        "en": "Deals minor non-elemental damage.",
+        "pt": "Causa dano neutro leve."
+      }
+    },
+    {
+      "id": 36,
+      "name": {
+        "idx": 72,
+        "en": "Frag Grenade",
+        "pt": "Granada Frag"
+      },
+      "desc": {
+        "idx": 73,
+        "en": "Deals moderate non-elemental damage.",
+        "pt": "Causa dano neutro médio."
+      }
+    },
+    {
+      "id": 37,
+      "name": {
+        "idx": 74,
+        "en": "Cluster Bomb",
+        "pt": "Bomba Múltipla"
+      },
+      "desc": {
+        "idx": 75,
+        "en": "Deals major non-elemental damage.",
+        "pt": "Causa dano neutro alto."
+      }
+    },
+    {
+      "id": 38,
+      "name": {
+        "idx": 76,
+        "en": "Cube of Destruction",
+        "pt": "Cubo Destruidor"
+      },
+      "desc": {
+        "idx": 77,
+        "en": "Deals massive non-elemental damage.",
+        "pt": "Causa dano neutro massivo."
+      }
+    },
+    {
+      "id": 39,
+      "name": {
+        "idx": 78,
+        "en": "Firestone Shard",
+        "pt": "Lasca de Fogo"
+      },
+      "desc": {
+        "idx": 79,
+        "en": "Deals minor fire damage to target.",
+        "pt": "Causa dano de Fogo leve no alvo."
+      }
+    },
+    {
+      "id": 40,
+      "name": {
+        "idx": 80,
+        "en": "Firestone",
+        "pt": "Pedra de Fogo"
+      },
+      "desc": {
+        "idx": 81,
+        "en": "Deals moderate fire damage to target.",
+        "pt": "Causa dano de Fogo médio no alvo."
+      }
+    },
+    {
+      "id": 41,
+      "name": {
+        "idx": 82,
+        "en": "Crimson Shard",
+        "pt": "Lasca Carmesim"
+      },
+      "desc": {
+        "idx": 83,
+        "en": "Deals major fire damage to target.",
+        "pt": "Causa dano de Fogo alto no alvo."
+      }
+    },
+    {
+      "id": 42,
+      "name": {
+        "idx": 84,
+        "en": "Crimson Stone",
+        "pt": "Pedra Carmesim"
+      },
+      "desc": {
+        "idx": 85,
+        "en": "Deals massive fire damage to area.",
+        "pt": "Causa dano de Fogo massivo em área."
+      }
+    },
+    {
+      "id": 43,
+      "name": {
+        "idx": 86,
+        "en": "Waterstone Shard",
+        "pt": "Lasca de Água"
+      },
+      "desc": {
+        "idx": 87,
+        "en": "Deals minor water damage to target.",
+        "pt": "Causa dano de Água leve no alvo."
+      }
+    },
+    {
+      "id": 44,
+      "name": {
+        "idx": 88,
+        "en": "Waterstone",
+        "pt": "Pedra de Água"
+      },
+      "desc": {
+        "idx": 89,
+        "en": "Deals moderate water damage to target.",
+        "pt": "Causa dano de Água médio no alvo."
+      }
+    },
+    {
+      "id": 45,
+      "name": {
+        "idx": 90,
+        "en": "Azure Shard",
+        "pt": "Lasca Celeste"
+      },
+      "desc": {
+        "idx": 91,
+        "en": "Deals major water damage to target.",
+        "pt": "Causa dano de Água alto no alvo."
+      }
+    },
+    {
+      "id": 46,
+      "name": {
+        "idx": 92,
+        "en": "Azure Stone",
+        "pt": "Pedra Celeste"
+      },
+      "desc": {
+        "idx": 93,
+        "en": "Deals massive water damage to area.",
+        "pt": "Causa dano de Água massivo em área."
+      }
+    },
+    {
+      "id": 47,
+      "name": {
+        "idx": 94,
+        "en": "Earthstone Shard",
+        "pt": "Lasca de Terra"
+      },
+      "desc": {
+        "idx": 95,
+        "en": "Deals minor earth damage to target.",
+        "pt": "Causa dano de Terra leve no alvo."
+      }
+    },
+    {
+      "id": 48,
+      "name": {
+        "idx": 96,
+        "en": "Earthstone",
+        "pt": "Pedra de Terra"
+      },
+      "desc": {
+        "idx": 97,
+        "en": "Deals moderate earth damage to target.",
+        "pt": "Causa dano de Terra médio no alvo."
+      }
+    },
+    {
+      "id": 49,
+      "name": {
+        "idx": 98,
+        "en": "Golden Shard",
+        "pt": "Lasca Dourada"
+      },
+      "desc": {
+        "idx": 99,
+        "en": "Deals major earth damage to target.",
+        "pt": "Causa dano de Terra alto no alvo."
+      }
+    },
+    {
+      "id": 50,
+      "name": {
+        "idx": 100,
+        "en": "Golden Stone",
+        "pt": "Pedra Dourada"
+      },
+      "desc": {
+        "idx": 101,
+        "en": "Deals massive earth damage to area.",
+        "pt": "Causa dano de Terra massivo em área."
+      }
+    },
+    {
+      "id": 51,
+      "name": {
+        "idx": 102,
+        "en": "Windstone Shard",
+        "pt": "Lasca de Vento"
+      },
+      "desc": {
+        "idx": 103,
+        "en": "Deals minor air damage to target.",
+        "pt": "Causa dano de Ar leve no alvo."
+      }
+    },
+    {
+      "id": 52,
+      "name": {
+        "idx": 104,
+        "en": "Windstone",
+        "pt": "Pedra de Vento"
+      },
+      "desc": {
+        "idx": 105,
+        "en": "Deals moderate air damage to target.",
+        "pt": "Causa dano de Ar médio no alvo."
+      }
+    },
+    {
+      "id": 53,
+      "name": {
+        "idx": 106,
+        "en": "Jade Shard",
+        "pt": "Lasca de Jade"
+      },
+      "desc": {
+        "idx": 107,
+        "en": "Deals major air damage to target.",
+        "pt": "Causa dano de Ar alto no alvo."
+      }
+    },
+    {
+      "id": 54,
+      "name": {
+        "idx": 108,
+        "en": "Jade Stone",
+        "pt": "Pedra de Jade"
+      },
+      "desc": {
+        "idx": 109,
+        "en": "Deals massive air damage to area.",
+        "pt": "Causa dano de Ar massivo em área."
+      }
+    },
+    {
+      "id": 55,
+      "name": {
+        "idx": 110,
+        "en": "Nuclear",
+        "pt": "Nuclear"
+      },
+      "desc": {
+        "idx": 111,
+        "en": "For debugging",
+        "pt": "Para depuração"
+      }
+    },
+    {
+      "id": 56,
+      "name": {
+        "idx": 112,
+        "en": "Crib Notes",
+        "pt": "Cola de Prova"
+      },
+      "desc": {
+        "idx": 113,
+        "en": "For debugging",
+        "pt": "Para depuração"
+      }
+    },
+    {
+      "id": 80,
+      "name": {
+        "idx": 160,
+        "en": "Paring Knife",
+        "pt": "Faca de Cozinha"
+      },
+      "desc": {
+        "idx": 161,
+        "en": "A small knife used in the kitchen.",
+        "pt": "Uma faquinha usada na cozinha."
+      }
+    },
+    {
+      "id": 81,
+      "name": {
+        "idx": 162,
+        "en": "Heat Edge",
+        "pt": "Lâmina Ardente"
+      },
+      "desc": {
+        "idx": 163,
+        "en": "A dagger imbued with the power of fire.",
+        "pt": "Adaga imbuída com poder de Fogo."
+      }
+    },
+    {
+      "id": 82,
+      "name": {
+        "idx": 164,
+        "en": "Survival Knife",
+        "pt": "Faca Sobrevivente"
+      },
+      "desc": {
+        "idx": 165,
+        "en": "A knife used for hunting.",
+        "pt": "Uma faca usada para caçar."
+      }
+    },
+    {
+      "id": 83,
+      "name": {
+        "idx": 166,
+        "en": "Assassin's Edge",
+        "pt": "Lâmina Assassina"
+      },
+      "desc": {
+        "idx": 167,
+        "en": "A dagger used from the shadows.",
+        "pt": "Uma adaga usada nas sombras."
+      }
+    },
+    {
+      "id": 84,
+      "name": {
+        "idx": 168,
+        "en": "Combat Knife",
+        "pt": "Faca de Combate"
+      },
+      "desc": {
+        "idx": 169,
+        "en": "A knife crafted for combat.",
+        "pt": "Uma faca feita para combate."
+      }
+    },
+    {
+      "id": 85,
+      "name": {
+        "idx": 170,
+        "en": "Air Knife",
+        "pt": "Faca do Vento"
+      },
+      "desc": {
+        "idx": 171,
+        "en": "A knife imbued with the power of air.",
+        "pt": "Faca imbuída com poder de Ar."
+      }
+    },
+    {
+      "id": 86,
+      "name": {
+        "idx": 172,
+        "en": "Bush Knife",
+        "pt": "Facão de Mato"
+      },
+      "desc": {
+        "idx": 173,
+        "en": "A huge knife for clearing vegetation.",
+        "pt": "Facão para abrir caminho na mata."
+      }
+    },
+    {
+      "id": 87,
+      "name": {
+        "idx": 174,
+        "en": "Saber Claw",
+        "pt": "Garra de Sabre"
+      },
+      "desc": {
+        "idx": 175,
+        "en": "A dagger crafted from a beast's tusk.",
+        "pt": "Adaga feita da presa de uma fera."
+      }
+    },
+    {
+      "id": 88,
+      "name": {
+        "idx": 176,
+        "en": "Cermet Knife",
+        "pt": "Faca de Cermet"
+      },
+      "desc": {
+        "idx": 177,
+        "en": "Knife made from a super-hard composite.",
+        "pt": "Faca de composto super-resistente."
+      }
+    },
+    {
+      "id": 89,
+      "name": {
+        "idx": 178,
+        "en": "Gale Soul",
+        "pt": "Alma do Vendaval"
+      },
+      "desc": {
+        "idx": 179,
+        "en": "A dagger that moves like the wind.",
+        "pt": "Adaga que se move como o vento."
+      }
+    },
+    {
+      "id": 90,
+      "name": {
+        "idx": 180,
+        "en": "Hand of the Sun",
+        "pt": "Mão do Sol"
+      },
+      "desc": {
+        "idx": 181,
+        "en": "A sword that burns with the Crimson Sun.",
+        "pt": "Espada que arde com Sol Carmesim."
+      }
+    },
+    {
+      "id": 91,
+      "name": {
+        "idx": 182,
+        "en": "Vorpal Sword",
+        "pt": "Espada Vorpal"
+      },
+      "desc": {
+        "idx": 183,
+        "en": "Blade from the tusk of a great beast.",
+        "pt": "Lâmina da presa de grande fera."
+      }
+    },
+    {
+      "id": 92,
+      "name": {
+        "idx": 184,
+        "en": "(Normal Swd 2)",
+        "pt": "(Esp. Normal 2)"
+      },
+      "desc": {
+        "idx": 185,
+        "en": "(Tentative)",
+        "pt": "(Provisório)"
+      }
+    },
+    {
+      "id": 93,
+      "name": {
+        "idx": 186,
+        "en": "Mistilteinn",
+        "pt": "Mistilteinn"
+      },
+      "desc": {
+        "idx": 187,
+        "en": "Mistletoe makes for an unusual weapon.",
+        "pt": "Visco forma uma arma incomum."
+      }
+    },
+    {
+      "id": 94,
+      "name": {
+        "idx": 188,
+        "en": "Destruct Blade",
+        "pt": "Lâmina Destruidora"
+      },
+      "desc": {
+        "idx": 189,
+        "en": "Blade that awakens Kyrie's true power.",
+        "pt": "Desperta o real poder de Kyrie."
+      }
+    },
+    {
+      "id": 100,
+      "name": {
+        "idx": 200,
+        "en": "Nameless Sword",
+        "pt": "Espada Sem Nome"
+      },
+      "desc": {
+        "idx": 201,
+        "en": "One of Morte's favorite weapons.",
+        "pt": "Uma das armas favoritas de Morte."
+      }
+    },
+    {
+      "id": 101,
+      "name": {
+        "idx": 202,
+        "en": "Crimson Blade",
+        "pt": "Lâmina Carmesim"
+      },
+      "desc": {
+        "idx": 203,
+        "en": "Crimson flames dance along this sword.",
+        "pt": "Chamas carmesins dançam na lâmina."
+      }
+    },
+    {
+      "id": 102,
+      "name": {
+        "idx": 204,
+        "en": "Zweihander",
+        "pt": "Zweihander"
+      },
+      "desc": {
+        "idx": 205,
+        "en": "It takes two hands to wield this sword.",
+        "pt": "Exige duas mãos para empunhar."
+      }
+    },
+    {
+      "id": 103,
+      "name": {
+        "idx": 206,
+        "en": "Ice Blade",
+        "pt": "Lâmina Gélida"
+      },
+      "desc": {
+        "idx": 207,
+        "en": "A sword carved from glacial ice.",
+        "pt": "Espada esculpida em gelo glacial."
+      }
+    },
+    {
+      "id": 104,
+      "name": {
+        "idx": 208,
+        "en": "Claymore",
+        "pt": "Claymore"
+      },
+      "desc": {
+        "idx": 209,
+        "en": "A large sword even among greatswords.",
+        "pt": "Enorme até entre espadas grandes."
+      }
+    },
+    {
+      "id": 105,
+      "name": {
+        "idx": 210,
+        "en": "Lifebringer",
+        "pt": "Traz-Vida"
+      },
+      "desc": {
+        "idx": 211,
+        "en": "This sword boosts its wielder's life.",
+        "pt": "Espada que eleva a vida do usuário."
+      }
+    },
+    {
+      "id": 106,
+      "name": {
+        "idx": 212,
+        "en": "Whaleslayer",
+        "pt": "Mata-Baleias"
+      },
+      "desc": {
+        "idx": 213,
+        "en": "Not even a sandwhale can face its bite.",
+        "pt": "Nem baleia-areia resiste ao corte."
+      }
+    },
+    {
+      "id": 107,
+      "name": {
+        "idx": 214,
+        "en": "Cragblade",
+        "pt": "Lâmina Rochedo"
+      },
+      "desc": {
+        "idx": 215,
+        "en": "Sword cut from the heart of a mountain.",
+        "pt": "Talhada no coração da montanha."
+      }
+    },
+    {
+      "id": 108,
+      "name": {
+        "idx": 216,
+        "en": "Executioner",
+        "pt": "Carrasco"
+      },
+      "desc": {
+        "idx": 217,
+        "en": "A blade used by headsmen at the block.",
+        "pt": "Lâmina usada por antigos carrascos."
+      }
+    },
+    {
+      "id": 109,
+      "name": {
+        "idx": 218,
+        "en": "Master Sword",
+        "pt": "Espada Mestra"
+      },
+      "desc": {
+        "idx": 219,
+        "en": "Only a master can wield this blade.",
+        "pt": "Só um mestre pode empunhá-la."
+      }
+    },
+    {
+      "id": 110,
+      "name": {
+        "idx": 220,
+        "en": "Chaosbreaker",
+        "pt": "Quebra-Caos"
+      },
+      "desc": {
+        "idx": 221,
+        "en": "A giant sword that strikes down chaos.",
+        "pt": "Espada gigante que abate o caos."
+      }
+    },
+    {
+      "id": 111,
+      "name": {
+        "idx": 222,
+        "en": "Lifeblade",
+        "pt": "Lâmina Vital"
+      },
+      "desc": {
+        "idx": 223,
+        "en": "The wielder's life feeds its power.",
+        "pt": "A vida do usuário nutre seu poder."
+      }
+    },
+    {
+      "id": 112,
+      "name": {
+        "idx": 224,
+        "en": "Innocence",
+        "pt": "Inocência"
+      },
+      "desc": {
+        "idx": 225,
+        "en": "Power unto the meek.",
+        "pt": "Poder aos mansos."
+      }
+    },
+    {
+      "id": 113,
+      "name": {
+        "idx": 226,
+        "en": "Zephyr Blade",
+        "pt": "Lâmina Zéfiro"
+      },
+      "desc": {
+        "idx": 227,
+        "en": "A huge sword with the power of the wind.",
+        "pt": "Espadão com o poder dos ventos."
+      }
+    },
+    {
+      "id": 114,
+      "name": {
+        "idx": 228,
+        "en": "Infini",
+        "pt": "Infini"
+      },
+      "desc": {
+        "idx": 229,
+        "en": "A sword so large few can wield it.",
+        "pt": "Tão imensa que poucos a erguem."
+      }
+    },
+    {
+      "id": 120,
+      "name": {
+        "idx": 240,
+        "en": "Leather Whip",
+        "pt": "Chicote de Couro"
+      },
+      "desc": {
+        "idx": 241,
+        "en": "Agan's trusty whip.",
+        "pt": "O fiel chicote de Agan."
+      }
+    },
+    {
+      "id": 121,
+      "name": {
+        "idx": 242,
+        "en": "Blue Whip",
+        "pt": "Chicote Azul"
+      },
+      "desc": {
+        "idx": 243,
+        "en": "The power of water flows in this whip.",
+        "pt": "O poder da água flui neste chicote."
+      }
+    },
+    {
+      "id": 122,
+      "name": {
+        "idx": 244,
+        "en": "Serpent's Tongue",
+        "pt": "Língua da Serpente"
+      },
+      "desc": {
+        "idx": 245,
+        "en": "Two tails for added accuracy and power.",
+        "pt": "Duas pontas para mira e força extras."
+      }
+    },
+    {
+      "id": 123,
+      "name": {
+        "idx": 246,
+        "en": "Rock Whip",
+        "pt": "Chicote de Rocha"
+      },
+      "desc": {
+        "idx": 247,
+        "en": "Hardens its wielder's defenses.",
+        "pt": "Endurece a defesa de quem usa."
+      }
+    },
+    {
+      "id": 124,
+      "name": {
+        "idx": 248,
+        "en": "Chain Whip",
+        "pt": "Chicote de Corrente"
+      },
+      "desc": {
+        "idx": 249,
+        "en": "A powerful whip made of chain links.",
+        "pt": "Chicote forte feito de correntes."
+      }
+    },
+    {
+      "id": 125,
+      "name": {
+        "idx": 250,
+        "en": "Steel Whip",
+        "pt": "Chicote de Aço"
+      },
+      "desc": {
+        "idx": 251,
+        "en": "Hardens its wielder's defenses.",
+        "pt": "Endurece a defesa de quem usa."
+      }
+    },
+    {
+      "id": 126,
+      "name": {
+        "idx": 252,
+        "en": "Nine Tails",
+        "pt": "Nove Caudas"
+      },
+      "desc": {
+        "idx": 253,
+        "en": "A white whip with nine lashes.",
+        "pt": "Um chicote branco de nove pontas."
+      }
+    },
+    {
+      "id": 127,
+      "name": {
+        "idx": 254,
+        "en": "Stormbutte",
+        "pt": "Chicote Tormenta"
+      },
+      "desc": {
+        "idx": 255,
+        "en": "Whips the wind into a frenzy.",
+        "pt": "Agita os ventos em puro frenesi."
+      }
+    },
+    {
+      "id": 128,
+      "name": {
+        "idx": 256,
+        "en": "Thousand Tails",
+        "pt": "Mil Caudas"
+      },
+      "desc": {
+        "idx": 257,
+        "en": "A whip with added accuracy and power.",
+        "pt": "Chicote com mira e força extras."
+      }
+    },
+    {
+      "id": 129,
+      "name": {
+        "idx": 258,
+        "en": "Guardian Whip",
+        "pt": "Chicote Guardião"
+      },
+      "desc": {
+        "idx": 259,
+        "en": "A whip said to protect its wielder.",
+        "pt": "Dizem que protege quem o empunha."
+      }
+    },
+    {
+      "id": 130,
+      "name": {
+        "idx": 260,
+        "en": "Desert Rose",
+        "pt": "Rosa do Deserto"
+      },
+      "desc": {
+        "idx": 261,
+        "en": "Thorns of desert roses line this whip.",
+        "pt": "Coberto por espinhos do deserto."
+      }
+    },
+    {
+      "id": 131,
+      "name": {
+        "idx": 262,
+        "en": "Gaia's Soul",
+        "pt": "Alma de Gaia"
+      },
+      "desc": {
+        "idx": 263,
+        "en": "Whip that harbors the life of the earth.",
+        "pt": "Chicote que guarda a vida da terra."
+      }
+    },
+    {
+      "id": 132,
+      "name": {
+        "idx": 264,
+        "en": "Vesper Tail",
+        "pt": "Cauda Vésper"
+      },
+      "desc": {
+        "idx": 265,
+        "en": "Legendary whip named for the evenstar.",
+        "pt": "Lendário, nomeado pela estrela."
+      }
+    },
+    {
+      "id": 133,
+      "name": {
+        "idx": 266,
+        "en": "(Agan's Rare 8)",
+        "pt": "(Raro 8 de Agan)"
+      },
+      "desc": {
+        "idx": 267,
+        "en": "(Tentative)",
+        "pt": "(Provisório)"
+      }
+    },
+    {
+      "id": 134,
+      "name": {
+        "idx": 268,
+        "en": "Ganza Whip",
+        "pt": "Chicote de Ganza"
+      },
+      "desc": {
+        "idx": 269,
+        "en": "Whip once used by Agan's father.",
+        "pt": "Chicote usado pelo pai de Agan."
+      }
+    },
+    {
+      "id": 140,
+      "name": {
+        "idx": 280,
+        "en": "Saving Ring",
+        "pt": "Anel Protetor"
+      },
+      "desc": {
+        "idx": 281,
+        "en": "A throwing weapon modified by Naja.",
+        "pt": "Arma de arremesso feita por Naja."
+      }
+    },
+    {
+      "id": 141,
+      "name": {
+        "idx": 282,
+        "en": "Air Slasher",
+        "pt": "Corta-Vento"
+      },
+      "desc": {
+        "idx": 283,
+        "en": "A weapon that can split the wind.",
+        "pt": "Arma capaz de rasgar o vento."
+      }
+    },
+    {
+      "id": 142,
+      "name": {
+        "idx": 284,
+        "en": "Shadow Edge",
+        "pt": "Lâmina Sombria"
+      },
+      "desc": {
+        "idx": 285,
+        "en": "A razor-sharp weapon, black as night.",
+        "pt": "Arma afiada e negra como a noite."
+      }
+    },
+    {
+      "id": 143,
+      "name": {
+        "idx": 286,
+        "en": "Force Edge",
+        "pt": "Lâmina de Força"
+      },
+      "desc": {
+        "idx": 287,
+        "en": "This sword enhances its wielder's strength.",
+        "pt": "Aumenta a força de quem a usa."
+      }
+    },
+    {
+      "id": 144,
+      "name": {
+        "idx": 288,
+        "en": "Duel Spinner",
+        "pt": "Disco de Duelo"
+      },
+      "desc": {
+        "idx": 289,
+        "en": "A throwing weapon often used in duels.",
+        "pt": "Arma arremessável comum em duelos."
+      }
+    },
+    {
+      "id": 145,
+      "name": {
+        "idx": 290,
+        "en": "Force Ring",
+        "pt": "Anel de Força"
+      },
+      "desc": {
+        "idx": 291,
+        "en": "This sword enhances its wielder's strength.",
+        "pt": "Aumenta a força de quem a usa."
+      }
+    },
+    {
+      "id": 146,
+      "name": {
+        "idx": 292,
+        "en": "Smart Disc",
+        "pt": "Disco Ágil"
+      },
+      "desc": {
+        "idx": 293,
+        "en": "A fast-spinning throwing weapon.",
+        "pt": "Arma arremessável de giro veloz."
+      }
+    },
+    {
+      "id": 147,
+      "name": {
+        "idx": 294,
+        "en": "Ray Stinger",
+        "pt": "Aguilhão de Luz"
+      },
+      "desc": {
+        "idx": 295,
+        "en": "A weapon that can rend light.",
+        "pt": "Uma arma capaz de fender a luz."
+      }
+    },
+    {
+      "id": 150,
+      "name": {
+        "idx": 300,
+        "en": "Silver Moon",
+        "pt": "Lua Prateada"
+      },
+      "desc": {
+        "idx": 301,
+        "en": "A throwing weapon with a silvery glow.",
+        "pt": "Arma de arremesso de brilho prata."
+      }
+    },
+    {
+      "id": 151,
+      "name": {
+        "idx": 302,
+        "en": "Shining Soul",
+        "pt": "Alma Brilhante"
+      },
+      "desc": {
+        "idx": 303,
+        "en": "A glowing circle that bestows power.",
+        "pt": "Aro luminoso que concede poder."
+      }
+    },
+    {
+      "id": 153,
+      "name": {
+        "idx": 306,
+        "en": "(Naja's Rare 8)",
+        "pt": "(Raro 8 de Naja)"
+      },
+      "desc": null
+    },
+    {
+      "id": 154,
+      "name": {
+        "idx": 308,
+        "en": "Silverwolf Fang",
+        "pt": "Presa Lobo Prata"
+      },
+      "desc": {
+        "idx": 309,
+        "en": "Legendary weapon of the Silverwolves.",
+        "pt": "Arma lendária dos Lobos Prateados."
+      }
+    },
+    {
+      "id": 160,
+      "name": {
+        "idx": 320,
+        "en": "Handgun",
+        "pt": "Revólver"
+      },
+      "desc": {
+        "idx": 321,
+        "en": "Rhi'a's favorite revolver.",
+        "pt": "O revólver favorito de Rhi'a."
+      }
+    },
+    {
+      "id": 161,
+      "name": {
+        "idx": 322,
+        "en": "Blaze Gun",
+        "pt": "Arma Flamejante"
+      },
+      "desc": {
+        "idx": 323,
+        "en": "A gun imbued with a heart of fire.",
+        "pt": "Arma imbuída com coração de fogo."
+      }
+    },
+    {
+      "id": 162,
+      "name": {
+        "idx": 324,
+        "en": "Sniper Rifle",
+        "pt": "Rifle de Precisão"
+      },
+      "desc": {
+        "idx": 325,
+        "en": "A gun with extraordinary accuracy.",
+        "pt": "Arma com precisão extraordinária."
+      }
+    },
+    {
+      "id": 163,
+      "name": {
+        "idx": 326,
+        "en": "Psyshooter",
+        "pt": "Psicodisparo"
+      },
+      "desc": {
+        "idx": 327,
+        "en": "This gun enhances its wielder's wisdom.",
+        "pt": "Arma que eleva a sabedoria."
+      }
+    },
+    {
+      "id": 164,
+      "name": {
+        "idx": 328,
+        "en": "Silver Matchlock",
+        "pt": "Mosquete Prateado"
+      },
+      "desc": {
+        "idx": 329,
+        "en": "A silver gun said to vanquish evil.",
+        "pt": "Arma prata que dizem vencer o mal."
+      }
+    },
+    {
+      "id": 165,
+      "name": {
+        "idx": 330,
+        "en": "Psycannon",
+        "pt": "Psicocanhão"
+      },
+      "desc": {
+        "idx": 331,
+        "en": "A large gun that amplifies wisdom.",
+        "pt": "Grande arma que amplia sabedoria."
+      }
+    },
+    {
+      "id": 166,
+      "name": {
+        "idx": 332,
+        "en": "Double Trigger",
+        "pt": "Gatilho Duplo"
+      },
+      "desc": {
+        "idx": 333,
+        "en": "A state-of-the-art automated gun.",
+        "pt": "Arma automática de última geração."
+      }
+    },
+    {
+      "id": 167,
+      "name": {
+        "idx": 334,
+        "en": "Gigapunisher",
+        "pt": "Gigapunidor"
+      },
+      "desc": {
+        "idx": 335,
+        "en": "A gun with massive destructive power.",
+        "pt": "Arma de enorme poder destrutivo."
+      }
+    },
+    {
+      "id": 168,
+      "name": {
+        "idx": 336,
+        "en": "Crimson Bolt",
+        "pt": "Raio Carmesim"
+      },
+      "desc": {
+        "idx": 337,
+        "en": "Few armors can defend against this gun.",
+        "pt": "Poucas armaduras barram seus tiros."
+      }
+    },
+    {
+      "id": 170,
+      "name": {
+        "idx": 340,
+        "en": "Black Barrel",
+        "pt": "Cano Negro"
+      },
+      "desc": {
+        "idx": 341,
+        "en": "A black gun with deadly accuracy.",
+        "pt": "Arma negra de precisão mortal."
+      }
+    },
+    {
+      "id": 171,
+      "name": {
+        "idx": 342,
+        "en": "Aqua Soul",
+        "pt": "Alma Aquática"
+      },
+      "desc": {
+        "idx": 343,
+        "en": "From the water of life springs wisdom.",
+        "pt": "Da água da vida brota sabedoria."
+      }
+    },
+    {
+      "id": 172,
+      "name": {
+        "idx": 344,
+        "en": "Dragonmaiden",
+        "pt": "Donzela Dragão"
+      },
+      "desc": {
+        "idx": 345,
+        "en": "Named after the princess of dragonkin.",
+        "pt": "Nomeada pela princesa draconiana."
+      }
+    },
+    {
+      "id": 174,
+      "name": {
+        "idx": 348,
+        "en": "Omega",
+        "pt": "Ômega"
+      },
+      "desc": {
+        "idx": 349,
+        "en": "The last weapon your foes will ever see.",
+        "pt": "A última arma que o alvo verá."
+      }
+    },
+    {
+      "id": 180,
+      "name": {
+        "idx": 360,
+        "en": "Leather Gloves",
+        "pt": "Luvas de Couro"
+      },
+      "desc": {
+        "idx": 361,
+        "en": "Taupy has worn these gloves many years.",
+        "pt": "Taupy usa estas luvas há anos."
+      }
+    },
+    {
+      "id": 181,
+      "name": {
+        "idx": 362,
+        "en": "Heat Gloves",
+        "pt": "Luvas Ardentes"
+      },
+      "desc": {
+        "idx": 363,
+        "en": "These gloves sear those they strike.",
+        "pt": "Estas luvas queimam quem atingem."
+      }
+    },
+    {
+      "id": 182,
+      "name": {
+        "idx": 364,
+        "en": "Metal Knuckles",
+        "pt": "Soqueira de Metal"
+      },
+      "desc": {
+        "idx": 365,
+        "en": "Powerful gloves made of metal.",
+        "pt": "Luvas poderosas feitas de metal."
+      }
+    },
+    {
+      "id": 183,
+      "name": {
+        "idx": 366,
+        "en": "Reaper's Gloves",
+        "pt": "Luvas do Ceifador"
+      },
+      "desc": {
+        "idx": 367,
+        "en": "These gloves bring death on your foes.",
+        "pt": "Luvas que levam morte aos rivais."
+      }
+    },
+    {
+      "id": 184,
+      "name": {
+        "idx": 368,
+        "en": "Hammer Knuckles",
+        "pt": "Soqueira Martelo"
+      },
+      "desc": {
+        "idx": 369,
+        "en": "Gloves that hit like a hammer.",
+        "pt": "Luvas que golpeiam como martelo."
+      }
+    },
+    {
+      "id": 185,
+      "name": {
+        "idx": 370,
+        "en": "Sage's Knuckles",
+        "pt": "Soqueira do Sábio"
+      },
+      "desc": {
+        "idx": 371,
+        "en": "Gloves that raise the wielder's wisdom.",
+        "pt": "Luvas que elevam a sabedoria."
+      }
+    },
+    {
+      "id": 186,
+      "name": {
+        "idx": 372,
+        "en": "Dragon Knuckles",
+        "pt": "Soqueira Dragão"
+      },
+      "desc": {
+        "idx": 373,
+        "en": "A great dragon lives on in these gloves.",
+        "pt": "Um grande dragão vive nestas luvas."
+      }
+    },
+    {
+      "id": 187,
+      "name": {
+        "idx": 374,
+        "en": "Gaia Knuckles",
+        "pt": "Soqueira de Gaia"
+      },
+      "desc": {
+        "idx": 375,
+        "en": "Huge fists that make the ground quake.",
+        "pt": "Punhos enormes que tremem o chão."
+      }
+    },
+    {
+      "id": 188,
+      "name": {
+        "idx": 376,
+        "en": "Kaiser Knuckles",
+        "pt": "Soqueira Kaiser"
+      },
+      "desc": {
+        "idx": 377,
+        "en": "Hold the world in your hands.",
+        "pt": "Segure o mundo em suas mãos."
+      }
+    },
+    {
+      "id": 189,
+      "name": {
+        "idx": 378,
+        "en": "Sage's Wrath",
+        "pt": "Ira do Sábio"
+      },
+      "desc": {
+        "idx": 379,
+        "en": "Gloves that impart great wisdom.",
+        "pt": "Luvas que conferem grande saber."
+      }
+    },
+    {
+      "id": 190,
+      "name": {
+        "idx": 380,
+        "en": "Godhand",
+        "pt": "Mão Divina"
+      },
+      "desc": {
+        "idx": 381,
+        "en": "Strike your foes with the hand of god.",
+        "pt": "Golpeie com a mão de um deus."
+      }
+    },
+    {
+      "id": 191,
+      "name": {
+        "idx": 382,
+        "en": "Oversoul",
+        "pt": "Sobrealma"
+      },
+      "desc": {
+        "idx": 383,
+        "en": "Channels skill points into SATK.",
+        "pt": "Canaliza SP em SATK."
+      }
+    },
+    {
+      "id": 192,
+      "name": {
+        "idx": 384,
+        "en": "Gods and Demons",
+        "pt": "Deuses e Demônios"
+      },
+      "desc": {
+        "idx": 385,
+        "en": "A hand for good, and a hand for evil.",
+        "pt": "Uma mão para o bem, outra para o mal."
+      }
+    },
+    {
+      "id": 193,
+      "name": {
+        "idx": 386,
+        "en": "Heaven and Hell",
+        "pt": "Céu e Inferno"
+      },
+      "desc": {
+        "idx": 387,
+        "en": "Paradise and damnation in your hands.",
+        "pt": "Paraíso e perdição em suas mãos."
+      }
+    },
+    {
+      "id": 194,
+      "name": {
+        "idx": 388,
+        "en": "Friend's Gloves",
+        "pt": "Luvas do Amigo"
+      },
+      "desc": {
+        "idx": 389,
+        "en": "Gloves of a fallen ally.",
+        "pt": "Luvas de um aliado caído."
+      }
+    },
+    {
+      "id": 200,
+      "name": {
+        "idx": 400,
+        "en": "Feral Claws",
+        "pt": "Garras Ferais"
+      },
+      "desc": null
+    },
+    {
+      "id": 201,
+      "name": {
+        "idx": 402,
+        "en": "Book of Truth",
+        "pt": "Livro da Verdade"
+      },
+      "desc": null
+    },
+    {
+      "id": 202,
+      "name": {
+        "idx": 404,
+        "en": "Book of Seeking",
+        "pt": "Livro da Busca"
+      },
+      "desc": null
+    },
+    {
+      "id": 204,
+      "name": {
+        "idx": 408,
+        "en": "Drill Arm",
+        "pt": "Braço Furadeira"
+      },
+      "desc": null
+    },
+    {
+      "id": 205,
+      "name": {
+        "idx": 410,
+        "en": "Force Ring 1",
+        "pt": "Anel de Força 1"
+      },
+      "desc": null
+    },
+    {
+      "id": 206,
+      "name": {
+        "idx": 412,
+        "en": "Force Ring 2",
+        "pt": "Anel de Força 2"
+      },
+      "desc": null
+    },
+    {
+      "id": 207,
+      "name": {
+        "idx": 414,
+        "en": "Force Ring 3",
+        "pt": "Anel de Força 3"
+      },
+      "desc": null
+    },
+    {
+      "id": 208,
+      "name": {
+        "idx": 416,
+        "en": "Steel Shell",
+        "pt": "Casco de Aço"
+      },
+      "desc": null
+    },
+    {
+      "id": 209,
+      "name": {
+        "idx": 418,
+        "en": "Hard Claws",
+        "pt": "Garras Duras"
+      },
+      "desc": null
+    },
+    {
+      "id": 210,
+      "name": {
+        "idx": 420,
+        "en": "Feral Club",
+        "pt": "Clava Feral"
+      },
+      "desc": null
+    },
+    {
+      "id": 211,
+      "name": {
+        "idx": 422,
+        "en": "Feral Mallet",
+        "pt": "Marreta Feral"
+      },
+      "desc": null
+    },
+    {
+      "id": 212,
+      "name": {
+        "idx": 424,
+        "en": "Feral Hammer",
+        "pt": "Martelo Feral"
+      },
+      "desc": null
+    },
+    {
+      "id": 213,
+      "name": {
+        "idx": 426,
+        "en": "Ancient Verdure",
+        "pt": "Verdor Ancestral"
+      },
+      "desc": null
+    },
+    {
+      "id": 214,
+      "name": {
+        "idx": 428,
+        "en": "Razor Fin",
+        "pt": "Barbatana Afiada"
+      },
+      "desc": null
+    },
+    {
+      "id": 215,
+      "name": {
+        "idx": 430,
+        "en": "Slimy Thing",
+        "pt": "Coisa Viscosa"
+      },
+      "desc": null
+    },
+    {
+      "id": 216,
+      "name": {
+        "idx": 432,
+        "en": "Ether",
+        "pt": "Éter"
+      },
+      "desc": null
+    },
+    {
+      "id": 217,
+      "name": {
+        "idx": 434,
+        "en": "Sharpened Fangs",
+        "pt": "Presas Afiadas"
+      },
+      "desc": null
+    },
+    {
+      "id": 218,
+      "name": {
+        "idx": 436,
+        "en": "Spore",
+        "pt": "Esporo"
+      },
+      "desc": null
+    },
+    {
+      "id": 219,
+      "name": {
+        "idx": 438,
+        "en": "Sharpened Claws",
+        "pt": "Garras Afiadas"
+      },
+      "desc": null
+    },
+    {
+      "id": 220,
+      "name": {
+        "idx": 440,
+        "en": "Weathered Spear",
+        "pt": "Lança Gasta"
+      },
+      "desc": null
+    },
+    {
+      "id": 221,
+      "name": {
+        "idx": 442,
+        "en": "Red Spear",
+        "pt": "Lança Vermelha"
+      },
+      "desc": null
+    },
+    {
+      "id": 222,
+      "name": {
+        "idx": 444,
+        "en": "Grim Spear",
+        "pt": "Lança Sombria"
+      },
+      "desc": null
+    },
+    {
+      "id": 223,
+      "name": {
+        "idx": 446,
+        "en": "Halberd",
+        "pt": "Alabarda"
+      },
+      "desc": null
+    },
+    {
+      "id": 224,
+      "name": {
+        "idx": 448,
+        "en": "Blue Spear",
+        "pt": "Lança Azul"
+      },
+      "desc": null
+    },
+    {
+      "id": 225,
+      "name": {
+        "idx": 450,
+        "en": "Green Spear",
+        "pt": "Lança Verde"
+      },
+      "desc": null
+    },
+    {
+      "id": 226,
+      "name": {
+        "idx": 452,
+        "en": "Adamant Claws",
+        "pt": "Garras Adamantinas"
+      },
+      "desc": null
+    },
+    {
+      "id": 227,
+      "name": {
+        "idx": 454,
+        "en": "Metal Arm",
+        "pt": "Braço de Metal"
+      },
+      "desc": null
+    },
+    {
+      "id": 228,
+      "name": {
+        "idx": 456,
+        "en": "Giant Beak",
+        "pt": "Bico Gigante"
+      },
+      "desc": null
+    },
+    {
+      "id": 229,
+      "name": {
+        "idx": 458,
+        "en": "Hard Shell",
+        "pt": "Casco Duro"
+      },
+      "desc": null
+    },
+    {
+      "id": 230,
+      "name": {
+        "idx": 460,
+        "en": "Razor Claws",
+        "pt": "Garras Cortantes"
+      },
+      "desc": null
+    },
+    {
+      "id": 231,
+      "name": {
+        "idx": 462,
+        "en": "Razor Fangs",
+        "pt": "Presas Cortantes"
+      },
+      "desc": null
+    },
+    {
+      "id": 232,
+      "name": {
+        "idx": 464,
+        "en": "Stone Fin",
+        "pt": "Barbatana Pétrea"
+      },
+      "desc": null
+    },
+    {
+      "id": 233,
+      "name": {
+        "idx": 466,
+        "en": "Long Tail",
+        "pt": "Cauda Longa"
+      },
+      "desc": null
+    },
+    {
+      "id": 234,
+      "name": {
+        "idx": 468,
+        "en": "Pointed Horns",
+        "pt": "Chifres Pontudos"
+      },
+      "desc": null
+    },
+    {
+      "id": 235,
+      "name": {
+        "idx": 470,
+        "en": "Gaping Maw",
+        "pt": "Bocarra Aberta"
+      },
+      "desc": null
+    },
+    {
+      "id": 236,
+      "name": {
+        "idx": 472,
+        "en": "Razor Feathers",
+        "pt": "Penas Cortantes"
+      },
+      "desc": null
+    },
+    {
+      "id": 237,
+      "name": {
+        "idx": 474,
+        "en": "Slimy Feet",
+        "pt": "Pés Viscosos"
+      },
+      "desc": null
+    },
+    {
+      "id": 238,
+      "name": {
+        "idx": 476,
+        "en": "Metal Fist",
+        "pt": "Punho de Metal"
+      },
+      "desc": null
+    },
+    {
+      "id": 239,
+      "name": {
+        "idx": 478,
+        "en": "Ectoplasm",
+        "pt": "Ectoplasma"
+      },
+      "desc": null
+    },
+    {
+      "id": 240,
+      "name": {
+        "idx": 480,
+        "en": "Leaf and Twig",
+        "pt": "Folha e Galho"
+      },
+      "desc": null
+    },
+    {
+      "id": 241,
+      "name": {
+        "idx": 482,
+        "en": "Ravenous Fangs",
+        "pt": "Presas Vorazes"
+      },
+      "desc": null
+    },
+    {
+      "id": 242,
+      "name": {
+        "idx": 484,
+        "en": "Wicked Fangs",
+        "pt": "Presas Perversas"
+      },
+      "desc": null
+    },
+    {
+      "id": 243,
+      "name": {
+        "idx": 486,
+        "en": "Frog Tongue",
+        "pt": "Língua de Sapo"
+      },
+      "desc": null
+    },
+    {
+      "id": 244,
+      "name": {
+        "idx": 488,
+        "en": "Raptor Talons",
+        "pt": "Garras de Rapina"
+      },
+      "desc": null
+    },
+    {
+      "id": 245,
+      "name": {
+        "idx": 490,
+        "en": "Poison Fangs",
+        "pt": "Presas Venenosas"
+      },
+      "desc": null
+    },
+    {
+      "id": 246,
+      "name": {
+        "idx": 492,
+        "en": "Mammoth Tusks",
+        "pt": "Presas de Mamute"
+      },
+      "desc": null
+    },
+    {
+      "id": 247,
+      "name": {
+        "idx": 494,
+        "en": "Wings of Night",
+        "pt": "Asas da Noite"
+      },
+      "desc": null
+    },
+    {
+      "id": 248,
+      "name": {
+        "idx": 496,
+        "en": "Rare Metal Arm",
+        "pt": "Braço Metal Raro"
+      },
+      "desc": null
+    },
+    {
+      "id": 249,
+      "name": {
+        "idx": 498,
+        "en": "Serpent Horn",
+        "pt": "Chifre Serpente"
+      },
+      "desc": null
+    },
+    {
+      "id": 250,
+      "name": {
+        "idx": 500,
+        "en": "Crimson Fist",
+        "pt": "Punho Carmesim"
+      },
+      "desc": null
+    },
+    {
+      "id": 251,
+      "name": {
+        "idx": 502,
+        "en": "Gaia's Fist",
+        "pt": "Punho de Gaia"
+      },
+      "desc": null
+    },
+    {
+      "id": 252,
+      "name": {
+        "idx": 504,
+        "en": "Empyreal Abyss",
+        "pt": "Abismo Empíreo"
+      },
+      "desc": null
+    },
+    {
+      "id": 253,
+      "name": {
+        "idx": 506,
+        "en": "???? System",
+        "pt": "Sistema ????"
+      },
+      "desc": null
+    },
+    {
+      "id": 254,
+      "name": {
+        "idx": 508,
+        "en": "???? System",
+        "pt": "Sistema ????"
+      },
+      "desc": null
+    },
+    {
+      "id": 255,
+      "name": {
+        "idx": 510,
+        "en": "Denim Jacket",
+        "pt": "Jaqueta Jeans"
+      },
+      "desc": {
+        "idx": 511,
+        "en": "A jacket made of durable denim.",
+        "pt": "Jaqueta feita de jeans resistente."
+      }
+    },
+    {
+      "id": 256,
+      "name": {
+        "idx": 512,
+        "en": "Legendary Apron",
+        "pt": "Avental Lendário"
+      },
+      "desc": {
+        "idx": 513,
+        "en": "An apron said to boost culinary skills.",
+        "pt": "Dizem melhorar dotes culinários."
+      }
+    },
+    {
+      "id": 257,
+      "name": {
+        "idx": 514,
+        "en": "Metal Apron",
+        "pt": "Avental de Metal"
+      },
+      "desc": {
+        "idx": 515,
+        "en": "Affords protection against fire.",
+        "pt": "Oferece proteção contra Fogo."
+      }
+    },
+    {
+      "id": 260,
+      "name": {
+        "idx": 520,
+        "en": "Crimson Jacket",
+        "pt": "Jaqueta Carmesim"
+      },
+      "desc": {
+        "idx": 521,
+        "en": "Jacket that burns with the Crimson Sun.",
+        "pt": "Jaqueta que arde com Sol Carmesim."
+      }
+    },
+    {
+      "id": 263,
+      "name": {
+        "idx": 526,
+        "en": "Crimson Robe",
+        "pt": "Manto Carmesim"
+      },
+      "desc": {
+        "idx": 527,
+        "en": "Robes of the Crimson Sun.",
+        "pt": "Vestes do Sol Carmesim."
+      }
+    },
+    {
+      "id": 264,
+      "name": {
+        "idx": 528,
+        "en": "Crimson Gear",
+        "pt": "Traje Carmesim"
+      },
+      "desc": {
+        "idx": 529,
+        "en": "Battle gear of the Crimson Sun.",
+        "pt": "Traje de batalha do Sol Carmesim."
+      }
+    },
+    {
+      "id": 265,
+      "name": {
+        "idx": 530,
+        "en": "Pastel Suit",
+        "pt": "Terno Pastel"
+      },
+      "desc": {
+        "idx": 531,
+        "en": "Makes its wearer easier to target.",
+        "pt": "Torna o usuário um alvo fácil."
+      }
+    },
+    {
+      "id": 266,
+      "name": {
+        "idx": 532,
+        "en": "Eye-popping Blouse",
+        "pt": "Blusa Chamativa"
+      },
+      "desc": {
+        "idx": 533,
+        "en": "Makes its wearer easier to target.",
+        "pt": "Torna o usuário um alvo fácil."
+      }
+    },
+    {
+      "id": 267,
+      "name": {
+        "idx": 534,
+        "en": "Vivid Shirt",
+        "pt": "Camisa Vibrante"
+      },
+      "desc": {
+        "idx": 535,
+        "en": "Makes its wearer easier to target.",
+        "pt": "Torna o usuário um alvo fácil."
+      }
+    },
+    {
+      "id": 268,
+      "name": {
+        "idx": 536,
+        "en": "Spangled Dress",
+        "pt": "Vestido Brilhante"
+      },
+      "desc": {
+        "idx": 537,
+        "en": "Makes its wearer easier to target.",
+        "pt": "Torna o usuário um alvo fácil."
+      }
+    },
+    {
+      "id": 269,
+      "name": {
+        "idx": 538,
+        "en": "See-through Dress",
+        "pt": "Vestido Translúcido"
+      },
+      "desc": {
+        "idx": 539,
+        "en": "Makes its wearer harder to target.",
+        "pt": "Torna o usuário um alvo difícil."
+      }
+    },
+    {
+      "id": 270,
+      "name": {
+        "idx": 540,
+        "en": "Tailored Coat",
+        "pt": "Casaco Sob Medida"
+      },
+      "desc": {
+        "idx": 541,
+        "en": "A light, dustproof coat.",
+        "pt": "Casaco leve à prova de poeira."
+      }
+    },
+    {
+      "id": 271,
+      "name": {
+        "idx": 542,
+        "en": "Fine Tailored Coat",
+        "pt": "Casaco Fino"
+      },
+      "desc": {
+        "idx": 543,
+        "en": "This coat has hand-stitched lining.",
+        "pt": "Casaco com forro feito à mão."
+      }
+    },
+    {
+      "id": 272,
+      "name": {
+        "idx": 544,
+        "en": "Keen Tailored Coat",
+        "pt": "Casaco Apurado"
+      },
+      "desc": {
+        "idx": 545,
+        "en": "A coat of obvious quality.",
+        "pt": "Casaco de qualidade evidente."
+      }
+    },
+    {
+      "id": 273,
+      "name": {
+        "idx": 546,
+        "en": "Nice Tailored Coat",
+        "pt": "Casaco Nobre"
+      },
+      "desc": {
+        "idx": 547,
+        "en": "Few coats can boast such craftsmanship.",
+        "pt": "Poucos casacos têm tal acabamento."
+      }
+    },
+    {
+      "id": 274,
+      "name": {
+        "idx": 548,
+        "en": "Dust of Venus",
+        "pt": "Pó de Vênus"
+      },
+      "desc": {
+        "idx": 549,
+        "en": "Based on the Sand Tribe chief's coat.",
+        "pt": "Baseado no casaco do chefe da areia."
+      }
+    },
+    {
+      "id": 275,
+      "name": {
+        "idx": 550,
+        "en": "Soldier's Uniform",
+        "pt": "Uniforme Soldado"
+      },
+      "desc": {
+        "idx": 551,
+        "en": "Standard Salvation Committee uniform.",
+        "pt": "Uniforme padrão do Comitê."
+      }
+    },
+    {
+      "id": 276,
+      "name": {
+        "idx": 552,
+        "en": "Officer's Uniform",
+        "pt": "Uniforme Oficial"
+      },
+      "desc": {
+        "idx": 553,
+        "en": "Uniform worn by Committee officers.",
+        "pt": "Uniforme de oficiais do Comitê."
+      }
+    },
+    {
+      "id": 277,
+      "name": {
+        "idx": 554,
+        "en": "Elite Uniform",
+        "pt": "Uniforme de Elite"
+      },
+      "desc": {
+        "idx": 555,
+        "en": "Worn by elite Committee soldiers.",
+        "pt": "Usado pela elite do Comitê."
+      }
+    },
+    {
+      "id": 278,
+      "name": {
+        "idx": 556,
+        "en": "Assault Uniform",
+        "pt": "Uniforme de Assalto"
+      },
+      "desc": {
+        "idx": 557,
+        "en": "Worn by Committee strike teams.",
+        "pt": "Usado por tropas de ataque."
+      }
+    },
+    {
+      "id": 279,
+      "name": {
+        "idx": 558,
+        "en": "Wolf King's Garb",
+        "pt": "Traje Rei Lobo"
+      },
+      "desc": {
+        "idx": 559,
+        "en": "Lost battle suit of the wolf tribe.",
+        "pt": "Traje perdido da tribo dos lobos."
+      }
+    },
+    {
+      "id": 280,
+      "name": {
+        "idx": 560,
+        "en": "Gothic Dress",
+        "pt": "Vestido Gótico"
+      },
+      "desc": {
+        "idx": 561,
+        "en": "A favorite dress of Rhi'a's.",
+        "pt": "Um vestido favorito de Rhi'a."
+      }
+    },
+    {
+      "id": 281,
+      "name": {
+        "idx": 562,
+        "en": "Black Shift",
+        "pt": "Túnica Negra"
+      },
+      "desc": {
+        "idx": 563,
+        "en": "A strange garment made by Felis Rex.",
+        "pt": "Veste estranha feita por Felis Rex."
+      }
+    },
+    {
+      "id": 282,
+      "name": {
+        "idx": 564,
+        "en": "Laced Chemise",
+        "pt": "Camisola Rendada"
+      },
+      "desc": {
+        "idx": 565,
+        "en": "A strange garment made by Felis Rex.",
+        "pt": "Veste estranha feita por Felis Rex."
+      }
+    },
+    {
+      "id": 283,
+      "name": {
+        "idx": 566,
+        "en": "Frilled Dress",
+        "pt": "Vestido de Babados"
+      },
+      "desc": {
+        "idx": 567,
+        "en": "A strange garment made by Felis Rex.",
+        "pt": "Veste estranha feita por Felis Rex."
+      }
+    },
+    {
+      "id": 284,
+      "name": {
+        "idx": 568,
+        "en": "Maid's Dress",
+        "pt": "Traje de Criada"
+      },
+      "desc": {
+        "idx": 569,
+        "en": "A strange garment made by Felis Rex.",
+        "pt": "Veste estranha feita por Felis Rex."
+      }
+    },
+    {
+      "id": 285,
+      "name": {
+        "idx": 570,
+        "en": "Blue Bandana",
+        "pt": "Bandana Azul"
+      },
+      "desc": {
+        "idx": 571,
+        "en": "One of Taupy's favorite bandanas.",
+        "pt": "Uma bandana favorita de Taupy."
+      }
+    },
+    {
+      "id": 286,
+      "name": {
+        "idx": 572,
+        "en": "Meteor Bandana",
+        "pt": "Bandana Meteoro"
+      },
+      "desc": {
+        "idx": 573,
+        "en": "Adorned with a shooting star pattern.",
+        "pt": "Com estampa de estrela cadente."
+      }
+    },
+    {
+      "id": 287,
+      "name": {
+        "idx": 574,
+        "en": "Bloody Bandana",
+        "pt": "Bandana Sangrenta"
+      },
+      "desc": {
+        "idx": 575,
+        "en": "This bandana has seen much violence.",
+        "pt": "Esta bandana já viu muita luta."
+      }
+    },
+    {
+      "id": 288,
+      "name": {
+        "idx": 576,
+        "en": "Martial Bandana",
+        "pt": "Bandana Marcial"
+      },
+      "desc": {
+        "idx": 577,
+        "en": "The bandana of a master fighter.",
+        "pt": "A bandana de um mestre lutador."
+      }
+    },
+    {
+      "id": 289,
+      "name": {
+        "idx": 578,
+        "en": "Victory Bandana",
+        "pt": "Bandana da Vitória"
+      },
+      "desc": {
+        "idx": 579,
+        "en": "A hero's bandana promising victory.",
+        "pt": "Bandana heroica que traz vitória."
+      }
+    },
+    {
+      "id": 290,
+      "name": {
+        "idx": 580,
+        "en": "Leather Jacket",
+        "pt": "Jaqueta de Couro"
+      },
+      "desc": {
+        "idx": 581,
+        "en": "A simple leather jacket.",
+        "pt": "Uma jaqueta de couro simples."
+      }
+    },
+    {
+      "id": 291,
+      "name": {
+        "idx": 582,
+        "en": "Survival Vest",
+        "pt": "Colete Sobrevivente"
+      },
+      "desc": {
+        "idx": 583,
+        "en": "A durable vest for the outdoors.",
+        "pt": "Colete resistente para campo."
+      }
+    },
+    {
+      "id": 292,
+      "name": {
+        "idx": 584,
+        "en": "Training Garb",
+        "pt": "Traje de Treino"
+      },
+      "desc": {
+        "idx": 585,
+        "en": "Boosts defense when attacked.",
+        "pt": "Eleva a defesa ao sofrer ataque."
+      }
+    },
+    {
+      "id": 293,
+      "name": {
+        "idx": 586,
+        "en": "Hard Leather Vest",
+        "pt": "Colete Couro Duro"
+      },
+      "desc": {
+        "idx": 587,
+        "en": "A sturdy leather vest.",
+        "pt": "Um colete de couro resistente."
+      }
+    },
+    {
+      "id": 294,
+      "name": {
+        "idx": 588,
+        "en": "Defiance Kenpogi",
+        "pt": "Kenpogi Desafiador"
+      },
+      "desc": {
+        "idx": 589,
+        "en": "Boosts motivation when attacked.",
+        "pt": "Eleva motivação ao sofrer ataque."
+      }
+    },
+    {
+      "id": 295,
+      "name": {
+        "idx": 590,
+        "en": "Metal Jacket",
+        "pt": "Jaqueta de Metal"
+      },
+      "desc": {
+        "idx": 591,
+        "en": "High defense at the cost of mobility.",
+        "pt": "Alta defesa à custa de agilidade."
+      }
+    },
+    {
+      "id": 296,
+      "name": {
+        "idx": 592,
+        "en": "Silver Vest",
+        "pt": "Colete de Prata"
+      },
+      "desc": {
+        "idx": 593,
+        "en": "A vest wrought of fine silver.",
+        "pt": "Colete forjado em prata fina."
+      }
+    },
+    {
+      "id": 297,
+      "name": {
+        "idx": 594,
+        "en": "Superior Vest",
+        "pt": "Colete Superior"
+      },
+      "desc": {
+        "idx": 595,
+        "en": "Offers protection against blunt attacks.",
+        "pt": "Protege contra golpes de Impacto."
+      }
+    },
+    {
+      "id": 298,
+      "name": {
+        "idx": 596,
+        "en": "Indomitable Garb",
+        "pt": "Traje Indomável"
+      },
+      "desc": {
+        "idx": 597,
+        "en": "Boosts attack when attacked.",
+        "pt": "Eleva o ataque ao sofrer ataque."
+      }
+    },
+    {
+      "id": 299,
+      "name": {
+        "idx": 598,
+        "en": "Solid Suit",
+        "pt": "Traje Sólido"
+      },
+      "desc": {
+        "idx": 599,
+        "en": "Affords extraordinary protection.",
+        "pt": "Oferece proteção extraordinária."
+      }
+    },
+    {
+      "id": 300,
+      "name": {
+        "idx": 600,
+        "en": "Leather Cuirass",
+        "pt": "Couraça de Couro"
+      },
+      "desc": {
+        "idx": 601,
+        "en": "A light, leather breastplate.",
+        "pt": "Peitoral leve feito de couro."
+      }
+    },
+    {
+      "id": 301,
+      "name": {
+        "idx": 602,
+        "en": "Tight Suit",
+        "pt": "Traje Justo"
+      },
+      "desc": {
+        "idx": 603,
+        "en": "A suit with a close fit.",
+        "pt": "Um traje bem ajustado ao corpo."
+      }
+    },
+    {
+      "id": 302,
+      "name": {
+        "idx": 604,
+        "en": "Party Dress",
+        "pt": "Vestido de Festa"
+      },
+      "desc": {
+        "idx": 605,
+        "en": "A gorgeous dress for parties.",
+        "pt": "Lindo vestido para festas."
+      }
+    },
+    {
+      "id": 303,
+      "name": {
+        "idx": 606,
+        "en": "Hardened Cuirass",
+        "pt": "Couraça Reforçada"
+      },
+      "desc": {
+        "idx": 607,
+        "en": "A strong yet light leather breastplate.",
+        "pt": "Peitoral de couro forte e leve."
+      }
+    },
+    {
+      "id": 304,
+      "name": {
+        "idx": 608,
+        "en": "Metal Blazer",
+        "pt": "Blazer de Metal"
+      },
+      "desc": {
+        "idx": 609,
+        "en": "Heavy, but affords excellent protection.",
+        "pt": "Pesado, mas com ótima proteção."
+      }
+    },
+    {
+      "id": 305,
+      "name": {
+        "idx": 610,
+        "en": "Silver Cuirass",
+        "pt": "Couraça de Prata"
+      },
+      "desc": {
+        "idx": 611,
+        "en": "A light, silver breastplate.",
+        "pt": "Um peitoral leve de prata."
+      }
+    },
+    {
+      "id": 306,
+      "name": {
+        "idx": 612,
+        "en": "Wedding Dress",
+        "pt": "Vestido de Noiva"
+      },
+      "desc": {
+        "idx": 613,
+        "en": "A pure white dress for that special day.",
+        "pt": "Vestido branco para o grande dia."
+      }
+    },
+    {
+      "id": 307,
+      "name": {
+        "idx": 614,
+        "en": "Superior Cuirass",
+        "pt": "Couraça Superior"
+      },
+      "desc": {
+        "idx": 615,
+        "en": "Protects against blade attacks.",
+        "pt": "Protege contra golpes de Lâmina."
+      }
+    },
+    {
+      "id": 308,
+      "name": {
+        "idx": 616,
+        "en": "Black Bustier",
+        "pt": "Corpete Negro"
+      },
+      "desc": {
+        "idx": 617,
+        "en": "An undergarment with strange power.",
+        "pt": "Peça íntima de poder estranho."
+      }
+    },
+    {
+      "id": 309,
+      "name": {
+        "idx": 618,
+        "en": "War Dress",
+        "pt": "Vestido de Guerra"
+      },
+      "desc": {
+        "idx": 619,
+        "en": "Affords extraordinary protection.",
+        "pt": "Oferece proteção extraordinária."
+      }
+    },
+    {
+      "id": 310,
+      "name": {
+        "idx": 620,
+        "en": "Fireproof Coat",
+        "pt": "Casaco Antichamas"
+      },
+      "desc": {
+        "idx": 621,
+        "en": "Affords protection against fire.",
+        "pt": "Oferece proteção contra Fogo."
+      }
+    },
+    {
+      "id": 311,
+      "name": {
+        "idx": 622,
+        "en": "Coldproof Coat",
+        "pt": "Casaco Antifrio"
+      },
+      "desc": {
+        "idx": 623,
+        "en": "Affords protection against water.",
+        "pt": "Oferece proteção contra Água."
+      }
+    },
+    {
+      "id": 312,
+      "name": {
+        "idx": 624,
+        "en": "Windproof Coat",
+        "pt": "Casaco Corta-Vento"
+      },
+      "desc": {
+        "idx": 625,
+        "en": "Affords protection against air.",
+        "pt": "Oferece proteção contra Ar."
+      }
+    },
+    {
+      "id": 313,
+      "name": {
+        "idx": 626,
+        "en": "Dustproof Coat",
+        "pt": "Casaco Antipoeira"
+      },
+      "desc": {
+        "idx": 627,
+        "en": "Affords protection against earth.",
+        "pt": "Oferece proteção contra Terra."
+      }
+    },
+    {
+      "id": 314,
+      "name": {
+        "idx": 628,
+        "en": "Slashproof Coat",
+        "pt": "Casaco Anticorte"
+      },
+      "desc": {
+        "idx": 629,
+        "en": "Affords protection against blade damage.",
+        "pt": "Protege contra dano de Lâmina."
+      }
+    },
+    {
+      "id": 315,
+      "name": {
+        "idx": 630,
+        "en": "Smashproof Coat",
+        "pt": "Casaco Anti-Impacto"
+      },
+      "desc": {
+        "idx": 631,
+        "en": "Affords protection against blunt damage.",
+        "pt": "Protege contra dano de Impacto."
+      }
+    },
+    {
+      "id": 316,
+      "name": {
+        "idx": 632,
+        "en": "Mystic Robe",
+        "pt": "Manto Místico"
+      },
+      "desc": {
+        "idx": 633,
+        "en": "Restores SP when wearer is damaged.",
+        "pt": "Restaura SP ao sofrer dano."
+      }
+    },
+    {
+      "id": 317,
+      "name": {
+        "idx": 634,
+        "en": "Muffy Costume",
+        "pt": "Fantasia de Muffy"
+      },
+      "desc": {
+        "idx": 635,
+        "en": "A giant, pink bear costume. Very heavy.",
+        "pt": "Fantasia de urso rosa. Bem pesada."
+      }
+    },
+    {
+      "id": 318,
+      "name": {
+        "idx": 636,
+        "en": "Steel Shell",
+        "pt": "Casco de Aço"
+      },
+      "desc": {
+        "idx": 637,
+        "en": "Increases defense but lowers evasion.",
+        "pt": "Eleva defesa, mas reduz esquiva."
+      }
+    },
+    {
+      "id": 319,
+      "name": {
+        "idx": 638,
+        "en": "Rare Metal Armor",
+        "pt": "Armad. Metal Raro"
+      },
+      "desc": {
+        "idx": 639,
+        "en": "Provides excellent physical defense.",
+        "pt": "Dá excelente defesa física."
+      }
+    },
+    {
+      "id": 320,
+      "name": null,
+      "desc": {
+        "idx": 641,
+        "en": "No phy atk damage but special atk dmg x2.",
+        "pt": "Zero dano físico; dano esp. x2."
+      }
+    },
+    {
+      "id": 321,
+      "name": {
+        "idx": 642,
+        "en": "Flameguard Coat",
+        "pt": "Casaco Guarda-Fogo"
+      },
+      "desc": {
+        "idx": 643,
+        "en": "Halves fire damage.",
+        "pt": "Reduz dano de Fogo pela metade."
+      }
+    },
+    {
+      "id": 322,
+      "name": {
+        "idx": 644,
+        "en": "Iceguard Coat",
+        "pt": "Casaco Guarda-Gelo"
+      },
+      "desc": {
+        "idx": 645,
+        "en": "Halves water damage.",
+        "pt": "Reduz dano de Água pela metade."
+      }
+    },
+    {
+      "id": 323,
+      "name": {
+        "idx": 646,
+        "en": "Stormguard Coat",
+        "pt": "Casaco Guarda-Ar"
+      },
+      "desc": {
+        "idx": 647,
+        "en": "Halves air damage.",
+        "pt": "Reduz dano de Ar pela metade."
+      }
+    },
+    {
+      "id": 324,
+      "name": {
+        "idx": 648,
+        "en": "Earthguard Coat",
+        "pt": "Casaco Guarda-Terra"
+      },
+      "desc": {
+        "idx": 649,
+        "en": "Halves earth damage.",
+        "pt": "Reduz dano de Terra pela metade."
+      }
+    },
+    {
+      "id": 325,
+      "name": {
+        "idx": 650,
+        "en": "Crystal Shell",
+        "pt": "Casco de Cristal"
+      },
+      "desc": {
+        "idx": 651,
+        "en": "Prevents Toss and KO effects.",
+        "pt": "Impede efeitos de Arremesso e KO."
+      }
+    },
+    {
+      "id": 330,
+      "name": {
+        "idx": 660,
+        "en": "Hard & Heavy Object",
+        "pt": "Objeto Duro e Pesado"
+      },
+      "desc": {
+        "idx": 661,
+        "en": "Super Armor 1 for debugging.",
+        "pt": "Super Armadura 1 de depuração."
+      }
+    },
+    {
+      "id": 331,
+      "name": {
+        "idx": 662,
+        "en": "Soft & Light Object",
+        "pt": "Objeto Macio e Leve"
+      },
+      "desc": {
+        "idx": 663,
+        "en": "Super Armor 2 for debugging.",
+        "pt": "Super Armadura 2 de depuração."
+      }
+    },
+    {
+      "id": 332,
+      "name": {
+        "idx": 664,
+        "en": "Field",
+        "pt": "Campo"
+      },
+      "desc": {
+        "idx": 665,
+        "en": "Super Armor 3 for debugging.",
+        "pt": "Super Armadura 3 de depuração."
+      }
+    },
+    {
+      "id": 333,
+      "name": {
+        "idx": 666,
+        "en": "Aegis",
+        "pt": "Égide"
+      },
+      "desc": {
+        "idx": 667,
+        "en": "Super Armor 4 for debugging.",
+        "pt": "Super Armadura 4 de depuração."
+      }
+    },
+    {
+      "id": 335,
+      "name": {
+        "idx": 670,
+        "en": "Large Carapace",
+        "pt": "Carapaça Grande"
+      },
+      "desc": null
+    },
+    {
+      "id": 336,
+      "name": {
+        "idx": 672,
+        "en": "Light Feathers",
+        "pt": "Penas Leves"
+      },
+      "desc": null
+    },
+    {
+      "id": 337,
+      "name": {
+        "idx": 674,
+        "en": "Soft Hide",
+        "pt": "Couro Macio"
+      },
+      "desc": null
+    },
+    {
+      "id": 338,
+      "name": {
+        "idx": 676,
+        "en": "Slimy Hide",
+        "pt": "Couro Viscoso"
+      },
+      "desc": null
+    },
+    {
+      "id": 339,
+      "name": {
+        "idx": 678,
+        "en": "Hard Carapace",
+        "pt": "Carapaça Dura"
+      },
+      "desc": null
+    },
+    {
+      "id": 340,
+      "name": {
+        "idx": 680,
+        "en": "Thin Feathers",
+        "pt": "Penas Finas"
+      },
+      "desc": null
+    },
+    {
+      "id": 341,
+      "name": {
+        "idx": 682,
+        "en": "Bushy Fur",
+        "pt": "Pelo Espesso"
+      },
+      "desc": null
+    },
+    {
+      "id": 342,
+      "name": {
+        "idx": 684,
+        "en": "Rough Hide",
+        "pt": "Couro Áspero"
+      },
+      "desc": null
+    },
+    {
+      "id": 343,
+      "name": {
+        "idx": 686,
+        "en": "Crystal Shell",
+        "pt": "Casco de Cristal"
+      },
+      "desc": null
+    },
+    {
+      "id": 344,
+      "name": {
+        "idx": 688,
+        "en": "Steel Shell",
+        "pt": "Casco de Aço"
+      },
+      "desc": null
+    },
+    {
+      "id": 345,
+      "name": {
+        "idx": 690,
+        "en": "Steel Scales",
+        "pt": "Escamas de Aço"
+      },
+      "desc": null
+    },
+    {
+      "id": 346,
+      "name": {
+        "idx": 692,
+        "en": "Ancient Bark",
+        "pt": "Casca Ancestral"
+      },
+      "desc": null
+    },
+    {
+      "id": 347,
+      "name": {
+        "idx": 694,
+        "en": "Fresh Bark",
+        "pt": "Casca Fresca"
+      },
+      "desc": null
+    },
+    {
+      "id": 348,
+      "name": {
+        "idx": 696,
+        "en": "Stiff Hide",
+        "pt": "Couro Rígido"
+      },
+      "desc": null
+    },
+    {
+      "id": 349,
+      "name": {
+        "idx": 698,
+        "en": "Metal Body",
+        "pt": "Corpo de Metal"
+      },
+      "desc": null
+    },
+    {
+      "id": 350,
+      "name": {
+        "idx": 700,
+        "en": "Feral Armor",
+        "pt": "Armadura Feral"
+      },
+      "desc": null
+    },
+    {
+      "id": 351,
+      "name": {
+        "idx": 702,
+        "en": "Fluffy Fur",
+        "pt": "Pelo Macio"
+      },
+      "desc": null
+    },
+    {
+      "id": 352,
+      "name": {
+        "idx": 704,
+        "en": "Fine Feral Armor",
+        "pt": "Armad. Feral Fina"
+      },
+      "desc": null
+    },
+    {
+      "id": 353,
+      "name": {
+        "idx": 706,
+        "en": "Committee Uniform 1",
+        "pt": "Unif. do Comitê 1"
+      },
+      "desc": null
+    },
+    {
+      "id": 354,
+      "name": {
+        "idx": 708,
+        "en": "Committee Uniform 2",
+        "pt": "Unif. do Comitê 2"
+      },
+      "desc": null
+    },
+    {
+      "id": 355,
+      "name": {
+        "idx": 710,
+        "en": "Committee Uniform 3",
+        "pt": "Unif. do Comitê 3"
+      },
+      "desc": null
+    },
+    {
+      "id": 356,
+      "name": {
+        "idx": 712,
+        "en": "Ether",
+        "pt": "Éter"
+      },
+      "desc": null
+    },
+    {
+      "id": 357,
+      "name": {
+        "idx": 714,
+        "en": "Slimy Hide",
+        "pt": "Couro Viscoso"
+      },
+      "desc": null
+    },
+    {
+      "id": 358,
+      "name": {
+        "idx": 716,
+        "en": "Ectoplasm",
+        "pt": "Ectoplasma"
+      },
+      "desc": null
+    },
+    {
+      "id": 359,
+      "name": {
+        "idx": 718,
+        "en": "Phoenix Wing",
+        "pt": "Asa de Fênix"
+      },
+      "desc": null
+    },
+    {
+      "id": 360,
+      "name": {
+        "idx": 720,
+        "en": "Adamant Shell",
+        "pt": "Casco Adamantino"
+      },
+      "desc": null
+    },
+    {
+      "id": 361,
+      "name": {
+        "idx": 722,
+        "en": "Mottled Flesh",
+        "pt": "Carne Manchada"
+      },
+      "desc": null
+    },
+    {
+      "id": 362,
+      "name": {
+        "idx": 724,
+        "en": "Beast Pelt",
+        "pt": "Pele de Fera"
+      },
+      "desc": null
+    },
+    {
+      "id": 363,
+      "name": {
+        "idx": 726,
+        "en": "Frog Skin",
+        "pt": "Pele de Sapo"
+      },
+      "desc": null
+    },
+    {
+      "id": 364,
+      "name": {
+        "idx": 728,
+        "en": "Raptor Feathers",
+        "pt": "Penas de Rapina"
+      },
+      "desc": null
+    },
+    {
+      "id": 365,
+      "name": {
+        "idx": 730,
+        "en": "Serpent Skin",
+        "pt": "Pele de Serpente"
+      },
+      "desc": null
+    },
+    {
+      "id": 366,
+      "name": {
+        "idx": 732,
+        "en": "Elephant Hide",
+        "pt": "Couro de Elefante"
+      },
+      "desc": null
+    },
+    {
+      "id": 367,
+      "name": {
+        "idx": 734,
+        "en": "Black Feathers",
+        "pt": "Penas Negras"
+      },
+      "desc": null
+    },
+    {
+      "id": 368,
+      "name": {
+        "idx": 736,
+        "en": "Rare Metal Armor",
+        "pt": "Armad. Metal Raro"
+      },
+      "desc": null
+    },
+    {
+      "id": 369,
+      "name": {
+        "idx": 738,
+        "en": "Wyrmlord Scales",
+        "pt": "Escamas Rei Dragão"
+      },
+      "desc": null
+    },
+    {
+      "id": 370,
+      "name": {
+        "idx": 740,
+        "en": "Garb of the Sun",
+        "pt": "Traje do Sol"
+      },
+      "desc": null
+    },
+    {
+      "id": 371,
+      "name": {
+        "idx": 742,
+        "en": "Gaia's Grasp",
+        "pt": "Aperto de Gaia"
+      },
+      "desc": null
+    },
+    {
+      "id": 372,
+      "name": {
+        "idx": 744,
+        "en": "Jade Zephyr Armor",
+        "pt": "Armad. Zéfiro Jade"
+      },
+      "desc": null
+    },
+    {
+      "id": 373,
+      "name": {
+        "idx": 746,
+        "en": "???? Armor",
+        "pt": "Armadura ????"
+      },
+      "desc": null
+    },
+    {
+      "id": 374,
+      "name": {
+        "idx": 748,
+        "en": "???? Armor",
+        "pt": "Armadura ????"
+      },
+      "desc": null
+    },
+    {
+      "id": 375,
+      "name": {
+        "idx": 750,
+        "en": "Crimson Bangle",
+        "pt": "Bracelete Carmesim"
+      },
+      "desc": {
+        "idx": 751,
+        "en": "Said to empower the element of fire.",
+        "pt": "Dizem fortalecer o elemento Fogo."
+      }
+    },
+    {
+      "id": 376,
+      "name": {
+        "idx": 752,
+        "en": "Azure Bangle",
+        "pt": "Bracelete Celeste"
+      },
+      "desc": {
+        "idx": 753,
+        "en": "Said to empower the element of water.",
+        "pt": "Dizem fortalecer o elemento Água."
+      }
+    },
+    {
+      "id": 377,
+      "name": {
+        "idx": 754,
+        "en": "Jade Bangle",
+        "pt": "Bracelete de Jade"
+      },
+      "desc": {
+        "idx": 755,
+        "en": "Said to empower the element of air.",
+        "pt": "Dizem fortalecer o elemento Ar."
+      }
+    },
+    {
+      "id": 378,
+      "name": {
+        "idx": 756,
+        "en": "Golden Bangle",
+        "pt": "Bracelete Dourado"
+      },
+      "desc": {
+        "idx": 757,
+        "en": "Said to empower the element of earth.",
+        "pt": "Dizem fortalecer o elemento Terra."
+      }
+    },
+    {
+      "id": 379,
+      "name": {
+        "idx": 758,
+        "en": "Rabbit Season",
+        "pt": "Caça ao Coelho"
+      },
+      "desc": {
+        "idx": 759,
+        "en": "Increases damage to enemies on ground.",
+        "pt": "Aumenta dano em alvos no chão."
+      }
+    },
+    {
+      "id": 380,
+      "name": {
+        "idx": 760,
+        "en": "War Badge",
+        "pt": "Insígnia de Guerra"
+      },
+      "desc": {
+        "idx": 761,
+        "en": "Increases attack during battle.",
+        "pt": "Aumenta o ataque na batalha."
+      }
+    },
+    {
+      "id": 381,
+      "name": {
+        "idx": 762,
+        "en": "Guardian Crown",
+        "pt": "Coroa Guardiã"
+      },
+      "desc": {
+        "idx": 763,
+        "en": "Increases defense during battle.",
+        "pt": "Aumenta a defesa na batalha."
+      }
+    },
+    {
+      "id": 382,
+      "name": {
+        "idx": 764,
+        "en": "Speed Shoes",
+        "pt": "Botas Velozes"
+      },
+      "desc": {
+        "idx": 765,
+        "en": "Enables swift movement in battle.",
+        "pt": "Permite agir rápido na batalha."
+      }
+    },
+    {
+      "id": 383,
+      "name": {
+        "idx": 766,
+        "en": "King's Prestige",
+        "pt": "Prestígio do Rei"
+      },
+      "desc": {
+        "idx": 767,
+        "en": "Regenerate health during battle.",
+        "pt": "Regenera HP durante a batalha."
+      }
+    },
+    {
+      "id": 384,
+      "name": {
+        "idx": 768,
+        "en": "Utility Belt",
+        "pt": "Cinto Utilidades"
+      },
+      "desc": {
+        "idx": 769,
+        "en": "Increases actions by 1. Men only.",
+        "pt": "+1 ação. Apenas homens."
+      }
+    },
+    {
+      "id": 385,
+      "name": {
+        "idx": 770,
+        "en": "Crimson Earrings",
+        "pt": "Brincos Carmesins"
+      },
+      "desc": {
+        "idx": 771,
+        "en": "Said to empower the element of fire.",
+        "pt": "Dizem fortalecer o elemento Fogo."
+      }
+    },
+    {
+      "id": 386,
+      "name": {
+        "idx": 772,
+        "en": "Azure Earrings",
+        "pt": "Brincos Celestes"
+      },
+      "desc": {
+        "idx": 773,
+        "en": "Said to empower the element of water.",
+        "pt": "Dizem fortalecer o elemento Água."
+      }
+    },
+    {
+      "id": 387,
+      "name": {
+        "idx": 774,
+        "en": "Jade Earrings",
+        "pt": "Brincos de Jade"
+      },
+      "desc": {
+        "idx": 775,
+        "en": "Said to empower the element of air.",
+        "pt": "Dizem fortalecer o elemento Ar."
+      }
+    },
+    {
+      "id": 388,
+      "name": {
+        "idx": 776,
+        "en": "Golden Earrings",
+        "pt": "Brincos Dourados"
+      },
+      "desc": {
+        "idx": 777,
+        "en": "Said to empower the element of earth.",
+        "pt": "Dizem fortalecer o elemento Terra."
+      }
+    },
+    {
+      "id": 389,
+      "name": {
+        "idx": 778,
+        "en": "Duck Season",
+        "pt": "Caça ao Pato"
+      },
+      "desc": {
+        "idx": 779,
+        "en": "Increases damage to flying enemies.",
+        "pt": "Aumenta dano em alvos voadores."
+      }
+    },
+    {
+      "id": 390,
+      "name": {
+        "idx": 780,
+        "en": "Hexor's Wig",
+        "pt": "Peruca de Hexor"
+      },
+      "desc": {
+        "idx": 781,
+        "en": "Increases attack during battle.",
+        "pt": "Aumenta o ataque na batalha."
+      }
+    },
+    {
+      "id": 391,
+      "name": {
+        "idx": 782,
+        "en": "Guardian Tiara",
+        "pt": "Tiara Guardiã"
+      },
+      "desc": {
+        "idx": 783,
+        "en": "Increases defense during battle.",
+        "pt": "Aumenta a defesa na batalha."
+      }
+    },
+    {
+      "id": 392,
+      "name": {
+        "idx": 784,
+        "en": "Sonic Heels",
+        "pt": "Saltos Sônicos"
+      },
+      "desc": {
+        "idx": 785,
+        "en": "Enables swift movement in battle.",
+        "pt": "Permite agir rápido na batalha."
+      }
+    },
+    {
+      "id": 393,
+      "name": {
+        "idx": 786,
+        "en": "Queen's Perfume",
+        "pt": "Perfume da Rainha"
+      },
+      "desc": {
+        "idx": 787,
+        "en": "Regenerate health during battle.",
+        "pt": "Regenera HP durante a batalha."
+      }
+    },
+    {
+      "id": 394,
+      "name": {
+        "idx": 788,
+        "en": "Swift Garter",
+        "pt": "Liga Veloz"
+      },
+      "desc": {
+        "idx": 789,
+        "en": "Increases actions by 1. Women only.",
+        "pt": "+1 ação. Apenas mulheres."
+      }
+    },
+    {
+      "id": 395,
+      "name": {
+        "idx": 790,
+        "en": "Purple Amulet",
+        "pt": "Amuleto Roxo"
+      },
+      "desc": {
+        "idx": 791,
+        "en": "Prevents Venom.",
+        "pt": "Impede Veneno."
+      }
+    },
+    {
+      "id": 396,
+      "name": {
+        "idx": 792,
+        "en": "Orange Amulet",
+        "pt": "Amuleto Laranja"
+      },
+      "desc": {
+        "idx": 793,
+        "en": "Prevents Stun.",
+        "pt": "Impede Atordoar."
+      }
+    },
+    {
+      "id": 397,
+      "name": {
+        "idx": 794,
+        "en": "White Amulet",
+        "pt": "Amuleto Branco"
+      },
+      "desc": {
+        "idx": 795,
+        "en": "Prevents Stone.",
+        "pt": "Impede Pedra."
+      }
+    },
+    {
+      "id": 398,
+      "name": {
+        "idx": 796,
+        "en": "Blue Amulet",
+        "pt": "Amuleto Azul"
+      },
+      "desc": {
+        "idx": 797,
+        "en": "Prevents Sleep.",
+        "pt": "Impede Sono."
+      }
+    },
+    {
+      "id": 399,
+      "name": {
+        "idx": 798,
+        "en": "Green Amulet",
+        "pt": "Amuleto Verde"
+      },
+      "desc": {
+        "idx": 799,
+        "en": "Prevents Addle",
+        "pt": "Impede Confusão."
+      }
+    },
+    {
+      "id": 400,
+      "name": {
+        "idx": 800,
+        "en": "Steel Amulet",
+        "pt": "Amuleto de Aço"
+      },
+      "desc": {
+        "idx": 801,
+        "en": "Prevents KO.",
+        "pt": "Impede KO."
+      }
+    },
+    {
+      "id": 401,
+      "name": {
+        "idx": 802,
+        "en": "Silver Amulet",
+        "pt": "Amuleto de Prata"
+      },
+      "desc": {
+        "idx": 803,
+        "en": "Prevents Doom.",
+        "pt": "Impede Ruína."
+      }
+    },
+    {
+      "id": 402,
+      "name": {
+        "idx": 804,
+        "en": "Gold Amulet",
+        "pt": "Amuleto de Ouro"
+      },
+      "desc": {
+        "idx": 805,
+        "en": "Prevents all debuffs except Doom.",
+        "pt": "Impede Penalidades, exceto Ruína."
+      }
+    },
+    {
+      "id": 403,
+      "name": {
+        "idx": 806,
+        "en": "Platinum Amulet",
+        "pt": "Amuleto Platina"
+      },
+      "desc": {
+        "idx": 807,
+        "en": "Prevents all debuffs.",
+        "pt": "Impede todas as Penalidades."
+      }
+    },
+    {
+      "id": 404,
+      "name": {
+        "idx": 808,
+        "en": "Warrior's Ring",
+        "pt": "Anel do Guerreiro"
+      },
+      "desc": {
+        "idx": 809,
+        "en": "Increases the effectiveness of weapons.",
+        "pt": "Aumenta a eficácia das armas."
+      }
+    },
+    {
+      "id": 405,
+      "name": {
+        "idx": 810,
+        "en": "Craftsman's Ring",
+        "pt": "Anel do Artesão"
+      },
+      "desc": {
+        "idx": 811,
+        "en": "Increases the effectiveness of armor.",
+        "pt": "Aumenta a eficácia de armaduras."
+      }
+    },
+    {
+      "id": 406,
+      "name": {
+        "idx": 812,
+        "en": "Sage's Ring",
+        "pt": "Anel do Sábio"
+      },
+      "desc": {
+        "idx": 813,
+        "en": "Increases the potency of items.",
+        "pt": "Aumenta a potência dos itens."
+      }
+    },
+    {
+      "id": 407,
+      "name": {
+        "idx": 814,
+        "en": "Ancient Ring",
+        "pt": "Anel Ancestral"
+      },
+      "desc": {
+        "idx": 815,
+        "en": "Increases the potency of skills.",
+        "pt": "Aumenta a potência de habilidades."
+      }
+    },
+    {
+      "id": 408,
+      "name": {
+        "idx": 816,
+        "en": "Reserve Ring",
+        "pt": "Anel da Reserva"
+      },
+      "desc": {
+        "idx": 817,
+        "en": "Earn full EXP while in the reserves.",
+        "pt": "Ganha EXP total na reserva."
+      }
+    },
+    {
+      "id": 409,
+      "name": {
+        "idx": 818,
+        "en": "Herculean Ring",
+        "pt": "Anel Hercúleo"
+      },
+      "desc": {
+        "idx": 819,
+        "en": "Increases all attributes during battle.",
+        "pt": "Eleva atributos durante a batalha."
+      }
+    },
+    {
+      "id": 410,
+      "name": {
+        "idx": 820,
+        "en": "Secret Recipe",
+        "pt": "Receita Secreta"
+      },
+      "desc": {
+        "idx": 821,
+        "en": "Increases the amount of CP earned.",
+        "pt": "Aumenta a quantidade de CP ganho."
+      }
+    },
+    {
+      "id": 411,
+      "name": {
+        "idx": 822,
+        "en": "Chef's Hat",
+        "pt": "Chapéu de Chef"
+      },
+      "desc": {
+        "idx": 823,
+        "en": "Enables skillful use of cutlery.",
+        "pt": "Permite uso hábil de cutelaria."
+      }
+    },
+    {
+      "id": 412,
+      "name": {
+        "idx": 824,
+        "en": "Hiking Boots",
+        "pt": "Botas de Trilha"
+      },
+      "desc": {
+        "idx": 825,
+        "en": "Makes special attacks easier to enter.",
+        "pt": "Facilita ativar ataques especiais."
+      }
+    },
+    {
+      "id": 413,
+      "name": {
+        "idx": 826,
+        "en": "Burnished Bell",
+        "pt": "Sino Polido"
+      },
+      "desc": {
+        "idx": 827,
+        "en": "Increases attack during battle.",
+        "pt": "Aumenta o ataque na batalha."
+      }
+    },
+    {
+      "id": 414,
+      "name": {
+        "idx": 828,
+        "en": "Pastel Ribbon",
+        "pt": "Fita Pastel"
+      },
+      "desc": {
+        "idx": 829,
+        "en": "Enhances the effects of armor.",
+        "pt": "Melhora os efeitos da armadura."
+      }
+    },
+    {
+      "id": 415,
+      "name": {
+        "idx": 830,
+        "en": "Knee-high Boots",
+        "pt": "Botas Cano Alto"
+      },
+      "desc": {
+        "idx": 831,
+        "en": "Makes special attacks easier to enter.",
+        "pt": "Facilita ativar ataques especiais."
+      }
+    },
+    {
+      "id": 416,
+      "name": {
+        "idx": 832,
+        "en": "Sand King's Turban",
+        "pt": "Turbante Rei Areia"
+      },
+      "desc": {
+        "idx": 833,
+        "en": "Increases defense during battle.",
+        "pt": "Aumenta a defesa na batalha."
+      }
+    },
+    {
+      "id": 417,
+      "name": {
+        "idx": 834,
+        "en": "Sand Rabbit's Loss",
+        "pt": "Perda Coelho Areia"
+      },
+      "desc": {
+        "idx": 835,
+        "en": "A trinket said to bring good luck.",
+        "pt": "Amuleto que dizem dar sorte."
+      }
+    },
+    {
+      "id": 418,
+      "name": {
+        "idx": 836,
+        "en": "Hunting Hat",
+        "pt": "Chapéu de Caça"
+      },
+      "desc": {
+        "idx": 837,
+        "en": "Makes special attacks easier to enter.",
+        "pt": "Facilita ativar ataques especiais."
+      }
+    },
+    {
+      "id": 419,
+      "name": {
+        "idx": 838,
+        "en": "Sirius Shoes",
+        "pt": "Botas de Sirius"
+      },
+      "desc": {
+        "idx": 839,
+        "en": "Enables swift movement in battle.",
+        "pt": "Permite agir rápido na batalha."
+      }
+    },
+    {
+      "id": 420,
+      "name": {
+        "idx": 840,
+        "en": "Sage's Glasses",
+        "pt": "Óculos do Sábio"
+      },
+      "desc": {
+        "idx": 841,
+        "en": "Doubles CP earned.",
+        "pt": "Dobra o CP ganho."
+      }
+    },
+    {
+      "id": 421,
+      "name": {
+        "idx": 842,
+        "en": "Red Scarf",
+        "pt": "Cachecol Vermelho"
+      },
+      "desc": {
+        "idx": 843,
+        "en": "Makes special attacks easier to enter.",
+        "pt": "Facilita ativar ataques especiais."
+      }
+    },
+    {
+      "id": 422,
+      "name": {
+        "idx": 844,
+        "en": "Elderwyrm Scale",
+        "pt": "Escama Dragão Ancião"
+      },
+      "desc": {
+        "idx": 845,
+        "en": "The ward of the dragonkin boosts DEF.",
+        "pt": "Proteção draconiana eleva a DEF."
+      }
+    },
+    {
+      "id": 423,
+      "name": {
+        "idx": 846,
+        "en": "Cat's Paw",
+        "pt": "Pata de Gato"
+      },
+      "desc": {
+        "idx": 847,
+        "en": "Increases chance of finding items.",
+        "pt": "Aumenta chance de achar itens."
+      }
+    },
+    {
+      "id": 424,
+      "name": {
+        "idx": 848,
+        "en": "Gothic Heels",
+        "pt": "Saltos Góticos"
+      },
+      "desc": {
+        "idx": 849,
+        "en": "Makes special attacks easier to enter.",
+        "pt": "Facilita ativar ataques especiais."
+      }
+    },
+    {
+      "id": 425,
+      "name": {
+        "idx": 850,
+        "en": "Ursa Minor Boots",
+        "pt": "Botas Ursa Menor"
+      },
+      "desc": {
+        "idx": 851,
+        "en": "Enables swift movement in battle.",
+        "pt": "Permite agir rápido na batalha."
+      }
+    },
+    {
+      "id": 426,
+      "name": {
+        "idx": 852,
+        "en": "Acolyte Necklace",
+        "pt": "Colar do Acólito"
+      },
+      "desc": {
+        "idx": 853,
+        "en": "Increases EXP earned.",
+        "pt": "Aumenta a EXP ganha."
+      }
+    },
+    {
+      "id": 427,
+      "name": {
+        "idx": 854,
+        "en": "Star-eye Patch",
+        "pt": "Tapa-Olho Estrela"
+      },
+      "desc": {
+        "idx": 855,
+        "en": "Makes special attacks easier to enter.",
+        "pt": "Facilita ativar ataques especiais."
+      }
+    },
+    {
+      "id": 428,
+      "name": {
+        "idx": 856,
+        "en": "Master's Secret",
+        "pt": "Segredo do Mestre"
+      },
+      "desc": {
+        "idx": 857,
+        "en": "Increases the potency of abilities.",
+        "pt": "Aumenta a potência de habilidades."
+      }
+    },
+    {
+      "id": 429,
+      "name": {
+        "idx": 858,
+        "en": "Watchdog Whistle",
+        "pt": "Apito de Vigia"
+      },
+      "desc": {
+        "idx": 859,
+        "en": "Reduces chance of being ambushed.",
+        "pt": "Reduz chance de Emboscada."
+      }
+    },
+    {
+      "id": 430,
+      "name": {
+        "idx": 860,
+        "en": "Danger Sensor",
+        "pt": "Sensor de Perigo"
+      },
+      "desc": {
+        "idx": 861,
+        "en": "Reduces chance of being ambushed.",
+        "pt": "Reduz chance de Emboscada."
+      }
+    },
+    {
+      "id": 431,
+      "name": {
+        "idx": 862,
+        "en": "Beastlord's Secret",
+        "pt": "Segredo Lorde Fera"
+      },
+      "desc": {
+        "idx": 863,
+        "en": "Increases the potency of abilities.",
+        "pt": "Aumenta a potência de habilidades."
+      }
+    },
+    {
+      "id": 432,
+      "name": {
+        "idx": 864,
+        "en": "Footpad Shoes",
+        "pt": "Sapatos Furtivos"
+      },
+      "desc": {
+        "idx": 865,
+        "en": "Increases chance of first strike.",
+        "pt": "Aumenta chance de Ataque Inicial."
+      }
+    },
+    {
+      "id": 433,
+      "name": {
+        "idx": 866,
+        "en": "Underdog's Tail",
+        "pt": "Cauda do Azarão"
+      },
+      "desc": {
+        "idx": 867,
+        "en": "Increases chance of fleeing.",
+        "pt": "Aumenta a chance de fuga."
+      }
+    },
+    {
+      "id": 434,
+      "name": {
+        "idx": 868,
+        "en": "Hero's Badge",
+        "pt": "Distintivo Herói"
+      },
+      "desc": {
+        "idx": 869,
+        "en": "Increases SATK, but ATK is halved.",
+        "pt": "Eleva SATK; ATK cai pela metade."
+      }
+    },
+    {
+      "id": 435,
+      "name": {
+        "idx": 870,
+        "en": "Assault Headband",
+        "pt": "Faixa de Assalto"
+      },
+      "desc": {
+        "idx": 871,
+        "en": "The wearer acts at the start of battle.",
+        "pt": "O usuário age no início da luta."
+      }
+    },
+    {
+      "id": 436,
+      "name": {
+        "idx": 872,
+        "en": "Hero-King's Mask",
+        "pt": "Máscara Rei Herói"
+      },
+      "desc": {
+        "idx": 873,
+        "en": "Raises party's morale.",
+        "pt": "Eleva a moral do grupo."
+      }
+    },
+    {
+      "id": 437,
+      "name": {
+        "idx": 874,
+        "en": "Vanguard Wing",
+        "pt": "Asa de Vanguarda"
+      },
+      "desc": {
+        "idx": 875,
+        "en": "Affects character with Vanguard.",
+        "pt": "Afeta aliado com Vanguarda."
+      }
+    },
+    {
+      "id": 438,
+      "name": {
+        "idx": 876,
+        "en": "Rearguard Wing",
+        "pt": "Asa de Retaguarda"
+      },
+      "desc": {
+        "idx": 877,
+        "en": "Affects character with Rearguard.",
+        "pt": "Afeta aliado com Retaguarda."
+      }
+    },
+    {
+      "id": 439,
+      "name": {
+        "idx": 878,
+        "en": "promis word",
+        "pt": "palavra promessa"
+      },
+      "desc": {
+        "idx": 879,
+        "en": "not use",
+        "pt": "não usar"
+      }
+    },
+    {
+      "id": 446,
+      "name": {
+        "idx": 892,
+        "en": "(Wpn Effect Boost)",
+        "pt": "(Aum. Efeito Arma)"
+      },
+      "desc": null
+    },
+    {
+      "id": 447,
+      "name": {
+        "idx": 894,
+        "en": "(Armor Effect Boost)",
+        "pt": "(Aum. Efeito Armad.)"
+      },
+      "desc": null
+    },
+    {
+      "id": 448,
+      "name": {
+        "idx": 896,
+        "en": "(Ability Proc Up)",
+        "pt": "(Aum. Ativação Hab.)"
+      },
+      "desc": null
+    },
+    {
+      "id": 449,
+      "name": {
+        "idx": 898,
+        "en": "(First)",
+        "pt": "(Primeiro)"
+      },
+      "desc": null
+    },
+    {
+      "id": 450,
+      "name": {
+        "idx": 900,
+        "en": "(Last)",
+        "pt": "(Último)"
+      },
+      "desc": null
+    },
+    {
+      "id": 451,
+      "name": {
+        "idx": 902,
+        "en": "(+ATK on death)",
+        "pt": "(+ATK ao morrer)"
+      },
+      "desc": null
+    },
+    {
+      "id": 452,
+      "name": {
+        "idx": 904,
+        "en": "(+DEF on death)",
+        "pt": "(+DEF ao morrer)"
+      },
+      "desc": null
+    },
+    {
+      "id": 453,
+      "name": {
+        "idx": 906,
+        "en": "(+ATK)",
+        "pt": "(+ATK)"
+      },
+      "desc": null
+    },
+    {
+      "id": 454,
+      "name": {
+        "idx": 908,
+        "en": "(+DEF)",
+        "pt": "(+DEF)"
+      },
+      "desc": null
+    },
+    {
+      "id": 455,
+      "name": {
+        "idx": 910,
+        "en": "(+AGI)",
+        "pt": "(+AGI)"
+      },
+      "desc": null
+    },
+    {
+      "id": 456,
+      "name": {
+        "idx": 912,
+        "en": "(Regen)",
+        "pt": "(Regen)"
+      },
+      "desc": null
+    },
+    {
+      "id": 457,
+      "name": {
+        "idx": 914,
+        "en": "(+Stats)",
+        "pt": "(+Atributos)"
+      },
+      "desc": null
+    },
+    {
+      "id": 458,
+      "name": {
+        "idx": 916,
+        "en": "(Move First)",
+        "pt": "(Agir Primeiro)"
+      },
+      "desc": null
+    },
+    {
+      "id": 459,
+      "name": {
+        "idx": 918,
+        "en": "(Morale +1)",
+        "pt": "(Moral +1)"
+      },
+      "desc": null
+    },
+    {
+      "id": 460,
+      "name": {
+        "idx": 920,
+        "en": "(BP +1)",
+        "pt": "(BP +1)"
+      },
+      "desc": null
+    },
+    {
+      "id": 461,
+      "name": {
+        "idx": 922,
+        "en": "(BP +2)",
+        "pt": "(BP +2)"
+      },
+      "desc": null
+    },
+    {
+      "id": 463,
+      "name": {
+        "idx": 926,
+        "en": "(Damage +)",
+        "pt": "(Dano +)"
+      },
+      "desc": null
+    },
+    {
+      "id": 464,
+      "name": {
+        "idx": 928,
+        "en": "(Damage ++)",
+        "pt": "(Dano ++)"
+      },
+      "desc": null
+    },
+    {
+      "id": 465,
+      "name": {
+        "idx": 930,
+        "en": "(Immediate Action)",
+        "pt": "(Ação Imediata)"
+      },
+      "desc": null
+    },
+    {
+      "id": 466,
+      "name": {
+        "idx": 932,
+        "en": "(Act Fast)",
+        "pt": "(Agir Rápido)"
+      },
+      "desc": null
+    },
+    {
+      "id": 467,
+      "name": {
+        "idx": 934,
+        "en": "(Impenetrable)",
+        "pt": "(Impenetrável)"
+      },
+      "desc": null
+    },
+    {
+      "id": 468,
+      "name": {
+        "idx": 936,
+        "en": "(0 Dmg when Defend)",
+        "pt": "(0 Dano ao Defender)"
+      },
+      "desc": null
+    },
+    {
+      "id": 469,
+      "name": {
+        "idx": 938,
+        "en": "(No GP Loss)",
+        "pt": "(Sem Perda de GP)"
+      },
+      "desc": null
+    },
+    {
+      "id": 470,
+      "name": {
+        "idx": 940,
+        "en": "(Less GP Loss)",
+        "pt": "(Menor Perda GP)"
+      },
+      "desc": null
+    },
+    {
+      "id": 471,
+      "name": {
+        "idx": 942,
+        "en": "(Turn End if Defend)",
+        "pt": "(Fim Turno Defender)"
+      },
+      "desc": null
+    },
+    {
+      "id": 472,
+      "name": {
+        "idx": 944,
+        "en": "(Back Immunity)",
+        "pt": "(Imune pelas Costas)"
+      },
+      "desc": null
+    },
+    {
+      "id": 473,
+      "name": {
+        "idx": 946,
+        "en": "(Ability Immunity)",
+        "pt": "(Imune a Habilidad.)"
+      },
+      "desc": null
+    },
+    {
+      "id": 474,
+      "name": {
+        "idx": 948,
+        "en": "(Revive at 0 HP)",
+        "pt": "(Reviver com 0 HP)"
+      },
+      "desc": null
+    },
+    {
+      "id": 475,
+      "name": {
+        "idx": 950,
+        "en": "(Action if Damaged)",
+        "pt": "(Ação se Ferido)"
+      },
+      "desc": null
+    },
+    {
+      "id": 476,
+      "name": {
+        "idx": 952,
+        "en": "(Move if Damaged)",
+        "pt": "(Mover se Ferido)"
+      },
+      "desc": null
+    },
+    {
+      "id": 477,
+      "name": {
+        "idx": 954,
+        "en": "(Coop Interrupt)",
+        "pt": "(Interr. Co-op)"
+      },
+      "desc": null
+    },
+    {
+      "id": 478,
+      "name": {
+        "idx": 956,
+        "en": "(Attack Up)",
+        "pt": "(Ataque +)"
+      },
+      "desc": null
+    },
+    {
+      "id": 479,
+      "name": {
+        "idx": 958,
+        "en": "(Defense Up)",
+        "pt": "(Defesa +)"
+      },
+      "desc": null
+    },
+    {
+      "id": 480,
+      "name": {
+        "idx": 960,
+        "en": "(Major SP Shield)",
+        "pt": "(Escudo SP Maior)"
+      },
+      "desc": null
+    },
+    {
+      "id": 481,
+      "name": {
+        "idx": 962,
+        "en": "(Minor SP Shield)",
+        "pt": "(Escudo SP Menor)"
+      },
+      "desc": null
+    },
+    {
+      "id": 482,
+      "name": {
+        "idx": 964,
+        "en": "(Physical Reduction)",
+        "pt": "(Redução Física)"
+      },
+      "desc": null
+    },
+    {
+      "id": 483,
+      "name": {
+        "idx": 966,
+        "en": "(Physical Immune 1)",
+        "pt": "(Imune Físico 1)"
+      },
+      "desc": null
+    },
+    {
+      "id": 484,
+      "name": {
+        "idx": 968,
+        "en": "(Physical Immune 2)",
+        "pt": "(Imune Físico 2)"
+      },
+      "desc": null
+    },
+    {
+      "id": 485,
+      "name": {
+        "idx": 970,
+        "en": "(Debuff Immune)",
+        "pt": "(Imune Penalidades)"
+      },
+      "desc": null
+    },
+    {
+      "id": 495,
+      "name": {
+        "idx": 990,
+        "en": "White Ore",
+        "pt": "Minério Branco"
+      },
+      "desc": {
+        "idx": 991,
+        "en": "Non-Elemental",
+        "pt": "Sem Elemento"
+      }
+    },
+    {
+      "id": 496,
+      "name": {
+        "idx": 992,
+        "en": "Red Ore",
+        "pt": "Minério Vermelho"
+      },
+      "desc": {
+        "idx": 993,
+        "en": "Fire Elemental",
+        "pt": "Elemental de Fogo"
+      }
+    },
+    {
+      "id": 497,
+      "name": {
+        "idx": 994,
+        "en": "Blue Ore",
+        "pt": "Minério Azul"
+      },
+      "desc": {
+        "idx": 995,
+        "en": "Water Elemental",
+        "pt": "Elemental de Água"
+      }
+    },
+    {
+      "id": 498,
+      "name": {
+        "idx": 996,
+        "en": "Yellow Ore",
+        "pt": "Minério Amarelo"
+      },
+      "desc": {
+        "idx": 997,
+        "en": "Earth Elemental",
+        "pt": "Elemental de Terra"
+      }
+    },
+    {
+      "id": 499,
+      "name": {
+        "idx": 998,
+        "en": "Green Ore",
+        "pt": "Minério Verde"
+      },
+      "desc": {
+        "idx": 999,
+        "en": "Air Elemental",
+        "pt": "Elemental de Ar"
+      }
+    },
+    {
+      "id": 500,
+      "name": {
+        "idx": 1000,
+        "en": "Hard Claw",
+        "pt": "Garra Dura"
+      },
+      "desc": {
+        "idx": 1001,
+        "en": "STR +1",
+        "pt": "STR +1"
+      }
+    },
+    {
+      "id": 501,
+      "name": {
+        "idx": 1002,
+        "en": "Soft Hide",
+        "pt": "Couro Macio"
+      },
+      "desc": {
+        "idx": 1003,
+        "en": "VIT +1",
+        "pt": "VIT +1"
+      }
+    },
+    {
+      "id": 502,
+      "name": {
+        "idx": 1004,
+        "en": "Light Feather",
+        "pt": "Pena Leve"
+      },
+      "desc": {
+        "idx": 1005,
+        "en": "AGI +1",
+        "pt": "AGI +1"
+      }
+    },
+    {
+      "id": 503,
+      "name": {
+        "idx": 1006,
+        "en": "Broken Horn",
+        "pt": "Chifre Quebrado"
+      },
+      "desc": {
+        "idx": 1007,
+        "en": "WIS +1",
+        "pt": "WIS +1"
+      }
+    },
+    {
+      "id": 504,
+      "name": {
+        "idx": 1008,
+        "en": "Steel Claw",
+        "pt": "Garra de Aço"
+      },
+      "desc": {
+        "idx": 1009,
+        "en": "STR +5%",
+        "pt": "STR +5%"
+      }
+    },
+    {
+      "id": 505,
+      "name": {
+        "idx": 1010,
+        "en": "Flabby Hide",
+        "pt": "Couro Flácido"
+      },
+      "desc": {
+        "idx": 1011,
+        "en": "VIT +5%",
+        "pt": "VIT +5%"
+      }
+    },
+    {
+      "id": 506,
+      "name": {
+        "idx": 1012,
+        "en": "Ragged Feather",
+        "pt": "Pena Gasta"
+      },
+      "desc": {
+        "idx": 1013,
+        "en": "AGI +5%",
+        "pt": "AGI +5%"
+      }
+    },
+    {
+      "id": 507,
+      "name": {
+        "idx": 1014,
+        "en": "Twisted Horn",
+        "pt": "Chifre Retorcido"
+      },
+      "desc": {
+        "idx": 1015,
+        "en": "WIS +5%",
+        "pt": "WIS +5%"
+      }
+    },
+    {
+      "id": 508,
+      "name": {
+        "idx": 1016,
+        "en": "Mysterious Liquid",
+        "pt": "Líquido Misterioso"
+      },
+      "desc": {
+        "idx": 1017,
+        "en": "HP +10%",
+        "pt": "HP +10%"
+      }
+    },
+    {
+      "id": 509,
+      "name": {
+        "idx": 1018,
+        "en": "Mysterious Crystal",
+        "pt": "Cristal Misterioso"
+      },
+      "desc": {
+        "idx": 1019,
+        "en": "SP +10%",
+        "pt": "SP +10%"
+      }
+    },
+    {
+      "id": 510,
+      "name": {
+        "idx": 1020,
+        "en": "Beastlord's Claw",
+        "pt": "Garra Lorde Fera"
+      },
+      "desc": {
+        "idx": 1021,
+        "en": "STR bonus on level up.",
+        "pt": "Bônus de STR ao subir de nível."
+      }
+    },
+    {
+      "id": 511,
+      "name": {
+        "idx": 1022,
+        "en": "Rare Hide",
+        "pt": "Couro Raro"
+      },
+      "desc": {
+        "idx": 1023,
+        "en": "VIT bonus on level up.",
+        "pt": "Bônus de VIT ao subir de nível."
+      }
+    },
+    {
+      "id": 512,
+      "name": {
+        "idx": 1024,
+        "en": "Phoenix Feather",
+        "pt": "Pena de Fênix"
+      },
+      "desc": {
+        "idx": 1025,
+        "en": "AGI bonus on level up.",
+        "pt": "Bônus de AGI ao subir de nível."
+      }
+    },
+    {
+      "id": 513,
+      "name": {
+        "idx": 1026,
+        "en": "Horns of the Beast",
+        "pt": "Chifres da Fera"
+      },
+      "desc": {
+        "idx": 1027,
+        "en": "WIS bonus on level up.",
+        "pt": "Bônus de WIS ao subir de nível."
+      }
+    },
+    {
+      "id": 514,
+      "name": {
+        "idx": 1028,
+        "en": "Ancient Blood",
+        "pt": "Sangue Ancestral"
+      },
+      "desc": {
+        "idx": 1029,
+        "en": "Increase ATK by HP.",
+        "pt": "Aumenta ATK conforme o HP."
+      }
+    },
+    {
+      "id": 515,
+      "name": {
+        "idx": 1030,
+        "en": "Iridescent Pyroxene",
+        "pt": "Piroxênio Furta-cor"
+      },
+      "desc": {
+        "idx": 1031,
+        "en": "Increase SATK by SP.",
+        "pt": "Aumenta SATK conforme o SP."
+      }
+    },
+    {
+      "id": 516,
+      "name": {
+        "idx": 1032,
+        "en": "Reaper's Eye",
+        "pt": "Olho do Ceifador"
+      },
+      "desc": {
+        "idx": 1033,
+        "en": "HP & SP +50% while equipped.",
+        "pt": "HP e SP +50% quando equipado."
+      }
+    },
+    {
+      "id": 517,
+      "name": {
+        "idx": 1034,
+        "en": "Dragon's Wrath",
+        "pt": "Ira do Dragão"
+      },
+      "desc": {
+        "idx": 1035,
+        "en": "STR & VIT +10 while equipped.",
+        "pt": "STR e VIT +10 quando equipado."
+      }
+    },
+    {
+      "id": 518,
+      "name": {
+        "idx": 1036,
+        "en": "Primeval Talon",
+        "pt": "Garra Primordial"
+      },
+      "desc": {
+        "idx": 1037,
+        "en": "STR & AGI +10 while equipped.",
+        "pt": "STR e AGI +10 quando equipado."
+      }
+    },
+    {
+      "id": 519,
+      "name": {
+        "idx": 1038,
+        "en": "Ephemeral Skull",
+        "pt": "Crânio Efêmero"
+      },
+      "desc": {
+        "idx": 1039,
+        "en": "AGI & WIS +10 while equipped.",
+        "pt": "AGI e WIS +10 quando equipado."
+      }
+    },
+    {
+      "id": 520,
+      "name": {
+        "idx": 1040,
+        "en": "Primal Jewel",
+        "pt": "Joia Primal"
+      },
+      "desc": {
+        "idx": 1041,
+        "en": "Core stats +10 while equipped.",
+        "pt": "Atrib. base +10 quando equipado."
+      }
+    },
+    {
+      "id": 521,
+      "name": {
+        "idx": 1042,
+        "en": "N-A",
+        "pt": "N/D"
+      },
+      "desc": null
+    },
+    {
+      "id": 522,
+      "name": {
+        "idx": 1044,
+        "en": "N-A",
+        "pt": "N/D"
+      },
+      "desc": null
+    },
+    {
+      "id": 523,
+      "name": {
+        "idx": 1046,
+        "en": "N-A",
+        "pt": "N/D"
+      },
+      "desc": null
+    },
+    {
+      "id": 524,
+      "name": {
+        "idx": 1048,
+        "en": "N-A",
+        "pt": "N/D"
+      },
+      "desc": null
+    },
+    {
+      "id": 525,
+      "name": {
+        "idx": 1050,
+        "en": "N-A",
+        "pt": "N/D"
+      },
+      "desc": null
+    },
+    {
+      "id": 526,
+      "name": {
+        "idx": 1052,
+        "en": "N-A",
+        "pt": "N/D"
+      },
+      "desc": null
+    },
+    {
+      "id": 527,
+      "name": {
+        "idx": 1054,
+        "en": "N-A",
+        "pt": "N/D"
+      },
+      "desc": null
+    },
+    {
+      "id": 528,
+      "name": {
+        "idx": 1056,
+        "en": "N-A",
+        "pt": "N/D"
+      },
+      "desc": null
+    },
+    {
+      "id": 529,
+      "name": {
+        "idx": 1058,
+        "en": "N-A",
+        "pt": "N/D"
+      },
+      "desc": null
+    },
+    {
+      "id": 530,
+      "name": {
+        "idx": 1060,
+        "en": "N-A",
+        "pt": "N/D"
+      },
+      "desc": null
+    },
+    {
+      "id": 531,
+      "name": {
+        "idx": 1062,
+        "en": "N-A",
+        "pt": "N/D"
+      },
+      "desc": null
+    },
+    {
+      "id": 532,
+      "name": {
+        "idx": 1064,
+        "en": "N-A",
+        "pt": "N/D"
+      },
+      "desc": null
+    },
+    {
+      "id": 533,
+      "name": {
+        "idx": 1066,
+        "en": "N-A",
+        "pt": "N/D"
+      },
+      "desc": null
+    },
+    {
+      "id": 534,
+      "name": {
+        "idx": 1068,
+        "en": "N-A",
+        "pt": "N/D"
+      },
+      "desc": null
+    },
+    {
+      "id": 535,
+      "name": {
+        "idx": 1070,
+        "en": "N-A",
+        "pt": "N/D"
+      },
+      "desc": null
+    },
+    {
+      "id": 536,
+      "name": {
+        "idx": 1072,
+        "en": "N-A",
+        "pt": "N/D"
+      },
+      "desc": null
+    },
+    {
+      "id": 537,
+      "name": {
+        "idx": 1074,
+        "en": "N-A",
+        "pt": "N/D"
+      },
+      "desc": null
+    },
+    {
+      "id": 538,
+      "name": {
+        "idx": 1076,
+        "en": "N-A",
+        "pt": "N/D"
+      },
+      "desc": null
+    },
+    {
+      "id": 539,
+      "name": {
+        "idx": 1078,
+        "en": "N-A",
+        "pt": "N/D"
+      },
+      "desc": null
+    },
+    {
+      "id": 540,
+      "name": {
+        "idx": 1080,
+        "en": "N-A",
+        "pt": "N/D"
+      },
+      "desc": null
+    },
+    {
+      "id": 541,
+      "name": {
+        "idx": 1082,
+        "en": "N-A",
+        "pt": "N/D"
+      },
+      "desc": null
+    },
+    {
+      "id": 542,
+      "name": {
+        "idx": 1084,
+        "en": "N-A",
+        "pt": "N/D"
+      },
+      "desc": null
+    },
+    {
+      "id": 543,
+      "name": {
+        "idx": 1086,
+        "en": "N-A",
+        "pt": "N/D"
+      },
+      "desc": null
+    },
+    {
+      "id": 544,
+      "name": {
+        "idx": 1088,
+        "en": "N-A",
+        "pt": "N/D"
+      },
+      "desc": null
+    },
+    {
+      "id": 545,
+      "name": {
+        "idx": 1090,
+        "en": "W.A.F. Orders 1",
+        "pt": "Ordens da Frente 1"
+      },
+      "desc": {
+        "idx": 1091,
+        "en": "Slay the Azure Sea.",
+        "pt": "Abater o Mar Celeste."
+      }
+    },
+    {
+      "id": 546,
+      "name": {
+        "idx": 1092,
+        "en": "W.A.F. Orders 2",
+        "pt": "Ordens da Frente 2"
+      },
+      "desc": {
+        "idx": 1093,
+        "en": "Slay the Golden Earth.",
+        "pt": "Abater a Terra Dourada."
+      }
+    },
+    {
+      "id": 547,
+      "name": {
+        "idx": 1094,
+        "en": "W.A.F. Orders 3",
+        "pt": "Ordens da Frente 3"
+      },
+      "desc": {
+        "idx": 1095,
+        "en": "Attend the three-way talks.",
+        "pt": "Ir às negociações tripartites."
+      }
+    },
+    {
+      "id": 548,
+      "name": {
+        "idx": 1096,
+        "en": "W.A.F. Orders 4",
+        "pt": "Ordens da Frente 4"
+      },
+      "desc": {
+        "idx": 1097,
+        "en": "Resurrect Kyrie Illunis.",
+        "pt": "Ressuscitar Kyrie Illunis."
+      }
+    },
+    {
+      "id": 549,
+      "name": {
+        "idx": 1098,
+        "en": "W.A.F. Orders 5",
+        "pt": "Ordens da Frente 5"
+      },
+      "desc": {
+        "idx": 1099,
+        "en": "Slay the Jade Zephyr.",
+        "pt": "Abater o Zéfiro de Jade."
+      }
+    },
+    {
+      "id": 550,
+      "name": {
+        "idx": 1100,
+        "en": "W.A.F. Orders 6",
+        "pt": "Ordens da Frente 6"
+      },
+      "desc": {
+        "idx": 1101,
+        "en": "Speak with Lacertus Rex.",
+        "pt": "Falar com Lacertus Rex."
+      }
+    },
+    {
+      "id": 551,
+      "name": {
+        "idx": 1102,
+        "en": "W.A.F. Orders 7",
+        "pt": "Ordens da Frente 7"
+      },
+      "desc": {
+        "idx": 1103,
+        "en": "Journey to the Primal Cataract.",
+        "pt": "Ir até a Catarata Primal."
+      }
+    },
+    {
+      "id": 552,
+      "name": {
+        "idx": 1104,
+        "en": "W.A.F. Orders 8",
+        "pt": "Ordens da Frente 8"
+      },
+      "desc": null
+    },
+    {
+      "id": 553,
+      "name": {
+        "idx": 1106,
+        "en": "W.A.F. Orders 9",
+        "pt": "Ordens da Frente 9"
+      },
+      "desc": null
+    },
+    {
+      "id": 554,
+      "name": {
+        "idx": 1108,
+        "en": "W.A.F. Orders 10",
+        "pt": "Ordens da Frente 10"
+      },
+      "desc": null
+    },
+    {
+      "id": 555,
+      "name": {
+        "idx": 1110,
+        "en": "W.A.F. Flyer 1",
+        "pt": "Panfleto Frente 1"
+      },
+      "desc": {
+        "idx": 1111,
+        "en": "New Member: Kyrie Illunis",
+        "pt": "Novo Membro: Kyrie Illunis"
+      }
+    },
+    {
+      "id": 556,
+      "name": {
+        "idx": 1112,
+        "en": "W.A.F. Flyer 2",
+        "pt": "Panfleto Frente 2"
+      },
+      "desc": {
+        "idx": 1113,
+        "en": "New Member: Taupy Toplan",
+        "pt": "Novo Membro: Taupy Toplan"
+      }
+    },
+    {
+      "id": 557,
+      "name": {
+        "idx": 1114,
+        "en": "W.A.F. Flyer 3",
+        "pt": "Panfleto Frente 3"
+      },
+      "desc": {
+        "idx": 1115,
+        "en": "New Member: Agan Mardrus",
+        "pt": "Novo Membro: Agan Mardrus"
+      }
+    },
+    {
+      "id": 558,
+      "name": {
+        "idx": 1116,
+        "en": "W.A.F. Flyer 4",
+        "pt": "Panfleto Frente 4"
+      },
+      "desc": {
+        "idx": 1117,
+        "en": "New Member: Naja Gref",
+        "pt": "Novo Membro: Naja Gref"
+      }
+    },
+    {
+      "id": 559,
+      "name": {
+        "idx": 1118,
+        "en": "W.A.F. Flyer 5",
+        "pt": "Panfleto Frente 5"
+      },
+      "desc": null
+    },
+    {
+      "id": 560,
+      "name": {
+        "idx": 1120,
+        "en": "W.A.F. Flyer 6",
+        "pt": "Panfleto Frente 6"
+      },
+      "desc": null
+    },
+    {
+      "id": 561,
+      "name": {
+        "idx": 1122,
+        "en": "W.A.F. Flyer 7",
+        "pt": "Panfleto Frente 7"
+      },
+      "desc": null
+    },
+    {
+      "id": 562,
+      "name": {
+        "idx": 1124,
+        "en": "W.A.F. Flyer 8",
+        "pt": "Panfleto Frente 8"
+      },
+      "desc": null
+    },
+    {
+      "id": 563,
+      "name": {
+        "idx": 1126,
+        "en": "W.A.F. Flyer 9",
+        "pt": "Panfleto Frente 9"
+      },
+      "desc": null
+    },
+    {
+      "id": 564,
+      "name": {
+        "idx": 1128,
+        "en": "W.A.F. Flyer 10",
+        "pt": "Panfleto Frente 10"
+      },
+      "desc": null
+    },
+    {
+      "id": 565,
+      "name": {
+        "idx": 1130,
+        "en": "Beastlord Sceptre 1",
+        "pt": "Cetro Lorde Fera 1"
+      },
+      "desc": {
+        "idx": 1131,
+        "en": "Sceptre of Ursa Rex.",
+        "pt": "Cetro de Ursa Rex."
+      }
+    },
+    {
+      "id": 566,
+      "name": {
+        "idx": 1132,
+        "en": "Beastlord Sceptre 2",
+        "pt": "Cetro Lorde Fera 2"
+      },
+      "desc": {
+        "idx": 1133,
+        "en": "Sceptre of Porcus Rex.",
+        "pt": "Cetro de Porcus Rex."
+      }
+    },
+    {
+      "id": 567,
+      "name": {
+        "idx": 1134,
+        "en": "Mysterious Sceptre",
+        "pt": "Cetro Misterioso"
+      },
+      "desc": {
+        "idx": 1135,
+        "en": "Sceptre requested by Felis Rex.",
+        "pt": "Cetro pedido por Felis Rex."
+      }
+    },
+    {
+      "id": 568,
+      "name": {
+        "idx": 1136,
+        "en": "Beastlord Sceptre 4",
+        "pt": "Cetro Lorde Fera 4"
+      },
+      "desc": {
+        "idx": 1137,
+        "en": "Sceptre of Rana Rex.",
+        "pt": "Cetro de Rana Rex."
+      }
+    },
+    {
+      "id": 569,
+      "name": {
+        "idx": 1138,
+        "en": "Beastlord Sceptre 5",
+        "pt": "Cetro Lorde Fera 5"
+      },
+      "desc": {
+        "idx": 1139,
+        "en": "Sceptre of Felis Rex.",
+        "pt": "Cetro de Felis Rex."
+      }
+    },
+    {
+      "id": 570,
+      "name": {
+        "idx": 1140,
+        "en": "Beastlord Sceptre 6",
+        "pt": "Cetro Lorde Fera 6"
+      },
+      "desc": {
+        "idx": 1141,
+        "en": "Sceptre of Serpens Rex.",
+        "pt": "Cetro de Serpens Rex."
+      }
+    },
+    {
+      "id": 571,
+      "name": {
+        "idx": 1142,
+        "en": "Beastlord Sceptre 7",
+        "pt": "Cetro Lorde Fera 7"
+      },
+      "desc": {
+        "idx": 1143,
+        "en": "Sceptre of Aquila Rex.",
+        "pt": "Cetro de Aquila Rex."
+      }
+    },
+    {
+      "id": 572,
+      "name": {
+        "idx": 1144,
+        "en": "Beastlord Sceptre 8",
+        "pt": "Cetro Lorde Fera 8"
+      },
+      "desc": {
+        "idx": 1145,
+        "en": "Sceptre of Pistris Rex.",
+        "pt": "Cetro de Pistris Rex."
+      }
+    },
+    {
+      "id": 573,
+      "name": {
+        "idx": 1146,
+        "en": "Beastlord Sceptre 9",
+        "pt": "Cetro Lorde Fera 9"
+      },
+      "desc": {
+        "idx": 1147,
+        "en": "Sceptre of Elephas Rex.",
+        "pt": "Cetro de Elephas Rex."
+      }
+    },
+    {
+      "id": 574,
+      "name": {
+        "idx": 1148,
+        "en": "Beastlord Sceptre 10",
+        "pt": "Cetro Lorde Fera 10"
+      },
+      "desc": {
+        "idx": 1149,
+        "en": "Sceptre of Noctua Rex.",
+        "pt": "Cetro de Noctua Rex."
+      }
+    },
+    {
+      "id": 575,
+      "name": {
+        "idx": 1150,
+        "en": "Beastlord Sceptre 11",
+        "pt": "Cetro Lorde Fera 11"
+      },
+      "desc": {
+        "idx": 1151,
+        "en": "Sceptre of Lacertus Rex.",
+        "pt": "Cetro de Lacertus Rex."
+      }
+    },
+    {
+      "id": 576,
+      "name": {
+        "idx": 1152,
+        "en": "Beastlord Sceptre 12",
+        "pt": "Cetro Lorde Fera 12"
+      },
+      "desc": {
+        "idx": 1153,
+        "en": "Sceptre of an unknown beastlord.",
+        "pt": "Cetro de lorde fera ignoto."
+      }
+    },
+    {
+      "id": 577,
+      "name": {
+        "idx": 1154,
+        "en": "Sandcap Mushrooms",
+        "pt": "Cogumelos Areia"
+      },
+      "desc": {
+        "idx": 1155,
+        "en": "Ingredient requested by Kyrie's uncle.",
+        "pt": "Pedido pelo tio de Kyrie."
+      }
+    },
+    {
+      "id": 578,
+      "name": {
+        "idx": 1156,
+        "en": "Ingredient 2",
+        "pt": "Ingrediente 2"
+      },
+      "desc": null
+    },
+    {
+      "id": 579,
+      "name": {
+        "idx": 1158,
+        "en": "Ingredient 3",
+        "pt": "Ingrediente 3"
+      },
+      "desc": null
+    },
+    {
+      "id": 580,
+      "name": {
+        "idx": 1160,
+        "en": "Ingredient 4",
+        "pt": "Ingrediente 4"
+      },
+      "desc": null
+    },
+    {
+      "id": 581,
+      "name": {
+        "idx": 1162,
+        "en": "Ingredient 5",
+        "pt": "Ingrediente 5"
+      },
+      "desc": null
+    },
+    {
+      "id": 582,
+      "name": {
+        "idx": 1164,
+        "en": "Ingredient 6",
+        "pt": "Ingrediente 6"
+      },
+      "desc": null
+    },
+    {
+      "id": 583,
+      "name": {
+        "idx": 1166,
+        "en": "Ingredient 7",
+        "pt": "Ingrediente 7"
+      },
+      "desc": null
+    },
+    {
+      "id": 584,
+      "name": {
+        "idx": 1168,
+        "en": "Ingredient 8",
+        "pt": "Ingrediente 8"
+      },
+      "desc": null
+    },
+    {
+      "id": 585,
+      "name": {
+        "idx": 1170,
+        "en": "Ingredient 9",
+        "pt": "Ingrediente 9"
+      },
+      "desc": null
+    },
+    {
+      "id": 586,
+      "name": {
+        "idx": 1172,
+        "en": "Ingredient 10",
+        "pt": "Ingrediente 10"
+      },
+      "desc": null
+    },
+    {
+      "id": 587,
+      "name": {
+        "idx": 1174,
+        "en": "Ingredient 11",
+        "pt": "Ingrediente 11"
+      },
+      "desc": null
+    },
+    {
+      "id": 588,
+      "name": {
+        "idx": 1176,
+        "en": "Ingredient 12",
+        "pt": "Ingrediente 12"
+      },
+      "desc": null
+    },
+    {
+      "id": 589,
+      "name": {
+        "idx": 1178,
+        "en": "Ingredient 13",
+        "pt": "Ingrediente 13"
+      },
+      "desc": null
+    },
+    {
+      "id": 590,
+      "name": {
+        "idx": 1180,
+        "en": "Ingredient 14",
+        "pt": "Ingrediente 14"
+      },
+      "desc": null
+    },
+    {
+      "id": 591,
+      "name": {
+        "idx": 1182,
+        "en": "Ingredient 15",
+        "pt": "Ingrediente 15"
+      },
+      "desc": null
+    },
+    {
+      "id": 592,
+      "name": {
+        "idx": 1184,
+        "en": "Ingredient 16",
+        "pt": "Ingrediente 16"
+      },
+      "desc": null
+    },
+    {
+      "id": 593,
+      "name": {
+        "idx": 1186,
+        "en": "Ingredient 17",
+        "pt": "Ingrediente 17"
+      },
+      "desc": null
+    },
+    {
+      "id": 594,
+      "name": {
+        "idx": 1188,
+        "en": "Ingredient 18",
+        "pt": "Ingrediente 18"
+      },
+      "desc": null
+    },
+    {
+      "id": 595,
+      "name": {
+        "idx": 1190,
+        "en": "Ingredient 19",
+        "pt": "Ingrediente 19"
+      },
+      "desc": null
+    },
+    {
+      "id": 596,
+      "name": {
+        "idx": 1192,
+        "en": "Ingredient 20",
+        "pt": "Ingrediente 20"
+      },
+      "desc": null
+    },
+    {
+      "id": 597,
+      "name": {
+        "idx": 1194,
+        "en": "Storeroom Key",
+        "pt": "Chave do Depósito"
+      },
+      "desc": {
+        "idx": 1195,
+        "en": "Key to the Zifnir's storeroom.",
+        "pt": "Chave do depósito do Zifnir."
+      }
+    },
+    {
+      "id": 598,
+      "name": {
+        "idx": 1196,
+        "en": "Silvervine",
+        "pt": "Erva-Prata"
+      },
+      "desc": {
+        "idx": 1197,
+        "en": "A type of catnip requested by Felis Rex.",
+        "pt": "Erva-gateira pedida por Felis Rex."
+      }
+    },
+    {
+      "id": 599,
+      "name": {
+        "idx": 1198,
+        "en": "Earth Stone",
+        "pt": "Pedra da Terra"
+      },
+      "desc": {
+        "idx": 1199,
+        "en": "A mysterious yellow jewel.",
+        "pt": "Uma misteriosa joia amarela."
+      }
+    },
+    {
+      "id": 600,
+      "name": {
+        "idx": 1200,
+        "en": "Water Stone",
+        "pt": "Pedra da Água"
+      },
+      "desc": {
+        "idx": 1201,
+        "en": "A mysterious blue jewel.",
+        "pt": "Uma misteriosa joia azul."
+      }
+    },
+    {
+      "id": 601,
+      "name": {
+        "idx": 1202,
+        "en": "Air Stone",
+        "pt": "Pedra do Ar"
+      },
+      "desc": {
+        "idx": 1203,
+        "en": "A mysterious green jewel.",
+        "pt": "Uma misteriosa joia verde."
+      }
+    },
+    {
+      "id": 602,
+      "name": {
+        "idx": 1204,
+        "en": "Fire Stone",
+        "pt": "Pedra do Fogo"
+      },
+      "desc": {
+        "idx": 1205,
+        "en": "A mysterious red jewel.",
+        "pt": "Uma misteriosa joia vermelha."
+      }
+    },
+    {
+      "id": 603,
+      "name": {
+        "idx": 1206,
+        "en": "Blue Rose",
+        "pt": "Rosa Azul"
+      },
+      "desc": {
+        "idx": 1207,
+        "en": "A rare rose requested by Felis Rex.",
+        "pt": "Rosa rara pedida por Felis Rex."
+      }
+    },
+    {
+      "id": 604,
+      "name": {
+        "idx": 1208,
+        "en": "Felis Rex Quest Itm3",
+        "pt": "Item Missão Felis 3"
+      },
+      "desc": {
+        "idx": 1209,
+        "en": "Something requested by Felis Rex.",
+        "pt": "Algo pedido por Felis Rex."
+      }
+    },
+    {
+      "id": 605,
+      "name": {
+        "idx": 1210,
+        "en": "Writ of Passage",
+        "pt": "Salvo-Conduto"
+      },
+      "desc": {
+        "idx": 1211,
+        "en": "Grants access to Viteau's Noble Quarter.",
+        "pt": "Dá acesso ao Bairro Nobre."
+      }
+    },
+    {
+      "id": 606,
+      "name": {
+        "idx": 1212,
+        "en": "Book of Light",
+        "pt": "Livro da Luz"
+      },
+      "desc": {
+        "idx": 1213,
+        "en": "First key to Tower of Light's location.",
+        "pt": "1ª chave para a Torre da Luz."
+      }
+    },
+    {
+      "id": 607,
+      "name": {
+        "idx": 1214,
+        "en": "Book of Darkness",
+        "pt": "Livro das Trevas"
+      },
+      "desc": {
+        "idx": 1215,
+        "en": "Second key to Tower of Light's location.",
+        "pt": "2ª chave para a Torre da Luz."
+      }
+    },
+    {
+      "id": 608,
+      "name": {
+        "idx": 1216,
+        "en": "Lever Shaft",
+        "pt": "Eixo de Alavanca"
+      },
+      "desc": {
+        "idx": 1217,
+        "en": "A broken lever.",
+        "pt": "Uma alavanca quebrada."
+      }
+    },
+    {
+      "id": 609,
+      "name": {
+        "idx": 1218,
+        "en": "Treasure Room Key",
+        "pt": "Chave do Tesouro"
+      },
+      "desc": {
+        "idx": 1219,
+        "en": "Key to the Zifnir's treasure room.",
+        "pt": "Chave da sala de tesouro do Zifnir."
+      }
+    },
+    {
+      "id": 610,
+      "name": {
+        "idx": 1220,
+        "en": "Lever Key 1",
+        "pt": "Chave Alavanca 1"
+      },
+      "desc": {
+        "idx": 1221,
+        "en": "Key to a lever at the Botanical Gardens.",
+        "pt": "Chave de alavanca do Jardim Botânico."
+      }
+    },
+    {
+      "id": 611,
+      "name": {
+        "idx": 1222,
+        "en": "Lever Key 2",
+        "pt": "Chave Alavanca 2"
+      },
+      "desc": {
+        "idx": 1223,
+        "en": "Key to a lever at the Botanical Gardens.",
+        "pt": "Chave de alavanca do Jardim Botânico."
+      }
+    },
+    {
+      "id": 612,
+      "name": {
+        "idx": 1224,
+        "en": "Lever Key 3",
+        "pt": "Chave Alavanca 3"
+      },
+      "desc": {
+        "idx": 1225,
+        "en": "Key to a lever at the Botanical Gardens.",
+        "pt": "Chave de alavanca do Jardim Botânico."
+      }
+    },
+    {
+      "id": 613,
+      "name": {
+        "idx": 1226,
+        "en": "Orange Orb",
+        "pt": "Orbe Laranja"
+      },
+      "desc": {
+        "idx": 1227,
+        "en": "Restores teleporter function.",
+        "pt": "Restaura função do teleporte."
+      }
+    },
+    {
+      "id": 614,
+      "name": {
+        "idx": 1228,
+        "en": "Yellow Orb",
+        "pt": "Orbe Amarelo"
+      },
+      "desc": {
+        "idx": 1229,
+        "en": "Restores teleporter function.",
+        "pt": "Restaura função do teleporte."
+      }
+    },
+    {
+      "id": 615,
+      "name": {
+        "idx": 1230,
+        "en": "Green Orb",
+        "pt": "Orbe Verde"
+      },
+      "desc": {
+        "idx": 1231,
+        "en": "Restores teleporter function.",
+        "pt": "Restaura função do teleporte."
+      }
+    },
+    {
+      "id": 616,
+      "name": {
+        "idx": 1232,
+        "en": "Blue Orb",
+        "pt": "Orbe Azul"
+      },
+      "desc": {
+        "idx": 1233,
+        "en": "Restores teleporter function.",
+        "pt": "Restaura função do teleporte."
+      }
+    },
+    {
+      "id": 617,
+      "name": {
+        "idx": 1234,
+        "en": "Cyan Orb",
+        "pt": "Orbe Ciano"
+      },
+      "desc": {
+        "idx": 1235,
+        "en": "Restores teleporter function.",
+        "pt": "Restaura função do teleporte."
+      }
+    },
+    {
+      "id": 618,
+      "name": {
+        "idx": 1236,
+        "en": "Purple Orb",
+        "pt": "Orbe Roxo"
+      },
+      "desc": {
+        "idx": 1237,
+        "en": "Restores teleporter function.",
+        "pt": "Restaura função do teleporte."
+      }
+    },
+    {
+      "id": 619,
+      "name": {
+        "idx": 1238,
+        "en": "Triangular Module 1",
+        "pt": "Módulo Triangular 1"
+      },
+      "desc": {
+        "idx": 1239,
+        "en": "Part of the Ark's triangular panel.",
+        "pt": "Parte do painel triangular da Arca."
+      }
+    },
+    {
+      "id": 620,
+      "name": {
+        "idx": 1240,
+        "en": "Triangular Module 2",
+        "pt": "Módulo Triangular 2"
+      },
+      "desc": {
+        "idx": 1241,
+        "en": "Part of the Ark's triangular panel.",
+        "pt": "Parte do painel triangular da Arca."
+      }
+    },
+    {
+      "id": 621,
+      "name": {
+        "idx": 1242,
+        "en": "Triangular Module 3",
+        "pt": "Módulo Triangular 3"
+      },
+      "desc": {
+        "idx": 1243,
+        "en": "Part of the Ark's triangular panel.",
+        "pt": "Parte do painel triangular da Arca."
+      }
+    },
+    {
+      "id": 622,
+      "name": {
+        "idx": 1244,
+        "en": "Diamond Module 1",
+        "pt": "Módulo Losango 1"
+      },
+      "desc": {
+        "idx": 1245,
+        "en": "Part of the Ark's diamond panel.",
+        "pt": "Parte do painel losango da Arca."
+      }
+    },
+    {
+      "id": 623,
+      "name": {
+        "idx": 1246,
+        "en": "Diamond Module 2",
+        "pt": "Módulo Losango 2"
+      },
+      "desc": {
+        "idx": 1247,
+        "en": "Part of the Ark's diamond panel.",
+        "pt": "Parte do painel losango da Arca."
+      }
+    },
+    {
+      "id": 624,
+      "name": {
+        "idx": 1248,
+        "en": "Diamond Module 3",
+        "pt": "Módulo Losango 3"
+      },
+      "desc": {
+        "idx": 1249,
+        "en": "Part of the Ark's diamond panel.",
+        "pt": "Parte do painel losango da Arca."
+      }
+    },
+    {
+      "id": 625,
+      "name": {
+        "idx": 1250,
+        "en": "Diamond Module 4",
+        "pt": "Módulo Losango 4"
+      },
+      "desc": {
+        "idx": 1251,
+        "en": "Part of the Ark's diamond panel.",
+        "pt": "Parte do painel losango da Arca."
+      }
+    },
+    {
+      "id": 626,
+      "name": {
+        "idx": 1252,
+        "en": "Rectangular Module 1",
+        "pt": "Módulo Retângulo 1"
+      },
+      "desc": {
+        "idx": 1253,
+        "en": "Part of the Ark's rectangular panel.",
+        "pt": "Parte do painel retangular da Arca."
+      }
+    },
+    {
+      "id": 627,
+      "name": {
+        "idx": 1254,
+        "en": "Rectangular Module 2",
+        "pt": "Módulo Retângulo 2"
+      },
+      "desc": {
+        "idx": 1255,
+        "en": "Part of the Ark's rectangular panel.",
+        "pt": "Parte do painel retangular da Arca."
+      }
+    },
+    {
+      "id": 628,
+      "name": {
+        "idx": 1256,
+        "en": "Rectangular Module 3",
+        "pt": "Módulo Retângulo 3"
+      },
+      "desc": {
+        "idx": 1257,
+        "en": "Part of the Ark's rectangular panel.",
+        "pt": "Parte do painel retangular da Arca."
+      }
+    },
+    {
+      "id": 629,
+      "name": {
+        "idx": 1258,
+        "en": "Rectangular Module 4",
+        "pt": "Módulo Retângulo 4"
+      },
+      "desc": {
+        "idx": 1259,
+        "en": "Part of the Ark's rectangular panel.",
+        "pt": "Parte do painel retangular da Arca."
+      }
+    },
+    {
+      "id": 630,
+      "name": {
+        "idx": 1260,
+        "en": "Kingwhale Bone",
+        "pt": "Osso Baleia-Rei"
+      },
+      "desc": {
+        "idx": 1261,
+        "en": "Proof for the Rite of Ascension.",
+        "pt": "Prova para o Rito de Ascensão."
+      }
+    },
+    {
+      "id": 631,
+      "name": {
+        "idx": 1262,
+        "en": "Divine Ear Pick",
+        "pt": "Limpa-Ouvido Divino"
+      },
+      "desc": {
+        "idx": 1263,
+        "en": "Item requested by Felis Rex.",
+        "pt": "Item pedido por Felis Rex."
+      }
+    },
+    {
+      "id": 632,
+      "name": {
+        "idx": 1264,
+        "en": "Tan Gloves",
+        "pt": "Luvas Bege"
+      },
+      "desc": {
+        "idx": 1265,
+        "en": "Taupy won these in a brutal melee.",
+        "pt": "Taupy ganhou em luta brutal."
+      }
+    },
+    {
+      "id": 633,
+      "name": {
+        "idx": 1266,
+        "en": "Crimson Gloves",
+        "pt": "Luvas Carmesim"
+      },
+      "desc": {
+        "idx": 1267,
+        "en": "Taupy won these in a brutal melee.",
+        "pt": "Taupy ganhou em luta brutal."
+      }
+    },
+    {
+      "id": 634,
+      "name": {
+        "idx": 1268,
+        "en": "Onyx Gloves",
+        "pt": "Luvas Ônix"
+      },
+      "desc": {
+        "idx": 1269,
+        "en": "Taupy won these in a brutal melee.",
+        "pt": "Taupy ganhou em luta brutal."
+      }
+    },
+    {
+      "id": 635,
+      "name": {
+        "idx": 1270,
+        "en": "Letter",
+        "pt": "Carta"
+      },
+      "desc": {
+        "idx": 1271,
+        "en": "Letter entrusted to you for delivery.",
+        "pt": "Carta confiada a você para entrega."
+      }
+    },
+    {
+      "id": 636,
+      "name": {
+        "idx": 1272,
+        "en": "Pendant",
+        "pt": "Pingente"
+      },
+      "desc": {
+        "idx": 1273,
+        "en": "Item entrusted to you for delivery.",
+        "pt": "Item confiado a você para entrega."
+      }
+    },
+    {
+      "id": 637,
+      "name": {
+        "idx": 1274,
+        "en": "Note",
+        "pt": "Bilhete"
+      },
+      "desc": {
+        "idx": 1275,
+        "en": "Message entrusted to you for delivery.",
+        "pt": "Recado confiado a você para entrega."
+      }
+    },
+    {
+      "id": 638,
+      "name": {
+        "idx": 1276,
+        "en": "Small Package",
+        "pt": "Pacote Pequeno"
+      },
+      "desc": {
+        "idx": 1277,
+        "en": "Cloth-wrapped package entrusted to you.",
+        "pt": "Pacote em pano confiado a você."
+      }
+    },
+    {
+      "id": 645,
+      "name": {
+        "idx": 1290,
+        "en": "I FEEL LIKE...",
+        "pt": "SINTO QUE..."
+      },
+      "desc": {
+        "idx": 1291,
+        "en": "IS IT OKAY TO...",
+        "pt": "SERÁ QUE POSSO..."
+      }
+    },
+    {
+      "id": 646,
+      "name": {
+        "idx": 1292,
+        "en": "YOU CAN'T STOP...",
+        "pt": "NÃO PODE PARAR..."
+      },
+      "desc": {
+        "idx": 1293,
+        "en": "LET'S JUST PLAY...",
+        "pt": "VAMOS SÓ BRINCAR..."
+      }
+    },
+    {
+      "id": 647,
+      "name": {
+        "idx": 1294,
+        "en": "LET'S GET GOING.",
+        "pt": "VAMOS INDO."
+      },
+      "desc": {
+        "idx": 1295,
+        "en": "I WON'T LEAVE...",
+        "pt": "NÃO VOU DEIXAR..."
+      }
+    },
+    {
+      "id": 648,
+      "name": {
+        "idx": 1296,
+        "en": "I'M THROUGH...",
+        "pt": "JÁ CANSEI DE..."
+      },
+      "desc": {
+        "idx": 1297,
+        "en": "YOU'VE GOT TO...",
+        "pt": "VOCÊ PRECISA..."
+      }
+    },
+    {
+      "id": 649,
+      "name": {
+        "idx": 1298,
+        "en": "THAT WON'T WORK...",
+        "pt": "ISSO NÃO VAI DAR..."
+      },
+      "desc": {
+        "idx": 1299,
+        "en": "IT'S PROBABLY...",
+        "pt": "PROVAVELMENTE É..."
+      }
+    },
+    {
+      "id": 665,
+      "name": {
+        "idx": 1330,
+        "en": "THIS MUST BE...",
+        "pt": "ISSO DEVE SER..."
+      },
+      "desc": {
+        "idx": 1331,
+        "en": "CHAAARGE!",
+        "pt": "AVANÇAAAR!"
+      }
+    },
+    {
+      "id": 666,
+      "name": {
+        "idx": 1332,
+        "en": "THERE'S MORE THAN...",
+        "pt": "TEM MAIS DO QUE..."
+      },
+      "desc": {
+        "idx": 1333,
+        "en": "ANNIHILATION,...",
+        "pt": "ANIQUILAÇÃO,..."
+      }
+    },
+    {
+      "id": 667,
+      "name": {
+        "idx": 1334,
+        "en": "NO LOOKING BACK!",
+        "pt": "SEM OLHAR PRA TRÁS!"
+      },
+      "desc": {
+        "idx": 1335,
+        "en": "I'M BLAMING IT...",
+        "pt": "A CULPA É DO..."
+      }
+    },
+    {
+      "id": 668,
+      "name": {
+        "idx": 1336,
+        "en": "KEEP 'EM COMING!",
+        "pt": "PODEM VIR!"
+      },
+      "desc": {
+        "idx": 1337,
+        "en": "CROSSING ME HURTS.",
+        "pt": "MEXER COMIGO DÓI."
+      }
+    },
+    {
+      "id": 669,
+      "name": {
+        "idx": 1338,
+        "en": "ARE YOU TRYING...",
+        "pt": "TÁ TENTANDO..."
+      },
+      "desc": {
+        "idx": 1339,
+        "en": "I SHOP AT A...",
+        "pt": "COMPRO NUMA..."
+      }
+    },
+    {
+      "id": 675,
+      "name": {
+        "idx": 1350,
+        "en": "WAY TO GO, ME.",
+        "pt": "MANDOU BEM, EU."
+      },
+      "desc": {
+        "idx": 1351,
+        "en": "I AM AGAN...",
+        "pt": "EU SOU AGAN..."
+      }
+    },
+    {
+      "id": 676,
+      "name": {
+        "idx": 1352,
+        "en": "TRY NOT TO...",
+        "pt": "TENTE NÃO..."
+      },
+      "desc": {
+        "idx": 1353,
+        "en": "I'M A WHOLE...",
+        "pt": "SOU OUTRO..."
+      }
+    },
+    {
+      "id": 677,
+      "name": {
+        "idx": 1354,
+        "en": "YOU'LL PLAY...",
+        "pt": "VAI JOGAR..."
+      },
+      "desc": {
+        "idx": 1355,
+        "en": "I AIN'T DONE...",
+        "pt": "AINDA NÃO ACABEI..."
+      }
+    },
+    {
+      "id": 678,
+      "name": {
+        "idx": 1356,
+        "en": "LET'S BE...",
+        "pt": "VAMOS SER..."
+      },
+      "desc": {
+        "idx": 1357,
+        "en": "IT'S JUST...",
+        "pt": "É SÓ UM..."
+      }
+    },
+    {
+      "id": 679,
+      "name": {
+        "idx": 1358,
+        "en": "EXIT, STAGE...",
+        "pt": "SAIR DE CENA..."
+      },
+      "desc": {
+        "idx": 1359,
+        "en": "MUST BE MY...",
+        "pt": "DEVE SER MINHA..."
+      }
+    },
+    {
+      "id": 685,
+      "name": {
+        "idx": 1370,
+        "en": "THIS WAS...",
+        "pt": "ISTO FOI..."
+      },
+      "desc": {
+        "idx": 1371,
+        "en": "WELL FOUGHT.",
+        "pt": "BELA LUTA."
+      }
+    },
+    {
+      "id": 686,
+      "name": {
+        "idx": 1372,
+        "en": "THE INITIATIVE...",
+        "pt": "A INICIATIVA..."
+      },
+      "desc": {
+        "idx": 1373,
+        "en": "KILL ME IF...",
+        "pt": "MATE-ME SE..."
+      }
+    },
+    {
+      "id": 687,
+      "name": {
+        "idx": 1374,
+        "en": "....THOUGH IT...",
+        "pt": "....EMBORA..."
+      },
+      "desc": {
+        "idx": 1375,
+        "en": "YOUR LIFE ENDS...",
+        "pt": "SUA VIDA ACABA..."
+      }
+    },
+    {
+      "id": 688,
+      "name": {
+        "idx": 1376,
+        "en": "I NEVER MISS...",
+        "pt": "EU NUNCA ERRO..."
+      },
+      "desc": {
+        "idx": 1377,
+        "en": "ARE YOU EVEN...",
+        "pt": "VOCÊ ESTÁ MESMO..."
+      }
+    },
+    {
+      "id": 689,
+      "name": {
+        "idx": 1378,
+        "en": "I'VE CAST MY...",
+        "pt": "JÁ LANCEI MEU..."
+      },
+      "desc": {
+        "idx": 1379,
+        "en": "KEEP YOUR HANDS...",
+        "pt": "TIRE AS MÃOS..."
+      }
+    },
+    {
+      "id": 695,
+      "name": {
+        "idx": 1390,
+        "en": "ABSOLUTELY...",
+        "pt": "TOTALMENTE..."
+      },
+      "desc": {
+        "idx": 1391,
+        "en": "I PITY YOU.",
+        "pt": "TENHO PENA."
+      }
+    },
+    {
+      "id": 696,
+      "name": {
+        "idx": 1392,
+        "en": "HMMM, WHAT TO...",
+        "pt": "HMMM, O QUE..."
+      },
+      "desc": {
+        "idx": 1393,
+        "en": "THIS IS PAYBACK!",
+        "pt": "ISSO É TROCO!"
+      }
+    },
+    {
+      "id": 697,
+      "name": {
+        "idx": 1394,
+        "en": "NEXT!",
+        "pt": "PRÓXIMO!"
+      },
+      "desc": {
+        "idx": 1395,
+        "en": "YOU'RE NOT TOO...",
+        "pt": "ATÉ QUE VOCÊ..."
+      }
+    },
+    {
+      "id": 698,
+      "name": {
+        "idx": 1396,
+        "en": "I'M AMAZING.",
+        "pt": "SOU INCRÍVEL."
+      },
+      "desc": {
+        "idx": 1397,
+        "en": "YOU'RE AN...",
+        "pt": "VOCÊ É UM..."
+      }
+    },
+    {
+      "id": 699,
+      "name": {
+        "idx": 1398,
+        "en": "ALL THINGS...",
+        "pt": "TODAS AS COISAS..."
+      },
+      "desc": {
+        "idx": 1399,
+        "en": "OOH, WHAT'S...",
+        "pt": "OOH, O QUE É..."
+      }
+    },
+    {
+      "id": 705,
+      "name": {
+        "idx": 1410,
+        "en": "I'M A PROFESSIONAL.",
+        "pt": "SOU PROFISSIONAL."
+      },
+      "desc": {
+        "idx": 1411,
+        "en": "THERE'S MORE...",
+        "pt": "TEM MAIS..."
+      }
+    },
+    {
+      "id": 706,
+      "name": {
+        "idx": 1412,
+        "en": "TIME TO GO TO WORK.",
+        "pt": "HORA DE TRABALHAR."
+      },
+      "desc": {
+        "idx": 1413,
+        "en": "I'LL DO AS I PLEASE.",
+        "pt": "FAÇO O QUE QUISER."
+      }
+    },
+    {
+      "id": 707,
+      "name": {
+        "idx": 1414,
+        "en": "I WOULDN'T BET ON IT.",
+        "pt": "EU NÃO APOSTARIA."
+      },
+      "desc": {
+        "idx": 1415,
+        "en": "SAW THAT COMING!",
+        "pt": "JÁ SABIA DISSO!"
+      }
+    },
+    {
+      "id": 708,
+      "name": {
+        "idx": 1416,
+        "en": "DO I LOOK WORRIED?",
+        "pt": "PAREÇO PREOCUPADO?"
+      },
+      "desc": {
+        "idx": 1417,
+        "en": "SOMETHING HAS...",
+        "pt": "ALGO TEM QUE..."
+      }
+    },
+    {
+      "id": 709,
+      "name": {
+        "idx": 1418,
+        "en": "....A MAN'S GOT TO...",
+        "pt": "....UM HOMEM TEM..."
+      },
+      "desc": {
+        "idx": 1419,
+        "en": "KEEP YOUR FILTHY...",
+        "pt": "TIRE SUAS PATAS..."
+      }
+    }
+  ]
+}

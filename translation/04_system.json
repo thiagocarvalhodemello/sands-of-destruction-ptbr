@@ -1,0 +1,1418 @@
+{
+  "5_field_system": [
+    {
+      "pos": 0,
+      "sid": 0,
+      "en": "{STR0}",
+      "pt": "{STR0}"
+    },
+    {
+      "pos": 1,
+      "sid": 1,
+      "en": "Obtained:\r\n{C7}{STR0}{/C}",
+      "pt": "Obtido:\r\n{C7}{STR0}{/C}"
+    },
+    {
+      "pos": 2,
+      "sid": 2,
+      "en": "Found:\r\n{C7}{STR0}{/C}",
+      "pt": "Encontrado:\r\n{C7}{STR0}{/C}"
+    },
+    {
+      "pos": 3,
+      "sid": 3,
+      "en": "Obtained:\r\n{C7}{STR0}{/C}",
+      "pt": "Obtido:\r\n{C7}{STR0}{/C}"
+    },
+    {
+      "pos": 4,
+      "sid": 4,
+      "en": "Use\r\n{C7}{STR0}{/C}?",
+      "pt": "Usar\r\n{C7}{STR0}{/C}?"
+    },
+    {
+      "pos": 5,
+      "sid": 5,
+      "en": "Place\r\n{C7}{STR0}{/C}?",
+      "pt": "Colocar\r\n{C7}{STR0}{/C}?"
+    },
+    {
+      "pos": 6,
+      "sid": 6,
+      "en": "Place\r\n{C7}{STR0}{/C}?",
+      "pt": "Colocar\r\n{C7}{STR0}{/C}?"
+    },
+    {
+      "pos": 7,
+      "sid": 7,
+      "en": "Take\r\n{C7}{STR0}{/C}?",
+      "pt": "Pegar\r\n{C7}{STR0}{/C}?"
+    },
+    {
+      "pos": 8,
+      "sid": 8,
+      "en": "{C7}{STR0}{/C}\r\nused.",
+      "pt": "Você usou\r\n{C7}{STR0}{/C}."
+    },
+    {
+      "pos": 9,
+      "sid": 9,
+      "en": "{C7}{STR0}{/C}\r\nplaced.",
+      "pt": "Você colocou\r\n{C7}{STR0}{/C}."
+    },
+    {
+      "pos": 10,
+      "sid": 10,
+      "en": "{C7}{STR0}{/C}\r\nplaced.",
+      "pt": "Você colocou\r\n{C7}{STR0}{/C}."
+    },
+    {
+      "pos": 11,
+      "sid": 11,
+      "en": "Which {C7}{STR0}{/C}\r\nwould you like to place?",
+      "pt": "Qual {C7}{STR0}{/C}\r\ndeseja colocar?"
+    },
+    {
+      "pos": 12,
+      "sid": 12,
+      "en": "Which would you like to\r\nplace?",
+      "pt": "Qual você gostaria\r\nde colocar?"
+    },
+    {
+      "pos": 13,
+      "sid": 13,
+      "en": "{C7}{STR0}{/C}\r\nremoved.",
+      "pt": "Você removeu\r\n{C7}{STR0}{/C}."
+    },
+    {
+      "pos": 14,
+      "sid": 14,
+      "en": "Insert\r\n{C7}{STR0}{/C}?",
+      "pt": "Inserir\r\n{C7}{STR0}{/C}?"
+    },
+    {
+      "pos": 15,
+      "sid": 15,
+      "en": "Remove\r\n{C7}{STR0}{/C}?",
+      "pt": "Remover\r\n{C7}{STR0}{/C}?"
+    },
+    {
+      "pos": 16,
+      "sid": 16,
+      "en": "Obtained: {C6}{NUM0}{/C} G",
+      "pt": "Obtido: {C6}{NUM0}{/C} G"
+    },
+    {
+      "pos": 17,
+      "sid": 17,
+      "en": "Use {C6}{NUM0}{/C} G?",
+      "pt": "Usar {C6}{NUM0}{/C} G?"
+    },
+    {
+      "pos": 18,
+      "sid": 18,
+      "en": "Pay {C6}{NUM0}{/C} G?",
+      "pt": "Pagar {C6}{NUM0}{/C} G?"
+    },
+    {
+      "pos": 19,
+      "sid": 19,
+      "en": "Found:\r\n{C7}{STR0}{/C}",
+      "pt": "Encontrado:\r\n{C7}{STR0}{/C}"
+    },
+    {
+      "pos": 20,
+      "sid": 20,
+      "en": "Found:\r\n{C6}{NUM0}{/C} G",
+      "pt": "Encontrado:\r\n{C6}{NUM0}{/C} G"
+    },
+    {
+      "pos": 21,
+      "sid": 21,
+      "en": "{C7}{STR0}{/C}",
+      "pt": "{C7}{STR0}{/C}"
+    },
+    {
+      "pos": 22,
+      "sid": 22,
+      "en": "Move to\r\n{C2}{STR0}{/C}.",
+      "pt": "Ir para\r\n{C2}{STR0}{/C}."
+    },
+    {
+      "pos": 23,
+      "sid": 23,
+      "en": "Try to knock the pillar\r\nover?",
+      "pt": "Tentar derrubar\r\no pilar?"
+    },
+    {
+      "pos": 24,
+      "sid": 24,
+      "en": "There is a red lever\r\nhere.",
+      "pt": "Há uma alavanca vermelha\r\naqui."
+    },
+    {
+      "pos": 25,
+      "sid": 25,
+      "en": "There is a blue lever\r\nhere.",
+      "pt": "Há uma alavanca azul\r\naqui."
+    },
+    {
+      "pos": 26,
+      "sid": 26,
+      "en": "There is a green lever\r\nhere.",
+      "pt": "Há uma alavanca verde\r\naqui."
+    },
+    {
+      "pos": 27,
+      "sid": 27,
+      "en": "There is a white lever\r\nhere.",
+      "pt": "Há uma alavanca branca\r\naqui."
+    },
+    {
+      "pos": 28,
+      "sid": 28,
+      "en": "It won't budge without\r\na key.",
+      "pt": "Não se move sem\r\numa chave."
+    },
+    {
+      "pos": 29,
+      "sid": 29,
+      "en": "Inventory full. Would you\r\nlike to discard something?",
+      "pt": "Inventário cheio. Gostaria\r\nde descartar algo?"
+    },
+    {
+      "pos": 30,
+      "sid": 30,
+      "en": "Your inventory is full.\r\nPlease discard something.",
+      "pt": "Seu inventário está cheio.\r\nPor favor, descarte algo."
+    },
+    {
+      "pos": 31,
+      "sid": 31,
+      "en": "Something is on the\r\nground.",
+      "pt": "Há algo no\r\nchão."
+    },
+    {
+      "pos": 32,
+      "sid": 32,
+      "en": "Obtained:\r\n{C7}{STR0}{/C} x{C7}{NUM0}{/C}",
+      "pt": "Obtido:\r\n{C7}{STR0}{/C} x{C7}{NUM0}{/C}"
+    },
+    {
+      "pos": 33,
+      "sid": 33,
+      "en": "Items that will not fit in\r\nyour inventory have been\r\ndiscarded.",
+      "pt": "Os itens que não cabem\r\nno seu inventário foram\r\ndescartados."
+    },
+    {
+      "pos": 34,
+      "sid": 34,
+      "en": "Removed from inventory:\r\n{C7}{STR0}{/C}",
+      "pt": "Removido do inventário:\r\n{C7}{STR0}{/C}"
+    },
+    {
+      "pos": 35,
+      "sid": 35,
+      "en": "Removed from inventory:\r\n{C7}{STR0}{/C} x{C7}{NUM0}{/C}",
+      "pt": "Removido do inventário:\r\n{C7}{STR0}{/C} x{C7}{NUM0}{/C}"
+    },
+    {
+      "pos": 36,
+      "sid": 36,
+      "en": "Surrender:\r\n{C7}{STR0}{/C}?",
+      "pt": "Entregar:\r\n{C7}{STR0}{/C}?"
+    },
+    {
+      "pos": 37,
+      "sid": 37,
+      "en": "Surrender:\r\n{C7}{STR0}{/C} x{C7}{NUM0}{/C}?",
+      "pt": "Entregar:\r\n{C7}{STR0}{/C} x{C7}{NUM0}{/C}?"
+    }
+  ],
+  "8_customize_ui": [
+    {
+      "pos": 0,
+      "sid": 0,
+      "en": "{C8}Prerequisite:{/C}",
+      "pt": "{C8}Pré-requisito:{/C}"
+    },
+    {
+      "pos": 1,
+      "sid": 1,
+      "en": "{C8}LV {/C}{C8}{NUM0}{/C}",
+      "pt": "{C8}LV {/C}{C8}{NUM0}{/C}"
+    },
+    {
+      "pos": 2,
+      "sid": 2,
+      "en": "{C8}This action has not been acquired.{/C}",
+      "pt": "{C8}Esta ação ainda não foi adquirida.{/C}"
+    },
+    {
+      "pos": 3,
+      "sid": 3,
+      "en": "{C8}Select an action to customize.{/C}",
+      "pt": "{C8}Selecione uma ação para customizar.{/C}"
+    },
+    {
+      "pos": 4,
+      "sid": 4,
+      "en": "{C8}{NUM0} points needed to increase Attack.{/C}",
+      "pt": "{C8}Requer {NUM0} pontos para aumentar Ataque.{/C}"
+    },
+    {
+      "pos": 5,
+      "sid": 5,
+      "en": "{C8}{NUM0} points needed to increase Accuracy.{/C}",
+      "pt": "{C8}Requer {NUM0} pontos para aumentar Precisão.{/C}"
+    },
+    {
+      "pos": 6,
+      "sid": 6,
+      "en": "{C8}{NUM0} points needed to increase Power.{/C}",
+      "pt": "{C8}Requer {NUM0} pontos para aumentar Poder.{/C}"
+    },
+    {
+      "pos": 7,
+      "sid": 7,
+      "en": "{C8}{NUM0} points needed to reduce SP cost.{/C}",
+      "pt": "{C8}Requer {NUM0} pontos para reduzir custo de SP.{/C}"
+    },
+    {
+      "pos": 8,
+      "sid": 8,
+      "en": "{C8}????{/C}",
+      "pt": "{C8}????{/C}"
+    },
+    {
+      "pos": 9,
+      "sid": 9,
+      "en": "{C8}Select a quip to change.{/C}",
+      "pt": "{C8}Selecione uma frase para trocar.{/C}"
+    },
+    {
+      "pos": 10,
+      "sid": 10,
+      "en": "{C8}Remove quip.{/C}",
+      "pt": "{C8}Remover frase.{/C}"
+    },
+    {
+      "pos": 11,
+      "sid": 11,
+      "en": "{C8}. . .{/C}",
+      "pt": "{C8}. . .{/C}"
+    },
+    {
+      "pos": 12,
+      "sid": 12,
+      "en": "{C8}Select an action to chain.{/C}",
+      "pt": "{C8}Selecione uma ação para encadear.{/C}"
+    },
+    {
+      "pos": 13,
+      "sid": 13,
+      "en": "{C8}Passive{/C}",
+      "pt": "{C8}Passiva{/C}"
+    },
+    {
+      "pos": 14,
+      "sid": 14,
+      "en": "{C8}Battle{/C}",
+      "pt": "{C8}Batalha{/C}"
+    },
+    {
+      "pos": 15,
+      "sid": 15,
+      "en": "{C8}End of Battle{/C}",
+      "pt": "{C8}Fim da Batalha{/C}"
+    },
+    {
+      "pos": 16,
+      "sid": 16,
+      "en": "{C8}Start of Battle{/C}",
+      "pt": "{C8}Início da Batalha{/C}"
+    },
+    {
+      "pos": 17,
+      "sid": 17,
+      "en": "{C8}Start of Turn{/C}",
+      "pt": "{C8}Início do Turno{/C}"
+    },
+    {
+      "pos": 18,
+      "sid": 18,
+      "en": "{C8}End of Turn{/C}",
+      "pt": "{C8}Fim do Turno{/C}"
+    },
+    {
+      "pos": 19,
+      "sid": 19,
+      "en": "{C8}Defending{/C}",
+      "pt": "{C8}Defendendo{/C}"
+    },
+    {
+      "pos": 20,
+      "sid": 20,
+      "en": "{C8}Taking Damage{/C}",
+      "pt": "{C8}Recebendo Dano{/C}"
+    },
+    {
+      "pos": 21,
+      "sid": 21,
+      "en": "{C8}Incapacitated in Battle{/C}",
+      "pt": "{C8}Incapacitado na Batalha{/C}"
+    },
+    {
+      "pos": 22,
+      "sid": 22,
+      "en": "{C8}Fleeing Battle{/C}",
+      "pt": "{C8}Fugindo da Batalha{/C}"
+    },
+    {
+      "pos": 23,
+      "sid": 23,
+      "en": "{C8}Shopping{/C}",
+      "pt": "{C8}Fazendo Compras{/C}"
+    },
+    {
+      "pos": 24,
+      "sid": 24,
+      "en": "{C8}Navigating the Map{/C}",
+      "pt": "{C8}Navegando pelo Mapa{/C}"
+    },
+    {
+      "pos": 25,
+      "sid": 25,
+      "en": "STR +{NUM0}",
+      "pt": "STR +{NUM0}"
+    },
+    {
+      "pos": 26,
+      "sid": 26,
+      "en": "VIT +{NUM0}",
+      "pt": "VIT +{NUM0}"
+    },
+    {
+      "pos": 27,
+      "sid": 27,
+      "en": "AGI +{NUM0}",
+      "pt": "AGI +{NUM0}"
+    },
+    {
+      "pos": 28,
+      "sid": 28,
+      "en": "WIS +{NUM0}",
+      "pt": "WIS +{NUM0}"
+    },
+    {
+      "pos": 29,
+      "sid": 29,
+      "en": "STR +{NUM0}%",
+      "pt": "STR +{NUM0}%"
+    },
+    {
+      "pos": 30,
+      "sid": 30,
+      "en": "VIT +{NUM0}%",
+      "pt": "VIT +{NUM0}%"
+    },
+    {
+      "pos": 31,
+      "sid": 31,
+      "en": "AGI +{NUM0}%",
+      "pt": "AGI +{NUM0}%"
+    },
+    {
+      "pos": 32,
+      "sid": 32,
+      "en": "WIS +{NUM0}%",
+      "pt": "WIS +{NUM0}%"
+    },
+    {
+      "pos": 33,
+      "sid": 33,
+      "en": "HP +{NUM0}%",
+      "pt": "HP +{NUM0}%"
+    },
+    {
+      "pos": 34,
+      "sid": 34,
+      "en": "SP +{NUM0}%",
+      "pt": "SP +{NUM0}%"
+    },
+    {
+      "pos": 35,
+      "sid": 35,
+      "en": "{C8}-{/C}",
+      "pt": "{C8}-{/C}"
+    },
+    {
+      "pos": 36,
+      "sid": 36,
+      "en": "{C8}None{/C}",
+      "pt": "{C8}Nenhum{/C}"
+    },
+    {
+      "pos": 37,
+      "sid": 37,
+      "en": "{C8}Action cannot be customized further.{/C}",
+      "pt": "{C8}Ação não pode ser mais customizada.{/C}"
+    },
+    {
+      "pos": 38,
+      "sid": 38,
+      "en": "{C8}Select quantity.{/C}",
+      "pt": "{C8}Selecione a quantidade.{/C}"
+    },
+    {
+      "pos": 39,
+      "sid": 39,
+      "en": "{C8}Select a weapon.{/C}",
+      "pt": "{C8}Selecione uma arma.{/C}"
+    },
+    {
+      "pos": 40,
+      "sid": 40,
+      "en": "{C8}Select a material.{/C}",
+      "pt": "{C8}Selecione um material.{/C}"
+    },
+    {
+      "pos": 41,
+      "sid": 41,
+      "en": "{C8}{/C}",
+      "pt": "{C8}{/C}"
+    },
+    {
+      "pos": 42,
+      "sid": 42,
+      "en": "{C8}Customization Points: {NUM0}{/C}",
+      "pt": "{C8}Pontos de Customização: {NUM0}{/C}"
+    },
+    {
+      "pos": 43,
+      "sid": 43,
+      "en": "{C8}Select a party member.{/C}",
+      "pt": "{C8}Selecione um membro do grupo.{/C}"
+    },
+    {
+      "pos": 44,
+      "sid": 44,
+      "en": "{C8}Remove Equipment.{/C}",
+      "pt": "{C8}Remover Equipamento.{/C}"
+    }
+  ],
+  "11_save_shop_system": [
+    {
+      "pos": 0,
+      "sid": 0,
+      "en": "Yes",
+      "pt": "Sim"
+    },
+    {
+      "pos": 1,
+      "sid": 1,
+      "en": "No",
+      "pt": "Não"
+    },
+    {
+      "pos": 2,
+      "sid": 2,
+      "en": "The save data could not be\r\naccessed. Please turn power OFF\r\nand reinsert the Game Card.",
+      "pt": "Não foi possível acessar os\r\ndados salvos. Desligue o\r\nconsole e reinsira o Game Card."
+    },
+    {
+      "pos": 3,
+      "sid": 3,
+      "en": "Erasing all data.\r\nPlease wait.",
+      "pt": "Apagando todos os dados.\r\nAguarde."
+    },
+    {
+      "pos": 4,
+      "sid": 4,
+      "en": "Data is corrupt.",
+      "pt": "Os dados estão corrompidos."
+    },
+    {
+      "pos": 5,
+      "sid": 5,
+      "en": "Delete all corrupt data?",
+      "pt": "Apagar todos os dados\r\ncorrompidos?"
+    },
+    {
+      "pos": 6,
+      "sid": 6,
+      "en": "Deleting data.\r\nDo not turn power OFF.",
+      "pt": "Apagando dados.\r\nNão desligue o console."
+    },
+    {
+      "pos": 7,
+      "sid": 7,
+      "en": "Data deleted.",
+      "pt": "Dados apagados."
+    },
+    {
+      "pos": 8,
+      "sid": 8,
+      "en": "Data deletion failed.\r\nTry again?",
+      "pt": "Falha ao apagar os dados.\r\nTentar novamente?"
+    },
+    {
+      "pos": 9,
+      "sid": 9,
+      "en": "Save this data?",
+      "pt": "Salvar estes dados?"
+    },
+    {
+      "pos": 10,
+      "sid": 10,
+      "en": "Overwrite this data?",
+      "pt": "Sobrescrever estes dados?"
+    },
+    {
+      "pos": 11,
+      "sid": 11,
+      "en": "Saving data.\r\nDo not turn power OFF.",
+      "pt": "Salvando dados.\r\nNão desligue o console."
+    },
+    {
+      "pos": 12,
+      "sid": 12,
+      "en": "Save complete.",
+      "pt": "Salvamento concluído."
+    },
+    {
+      "pos": 13,
+      "sid": 13,
+      "en": "Load this data?",
+      "pt": "Carregar estes dados?"
+    },
+    {
+      "pos": 14,
+      "sid": 14,
+      "en": "Loading data.\r\nDo not turn power OFF.",
+      "pt": "Carregando dados.\r\nNão desligue o console."
+    },
+    {
+      "pos": 15,
+      "sid": 15,
+      "en": "Load complete.",
+      "pt": "Carregamento concluído."
+    },
+    {
+      "pos": 16,
+      "sid": 16,
+      "en": "No data.",
+      "pt": "Sem dados."
+    },
+    {
+      "pos": 17,
+      "sid": 17,
+      "en": "Reset options to default\r\nsettings?",
+      "pt": "Restaurar opções para as\r\nconfigurações padrão?"
+    },
+    {
+      "pos": 18,
+      "sid": 18,
+      "en": "Erase all saved data?",
+      "pt": "Apagar todos os dados salvos?"
+    },
+    {
+      "pos": 19,
+      "sid": 19,
+      "en": "Are you sure you want to\r\nerase all save data?\r\nTo proceed, hold down the\r\nL Button and R Button while\r\npressing the A Button.",
+      "pt": "Tem certeza de que deseja\r\napagar todos os dados salvos?\r\nPara prosseguir, segure os\r\nbotões L e R enquanto\r\naperta o botão A."
+    },
+    {
+      "pos": 20,
+      "sid": 20,
+      "en": "Save data erased.",
+      "pt": "Dados salvos apagados."
+    },
+    {
+      "pos": 21,
+      "sid": 21,
+      "en": "Inventory full.\r\nUnable to remove.",
+      "pt": "Inventário cheio.\r\nNão é possível remover."
+    },
+    {
+      "pos": 22,
+      "sid": 22,
+      "en": "The prerequisites for this\r\naction have not been met.",
+      "pt": "Os pré-requisitos desta ação\r\nnão foram cumpridos."
+    },
+    {
+      "pos": 23,
+      "sid": 23,
+      "en": "No further enhancement is\r\npossible.",
+      "pt": "Não é possível aprimorar\r\nmais."
+    },
+    {
+      "pos": 24,
+      "sid": 24,
+      "en": "You learned a new action!",
+      "pt": "Você aprendeu uma nova ação!"
+    },
+    {
+      "pos": 25,
+      "sid": 25,
+      "en": "Proceed?",
+      "pt": "Prosseguir?"
+    },
+    {
+      "pos": 26,
+      "sid": 26,
+      "en": "You earned a customization\r\nbonus! Select a bonus to\r\ncontinue.",
+      "pt": "Você ganhou um bônus de\r\ncustomização! Selecione um\r\nbônus para continuar."
+    },
+    {
+      "pos": 27,
+      "sid": 27,
+      "en": "Fortify Ability",
+      "pt": "Fortalecer Habilidade"
+    },
+    {
+      "pos": 28,
+      "sid": 28,
+      "en": "{/C}+2 Cust. Gauge Slots{/C}",
+      "pt": "{/C}+2 Espaços na Barra de Cust.{/C}"
+    },
+    {
+      "pos": 29,
+      "sid": 29,
+      "en": "Raise Cust. Level Cap",
+      "pt": "Aumentar Nível Máx. de Cust."
+    },
+    {
+      "pos": 30,
+      "sid": 30,
+      "en": "The ability associated with this\r\naction has been enhanced.",
+      "pt": "A habilidade associada a esta\r\nação foi aprimorada."
+    },
+    {
+      "pos": 31,
+      "sid": 31,
+      "en": "2 slots have been added to each\r\nof this action's customization\r\ngauges.",
+      "pt": "2 espaços foram adicionados a\r\ncada barra de customização\r\ndesta ação."
+    },
+    {
+      "pos": 32,
+      "sid": 32,
+      "en": "The maximum customization level\r\nfor this action has been raised\r\nby 5.",
+      "pt": "O nível máximo de customização\r\ndesta ação aumentou em 5."
+    },
+    {
+      "pos": 33,
+      "sid": 33,
+      "en": "This ability is now a Chain\r\nability.",
+      "pt": "Esta habilidade agora é uma\r\nhabilidade de Encadeamento."
+    },
+    {
+      "pos": 34,
+      "sid": 34,
+      "en": "Attack gauge maxed!\r\nYou acquired the Crit 5 bonus!",
+      "pt": "Barra de Ataque no máximo!\r\nVocê adquiriu o bônus Crítico 5!"
+    },
+    {
+      "pos": 35,
+      "sid": 35,
+      "en": "Power gauge maxed!\r\nYou acquired the Focus bonus!",
+      "pt": "Barra de Poder no máximo!\r\nVocê adquiriu o bônus Foco!"
+    },
+    {
+      "pos": 36,
+      "sid": 36,
+      "en": "Accuracy gauge maxed!\r\nYou acquired the Bullseye bonus!",
+      "pt": "Barra de Precisão no máximo!\r\nVocê adquiriu o bônus Certeiro!"
+    },
+    {
+      "pos": 37,
+      "sid": 37,
+      "en": "SP gauge maxed!\r\nYou acquired the Alert bonus!",
+      "pt": "Barra de SP no máximo!\r\nVocê adquiriu o bônus Alerta!"
+    },
+    {
+      "pos": 38,
+      "sid": 38,
+      "en": "All gauges maxed!\r\nYou acquired the Calm bonus!",
+      "pt": "Todas as barras no máximo!\r\nVocê adquiriu o bônus Calma!"
+    },
+    {
+      "pos": 39,
+      "sid": 39,
+      "en": "All gauges maxed!\r\nYou acquired the Miracle\r\nbonus!",
+      "pt": "Todas as barras no máximo!\r\nVocê adquiriu o bônus\r\nMilagre!"
+    },
+    {
+      "pos": 40,
+      "sid": 40,
+      "en": "The ability will be linked\r\nwith this action.",
+      "pt": "A habilidade será vinculada\r\na esta ação."
+    },
+    {
+      "pos": 41,
+      "sid": 41,
+      "en": "Not enough SP.",
+      "pt": "SP insuficiente."
+    },
+    {
+      "pos": 42,
+      "sid": 42,
+      "en": "Skill cannot be used on this\r\nparty member.",
+      "pt": "Não é possível usar a habilidade\r\nneste membro do grupo."
+    },
+    {
+      "pos": 43,
+      "sid": 43,
+      "en": "You cannot use this action.",
+      "pt": "Você não pode usar esta ação."
+    },
+    {
+      "pos": 44,
+      "sid": 44,
+      "en": "Save changes to Options?",
+      "pt": "Salvar alterações nas Opções?"
+    },
+    {
+      "pos": 45,
+      "sid": 45,
+      "en": "You don't have any materials\r\nthat can be used to imbue.",
+      "pt": "Você não tem nenhum material\r\nque possa ser usado para imbuir."
+    },
+    {
+      "pos": 46,
+      "sid": 46,
+      "en": "Not enough gold.",
+      "pt": "Ouro insuficiente."
+    },
+    {
+      "pos": 47,
+      "sid": 47,
+      "en": "Are you sure you want to\r\nimbue this weapon?",
+      "pt": "Tem certeza de que deseja\r\nimbuir esta arma?"
+    },
+    {
+      "pos": 48,
+      "sid": 48,
+      "en": "This weapon cannot be enhanced\r\nby further imbuing.",
+      "pt": "Esta arma não pode mais ser\r\naprimorada ao imbuir."
+    },
+    {
+      "pos": 49,
+      "sid": 49,
+      "en": "This will change the weapon's\r\nelement. Proceed?",
+      "pt": "Isso mudará o elemento da\r\narma. Prosseguir?"
+    },
+    {
+      "pos": 50,
+      "sid": 50,
+      "en": "This will change the weapon's\r\neffect. Proceed?",
+      "pt": "Isso mudará o efeito da\r\narma. Prosseguir?"
+    },
+    {
+      "pos": 51,
+      "sid": 51,
+      "en": "This will change the weapons's\r\nelement and effect. Proceed?",
+      "pt": "Isso mudará o elemento e o\r\nefeito da arma. Prosseguir?"
+    },
+    {
+      "pos": 52,
+      "sid": 52,
+      "en": "This will remove the weapon's\r\nelement. Proceed?",
+      "pt": "Isso removerá o elemento da\r\narma. Prosseguir?"
+    },
+    {
+      "pos": 53,
+      "sid": 53,
+      "en": "This will remove the weapon's\r\neffect. Proceed?",
+      "pt": "Isso removerá o efeito da\r\narma. Prosseguir?"
+    },
+    {
+      "pos": 54,
+      "sid": 54,
+      "en": "This will increase the weapon's\r\nrank. Proceed?",
+      "pt": "Isso aumentará o ranque da\r\narma. Prosseguir?"
+    },
+    {
+      "pos": 55,
+      "sid": 55,
+      "en": "This will change the weapon's\r\ntype. Proceed?",
+      "pt": "Isso mudará o tipo da\r\narma. Prosseguir?"
+    },
+    {
+      "pos": 56,
+      "sid": 56,
+      "en": "This weapon and material appear\r\nwell suited. Proceed?",
+      "pt": "Esta arma e este material\r\nparecem compatíveis. Prosseguir?"
+    },
+    {
+      "pos": 57,
+      "sid": 57,
+      "en": "The weapon has been imbued.",
+      "pt": "A arma foi imbuída."
+    },
+    {
+      "pos": 58,
+      "sid": 58,
+      "en": "The weapon has been imbued.\r\nThe results are better than\r\naverage.",
+      "pt": "A arma foi imbuída.\r\nO resultado ficou acima\r\nda média."
+    },
+    {
+      "pos": 59,
+      "sid": 59,
+      "en": "The weapon will be lost.\r\nAre you sure you want to\r\nproceed?",
+      "pt": "A arma será perdida.\r\nTem certeza de que deseja\r\nprosseguir?"
+    },
+    {
+      "pos": 60,
+      "sid": 60,
+      "en": "Proceed with the extraction?",
+      "pt": "Prosseguir com a extração?"
+    },
+    {
+      "pos": 61,
+      "sid": 61,
+      "en": "There's a discount, right?",
+      "pt": "Tem desconto, né?"
+    },
+    {
+      "pos": 62,
+      "sid": 62,
+      "en": "Are you sure you want to\r\nreset?",
+      "pt": "Tem certeza de que deseja\r\nredefinir?"
+    },
+    {
+      "pos": 63,
+      "sid": 63,
+      "en": "The attack customization level\r\nhas been reset.",
+      "pt": "O nível de customização do\r\nataque foi redefinido."
+    },
+    {
+      "pos": 64,
+      "sid": 64,
+      "en": "The skill's customization level\r\nhas been reset.",
+      "pt": "O nível de customização da\r\nhabilidade foi redefinido."
+    },
+    {
+      "pos": 65,
+      "sid": 65,
+      "en": "--------",
+      "pt": "--------"
+    },
+    {
+      "pos": 66,
+      "sid": 66,
+      "en": "For an additional {NUM0} G\r\nthe weapon will survive the\r\nextraction. Select your price.",
+      "pt": "Por mais {NUM0} G, a arma\r\nsobreviverá à extração.\r\nSelecione o preço."
+    },
+    {
+      "pos": 67,
+      "sid": 67,
+      "en": "{NUM0} G",
+      "pt": "{NUM0} G"
+    },
+    {
+      "pos": 68,
+      "sid": 68,
+      "en": "Back",
+      "pt": "Voltar"
+    },
+    {
+      "pos": 69,
+      "sid": 69,
+      "en": "{C8}STR +{NUM0}{/C}",
+      "pt": "{C8}STR +{NUM0}{/C}"
+    },
+    {
+      "pos": 70,
+      "sid": 70,
+      "en": "{C8}VIT +{NUM0}{/C}",
+      "pt": "{C8}VIT +{NUM0}{/C}"
+    },
+    {
+      "pos": 71,
+      "sid": 71,
+      "en": "{C8}AGI +{NUM0}{/C}",
+      "pt": "{C8}AGI +{NUM0}{/C}"
+    },
+    {
+      "pos": 72,
+      "sid": 72,
+      "en": "{C8}WIS +{NUM0}{/C}",
+      "pt": "{C8}WIS +{NUM0}{/C}"
+    },
+    {
+      "pos": 73,
+      "sid": 73,
+      "en": "{C8}STR +{NUM0}%{/C}",
+      "pt": "{C8}STR +{NUM0}%{/C}"
+    },
+    {
+      "pos": 74,
+      "sid": 74,
+      "en": "{C8}VIT +{NUM0}%{/C}",
+      "pt": "{C8}VIT +{NUM0}%{/C}"
+    },
+    {
+      "pos": 75,
+      "sid": 75,
+      "en": "{C8}AGI +{NUM0}%{/C}",
+      "pt": "{C8}AGI +{NUM0}%{/C}"
+    },
+    {
+      "pos": 76,
+      "sid": 76,
+      "en": "{C8}WIS +{NUM0}%{/C}",
+      "pt": "{C8}WIS +{NUM0}%{/C}"
+    },
+    {
+      "pos": 77,
+      "sid": 77,
+      "en": "{C8}HP +{NUM0}%{/C}",
+      "pt": "{C8}HP +{NUM0}%{/C}"
+    },
+    {
+      "pos": 78,
+      "sid": 78,
+      "en": "{C8}SP +{NUM0}%{/C}",
+      "pt": "{C8}SP +{NUM0}%{/C}"
+    },
+    {
+      "pos": 79,
+      "sid": 79,
+      "en": "{C8}Boost ATK by HP{/C}",
+      "pt": "{C8}Aum. ATK pelo HP{/C}"
+    },
+    {
+      "pos": 80,
+      "sid": 80,
+      "en": "{C8}Inc. SATK by SP{/C}",
+      "pt": "{C8}Aum. SATK pelo SP{/C}"
+    },
+    {
+      "pos": 81,
+      "sid": 81,
+      "en": "{C8}STR +1 on Level Up{/C}",
+      "pt": "{C8}STR +1 ao Subir de Nível{/C}"
+    },
+    {
+      "pos": 82,
+      "sid": 82,
+      "en": "{C8}VIT +1 on Level Up{/C}",
+      "pt": "{C8}VIT +1 ao Subir de Nível{/C}"
+    },
+    {
+      "pos": 83,
+      "sid": 83,
+      "en": "{C8}AGI +1 on Level Up{/C}",
+      "pt": "{C8}AGI +1 ao Subir de Nível{/C}"
+    },
+    {
+      "pos": 84,
+      "sid": 84,
+      "en": "{C8}WIS +1 on Level Up{/C}",
+      "pt": "{C8}WIS +1 ao Subir de Nível{/C}"
+    },
+    {
+      "pos": 85,
+      "sid": 85,
+      "en": "{C8}Boost HP & SP{/C}",
+      "pt": "{C8}Aumentar HP e SP{/C}"
+    },
+    {
+      "pos": 86,
+      "sid": 86,
+      "en": "{C8}Boost STR & VIT{/C}",
+      "pt": "{C8}Aumentar STR e VIT{/C}"
+    },
+    {
+      "pos": 87,
+      "sid": 87,
+      "en": "{C8}Boost STR & AGI{/C}",
+      "pt": "{C8}Aumentar STR e AGI{/C}"
+    },
+    {
+      "pos": 88,
+      "sid": 88,
+      "en": "{C8}Boost AGI & WIS{/C}",
+      "pt": "{C8}Aumentar AGI e WIS{/C}"
+    },
+    {
+      "pos": 89,
+      "sid": 89,
+      "en": "{C8}Boost STR, VIT, AGI, & WIS{/C}",
+      "pt": "{C8}Aum. STR, VIT, AGI e WIS{/C}"
+    },
+    {
+      "pos": 90,
+      "sid": 90,
+      "en": "{C8}STR{/C}",
+      "pt": "{C8}STR{/C}"
+    },
+    {
+      "pos": 91,
+      "sid": 91,
+      "en": "{C8}VIT{/C}",
+      "pt": "{C8}VIT{/C}"
+    },
+    {
+      "pos": 92,
+      "sid": 92,
+      "en": "{C8}AGI{/C}",
+      "pt": "{C8}AGI{/C}"
+    },
+    {
+      "pos": 93,
+      "sid": 93,
+      "en": "{C8}WIS{/C}",
+      "pt": "{C8}WIS{/C}"
+    },
+    {
+      "pos": 94,
+      "sid": 94,
+      "en": "{C8}HP{/C}",
+      "pt": "{C8}HP{/C}"
+    },
+    {
+      "pos": 95,
+      "sid": 95,
+      "en": "{C8}SP{/C}",
+      "pt": "{C8}SP{/C}"
+    },
+    {
+      "pos": 96,
+      "sid": 96,
+      "en": "{C8}Element{/C}",
+      "pt": "{C8}Elemento{/C}"
+    },
+    {
+      "pos": 97,
+      "sid": 97,
+      "en": "The save data could not be\r\naccessed. Please turn power OFF\r\nand reinsert the Game Card.",
+      "pt": "Não foi possível acessar os\r\ndados salvos. Desligue o\r\nconsole e reinsira o Game Card."
+    },
+    {
+      "pos": 98,
+      "sid": 98,
+      "en": "Saving Options settings.",
+      "pt": "Salvando configurações de Opções."
+    },
+    {
+      "pos": 99,
+      "sid": 99,
+      "en": "Move to this location?",
+      "pt": "Ir para este local?"
+    },
+    {
+      "pos": 100,
+      "sid": 100,
+      "en": "Welcome!",
+      "pt": "Bem-vindo!"
+    },
+    {
+      "pos": 101,
+      "sid": 101,
+      "en": "Welcome!",
+      "pt": "Bem-vindo!"
+    },
+    {
+      "pos": 102,
+      "sid": 102,
+      "en": "Welcome!",
+      "pt": "Bem-vindo!"
+    },
+    {
+      "pos": 103,
+      "sid": 103,
+      "en": "...",
+      "pt": "..."
+    },
+    {
+      "pos": 104,
+      "sid": 104,
+      "en": "Welcome!",
+      "pt": "Bem-vindo!"
+    },
+    {
+      "pos": 105,
+      "sid": 105,
+      "en": "See anything you like?",
+      "pt": "Viu algo que lhe agrada?"
+    },
+    {
+      "pos": 106,
+      "sid": 106,
+      "en": "Please, take your time!",
+      "pt": "Fique à vontade!"
+    },
+    {
+      "pos": 107,
+      "sid": 107,
+      "en": "Hello and welcome!",
+      "pt": "Olá, seja bem-vindo!"
+    },
+    {
+      "pos": 108,
+      "sid": 108,
+      "en": "You came to the right place!",
+      "pt": "Veio ao lugar certo!"
+    },
+    {
+      "pos": 109,
+      "sid": 109,
+      "en": "Welcome!",
+      "pt": "Bem-vindo!"
+    },
+    {
+      "pos": 110,
+      "sid": 110,
+      "en": "Welcome!",
+      "pt": "Bem-vindo!"
+    },
+    {
+      "pos": 111,
+      "sid": 111,
+      "en": "Welcome!",
+      "pt": "Bem-vindo!"
+    },
+    {
+      "pos": 112,
+      "sid": 112,
+      "en": "Welcome!",
+      "pt": "Bem-vindo!"
+    },
+    {
+      "pos": 113,
+      "sid": 113,
+      "en": "Welcome!",
+      "pt": "Bem-vindo!"
+    },
+    {
+      "pos": 114,
+      "sid": 114,
+      "en": "Welcome!",
+      "pt": "Bem-vindo!"
+    },
+    {
+      "pos": 115,
+      "sid": 115,
+      "en": "Welcome!",
+      "pt": "Bem-vindo!"
+    },
+    {
+      "pos": 116,
+      "sid": 116,
+      "en": "That comes to {NUM0} G.\r\nIs it a deal?",
+      "pt": "Fica em {NUM0} G.\r\nNegócio fechado?"
+    },
+    {
+      "pos": 117,
+      "sid": 117,
+      "en": "That will be {NUM0} G.\r\nDo we have a deal?",
+      "pt": "Serão {NUM0} G.\r\nFechamos negócio?"
+    },
+    {
+      "pos": 118,
+      "sid": 118,
+      "en": "That will be {NUM0} G.\r\nWhat do you say?",
+      "pt": "Vai custar {NUM0} G.\r\nO que me diz?"
+    },
+    {
+      "pos": 119,
+      "sid": 119,
+      "en": "{NUM0} G.",
+      "pt": "{NUM0} G."
+    },
+    {
+      "pos": 120,
+      "sid": 120,
+      "en": "That's {NUM0} G.\r\nStill wanna buy it?",
+      "pt": "São {NUM0} G.\r\nAinda quer comprar?"
+    },
+    {
+      "pos": 121,
+      "sid": 121,
+      "en": "That'll be {NUM0} G.\r\nStill wanna buy it?",
+      "pt": "Vai dar {NUM0} G.\r\nAinda quer levar?"
+    },
+    {
+      "pos": 122,
+      "sid": 122,
+      "en": "{NUM0} G.\r\nHow 'bout it?",
+      "pt": "{NUM0} G.\r\nQue tal?"
+    },
+    {
+      "pos": 123,
+      "sid": 123,
+      "en": "That will be {NUM0} G.\r\nWhat do you say?",
+      "pt": "Serão {NUM0} G.\r\nO que acha?"
+    },
+    {
+      "pos": 124,
+      "sid": 124,
+      "en": "I will pay {NUM0} G.\r\nIs it a deal?",
+      "pt": "Pago {NUM0} G.\r\nNegócio fechado?"
+    },
+    {
+      "pos": 125,
+      "sid": 125,
+      "en": "I'll give you {NUM0} G.\r\nDo we have a deal?",
+      "pt": "Dou {NUM0} G.\r\nFechamos negócio?"
+    },
+    {
+      "pos": 126,
+      "sid": 126,
+      "en": "My best offer is {NUM0} G.\r\nWhat do you say?",
+      "pt": "Minha melhor oferta é {NUM0} G.\r\nO que me diz?"
+    },
+    {
+      "pos": 127,
+      "sid": 127,
+      "en": "{NUM0} G.",
+      "pt": "{NUM0} G."
+    },
+    {
+      "pos": 128,
+      "sid": 128,
+      "en": "I'll buy it for {NUM0} G.\r\nStill interested?",
+      "pt": "Compro por {NUM0} G.\r\nAinda tem interesse?"
+    },
+    {
+      "pos": 129,
+      "sid": 129,
+      "en": "How about {NUM0} G?\r\nStill wanna sell it?",
+      "pt": "Que tal {NUM0} G?\r\nAinda quer vender?"
+    },
+    {
+      "pos": 130,
+      "sid": 130,
+      "en": "I'll give you {NUM0} G.\r\nHow 'bout it, Kyrie?",
+      "pt": "Eu te dou {NUM0} G.\r\nQue tal, Kyrie?"
+    },
+    {
+      "pos": 131,
+      "sid": 131,
+      "en": "I can give you {NUM0} G.\r\nWhat do you say?",
+      "pt": "Posso dar {NUM0} G.\r\nO que acha?"
+    },
+    {
+      "pos": 132,
+      "sid": 132,
+      "en": "Our rooms are {NUM0} G.\r\nWould you like to stay the night?",
+      "pt": "Nossos quartos custam {NUM0} G.\r\nGostaria de passar a noite?"
+    },
+    {
+      "pos": 133,
+      "sid": 133,
+      "en": "You can stay the night\r\nfor {NUM0} G. How about it?",
+      "pt": "Você pode passar a noite\r\npor {NUM0} G. Que tal?"
+    },
+    {
+      "pos": 134,
+      "sid": 134,
+      "en": "{NUM0} G for a room.\r\nWould you like to stay the\r\nnight?",
+      "pt": "{NUM0} G por um quarto.\r\nGostaria de passar a\r\nnoite?"
+    },
+    {
+      "pos": 135,
+      "sid": 135,
+      "en": "{NUM0} G.",
+      "pt": "{NUM0} G."
+    },
+    {
+      "pos": 136,
+      "sid": 136,
+      "en": "The regular price is {NUM0} G,\r\nbut you purchased it for half,\r\n{NUM1} G.",
+      "pt": "O preço normal é {NUM0} G,\r\nmas você comprou pela metade,\r\npor {NUM1} G."
+    },
+    {
+      "pos": 137,
+      "sid": 137,
+      "en": "Materials cannot be extracted\r\nfrom this weapon.",
+      "pt": "Não é possível extrair materiais\r\ndesta arma."
+    },
+    {
+      "pos": 138,
+      "sid": 138,
+      "en": "This weapon cannot be imbued.",
+      "pt": "Esta arma não pode ser imbuída."
+    },
+    {
+      "pos": 139,
+      "sid": 139,
+      "en": "You have no weapons that can\r\nbe imbued.",
+      "pt": "Você não tem armas que possam\r\nser imbuídas."
+    },
+    {
+      "pos": 140,
+      "sid": 140,
+      "en": "Saving system data.\r\nDo not turn power OFF.",
+      "pt": "Salvando dados do sistema.\r\nNão desligue o console."
+    },
+    {
+      "pos": 141,
+      "sid": 141,
+      "en": "You have no weapons from which\r\nmaterials can be extracted.",
+      "pt": "Você não tem armas das quais\r\npossam ser extraídos materiais."
+    },
+    {
+      "pos": 142,
+      "sid": 142,
+      "en": "Inventory full. Would you like\r\nto discard something?",
+      "pt": "Inventário cheio. Gostaria\r\nde descartar algo?"
+    },
+    {
+      "pos": 143,
+      "sid": 143,
+      "en": "Some items cannot be discarded.",
+      "pt": "Alguns itens não podem ser descartados."
+    },
+    {
+      "pos": 144,
+      "sid": 144,
+      "en": "Items that will not fit in your\r\ninventory have been discarded.",
+      "pt": "Os itens que não cabem no seu\r\ninventário foram descartados."
+    },
+    {
+      "pos": 145,
+      "sid": 145,
+      "en": "Items that will not fit in your\r\ninventory will be discarded.\r\nProceed?",
+      "pt": "Os itens que não cabem no seu\r\ninventário serão descartados.\r\nProsseguir?"
+    },
+    {
+      "pos": 146,
+      "sid": 146,
+      "en": "Your inventory is full.\r\nPlease discard something.",
+      "pt": "Seu inventário está cheio.\r\nPor favor, descarte algo."
+    },
+    {
+      "pos": 147,
+      "sid": 147,
+      "en": "The regular price is {NUM0} G,",
+      "pt": "O preço normal é {NUM0} G,"
+    },
+    {
+      "pos": 148,
+      "sid": 148,
+      "en": "but you purchased it for half.\r\n{NUM0} G.",
+      "pt": "mas você comprou pela metade.\r\n{NUM0} G."
+    },
+    {
+      "pos": 149,
+      "sid": 149,
+      "en": "{C8}You do not have any items\r\n{/C}{C8}of this type.{/C}",
+      "pt": "{C8}Você não possui itens\r\n{/C}{C8}deste tipo.{/C}"
+    },
+    {
+      "pos": 150,
+      "sid": 150,
+      "en": "Are you sure you want to\r\ndiscard this item?",
+      "pt": "Tem certeza de que deseja\r\ndescartar este item?"
+    },
+    {
+      "pos": 151,
+      "sid": 151,
+      "en": "Saving.\r\nDo not turn the power off.",
+      "pt": "Salvando.\r\nNão desligue o console."
+    }
+  ]
+}

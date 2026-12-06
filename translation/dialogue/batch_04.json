@@ -1,0 +1,2622 @@
+{
+  "batch": 4,
+  "entry_count": 414,
+  "scenes": [
+    {
+      "archive": "data/31.iear",
+      "sub_idx": 148,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "So, where exactly am I\r\ntaking you?",
+          "pt": "Então, onde exatamente eu\r\nestou levando vocês?"
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "To Viteau. We have orders\r\nto slay the Azure Sea.",
+          "pt": "Para Viteau. Temos ordens\r\nde abater o Mar Celeste."
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "Viteau it is.",
+          "pt": "Para Viteau, então."
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "Wait, did you say what\r\nI think you said?",
+          "pt": "Espera, você disse o que\r\neu acho que disse?"
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "You did.",
+          "pt": "Isso mesmo."
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "You can't just go around\r\nkilling Primal Lords!\r\nAre you crazy?",
+          "pt": "Vocês não podem sair\r\nmatando Lordes Primais!\r\nEnlouqueceram?"
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "Easy, Agan.",
+          "pt": "Calma, Agan."
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "Easy? I should be trying\r\nto stop you, not help you!",
+          "pt": "Calma? Eu devia impedir\r\nvocês, e não ajudar!"
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "We are the World\r\nAnnihilation Front,\r\nyou know.",
+          "pt": "Somos a Frente de\r\nAniquilação Mundial,\r\ncaso não se lembre."
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "Right, I keep forgetting\r\nmy friend is out to end\r\nthe world.",
+          "pt": "É, vivo esquecendo que\r\nminha amiga quer acabar\r\ncom o mundo."
+        },
+        {
+          "pos": 10,
+          "sid": 10,
+          "en": "I know better than to\r\nargue with you, but I\r\nwon't help. I'm not going.",
+          "pt": "Sei que não adianta\r\ndiscutir, mas não vou\r\najudar. Não vou nessa."
+        },
+        {
+          "pos": 11,
+          "sid": 11,
+          "en": "Hrm...",
+          "pt": "Hmm..."
+        },
+        {
+          "pos": 12,
+          "sid": 12,
+          "en": "Do I need to remind you\r\nwho just saved your life?",
+          "pt": "Preciso lembrar quem\r\nacabou de salvar sua vida?"
+        },
+        {
+          "pos": 13,
+          "sid": 13,
+          "en": "That's not fair!",
+          "pt": "Isso não é justo!"
+        },
+        {
+          "pos": 14,
+          "sid": 14,
+          "en": "I told you you'd have to\r\nwork it off. Having second\r\nthoughts?",
+          "pt": "Eu disse que teria que\r\npagar trabalhando.\r\nMudou de ideia?"
+        },
+        {
+          "pos": 15,
+          "sid": 15,
+          "en": "*sigh*",
+          "pt": "*suspiro*"
+        },
+        {
+          "pos": 16,
+          "sid": 16,
+          "en": "Okay, fine! I'll go, but\r\nI'm not happy about it!",
+          "pt": "Tá bom, tá! Eu vou, mas\r\nnão estou nem um pouco\r\nfeliz com isso!"
+        },
+        {
+          "pos": 17,
+          "sid": 17,
+          "en": "Objection noted.\r\nNow get this barge moving.",
+          "pt": "Objeção anotada.\r\nAgora faça essa barcaça\r\nandar."
+        },
+        {
+          "pos": 18,
+          "sid": 18,
+          "en": "All right, all right.",
+          "pt": "Tudo bem, tudo bem."
+        },
+        {
+          "pos": 19,
+          "sid": 19,
+          "en": "I suppose I'm better off\r\nkeeping an eye on you.",
+          "pt": "Acho que é melhor mesmo\r\neu ficar de olho em vocês."
+        },
+        {
+          "pos": 20,
+          "sid": 20,
+          "en": "Maybe I can talk you out\r\nof anything too absurd.",
+          "pt": "Talvez eu consiga impedir\r\nvocês de fazerem\r\nbesteira."
+        }
+      ]
+    },
+    {
+      "archive": "data/31.iear",
+      "sub_idx": 150,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "There's nobody here.",
+          "pt": "Não tem ninguém aqui."
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "If we hurry, maybe we\r\ncan sneak up to the top.",
+          "pt": "Se formos rápido, podemos\r\nsubir escondidos ao topo."
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "Hmm. It's not moving.",
+          "pt": "Hmm. Não está se mexendo."
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "You're kidding.",
+          "pt": "Só pode ser brincadeira."
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "Maybe it's broken.",
+          "pt": "Talvez esteja quebrado."
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "If it's broken, that's not\r\ngoing to help!",
+          "pt": "Se estiver quebrado,\r\nnão vai ajudar em nada!"
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "Never know until you try!",
+          "pt": "Só tentando para saber!"
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "Take a closer look. See\r\nthe control panel there?",
+          "pt": "Olhe bem de perto. Vê\r\no painel de controle ali?"
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "We just need the right\r\ncommand to get it moving.",
+          "pt": "Só precisamos do comando\r\ncerto para ele funcionar."
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "Then do it.",
+          "pt": "Então faça isso."
+        },
+        {
+          "pos": 10,
+          "sid": 10,
+          "en": "How should I know how to\r\nwork this thing?",
+          "pt": "Como eu vou saber mexer\r\nnessa coisa?"
+        },
+        {
+          "pos": 11,
+          "sid": 11,
+          "en": "Then what good are you?",
+          "pt": "Então pra que você serve?"
+        },
+        {
+          "pos": 12,
+          "sid": 12,
+          "en": "You haven't changed since\r\nwe were kids. And that's\r\nnot a compliment.",
+          "pt": "Você não mudou nada desde\r\ncriança. E isso não é\r\num elogio."
+        },
+        {
+          "pos": 13,
+          "sid": 13,
+          "en": "Arguing isn't going to get\r\nthe lift working.",
+          "pt": "Discutir não vai fazer\r\no elevador funcionar."
+        },
+        {
+          "pos": 14,
+          "sid": 14,
+          "en": "Maybe we can find a guard\r\nwho'll take us up.",
+          "pt": "Talvez a gente ache um\r\nguarda que nos leve."
+        },
+        {
+          "pos": 15,
+          "sid": 15,
+          "en": "Nothing's ever that easy.",
+          "pt": "Nada nunca é tão fácil."
+        },
+        {
+          "pos": 16,
+          "sid": 16,
+          "en": "Why not grab a guard and\r\nforce him to let us up?",
+          "pt": "Por que não pegamos um\r\nguarda e o forçamos a\r\nnos levar?"
+        },
+        {
+          "pos": 17,
+          "sid": 17,
+          "en": "The guards in Viteau are\r\nas tough as they come.",
+          "pt": "Os guardas de Viteau são\r\ndurões de verdade."
+        },
+        {
+          "pos": 18,
+          "sid": 18,
+          "en": "Threats probably won't get\r\nyou very far.",
+          "pt": "Ameaças provavelmente não\r\nvão levar muito longe."
+        },
+        {
+          "pos": 19,
+          "sid": 19,
+          "en": "With the right papers, on\r\nthe other hand, they might\r\nbe more agreeable.",
+          "pt": "Mas, com os papéis certos,\r\neles podem acabar sendo\r\nmais cooperativos."
+        },
+        {
+          "pos": 20,
+          "sid": 20,
+          "en": "Okay, so how do we get our\r\nhands on those papers?",
+          "pt": "Certo, e como colocamos\r\nas mãos nesses papéis?"
+        },
+        {
+          "pos": 21,
+          "sid": 21,
+          "en": "We'll draw attention here.\r\nLet's head to my place.",
+          "pt": "Vamos chamar atenção aqui.\r\nVamos para a minha casa."
+        },
+        {
+          "pos": 22,
+          "sid": 22,
+          "en": "You live in Viteau, Taupy?",
+          "pt": "Você mora em Viteau,\r\nTaupy?"
+        },
+        {
+          "pos": 23,
+          "sid": 23,
+          "en": "By the shopping arcade,\r\njust around the way.",
+          "pt": "Perto da galeria\r\ncomercial, logo ali."
+        },
+        {
+          "pos": 24,
+          "sid": 24,
+          "en": "Well, no use standing\r\naround here.",
+          "pt": "Bom, não adianta ficar\r\nparado aqui."
+        }
+      ]
+    },
+    {
+      "archive": "data/31.iear",
+      "sub_idx": 152,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "Home sweet home.",
+          "pt": "Lar, doce lar."
+        }
+      ]
+    },
+    {
+      "archive": "data/31.iear",
+      "sub_idx": 154,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "Hello? Somebody there?",
+          "pt": "Alô? Tem alguém aí?"
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "Taupy!",
+          "pt": "Taupy!"
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "Been awhile, kitten.\r\nHow goes?",
+          "pt": "Faz tempo, gatinha.\r\nComo vão as coisas?"
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "I missed you!",
+          "pt": "Que saudade de você!"
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "He's up to his neck in\r\nfur.",
+          "pt": "Ele tá atolado em pelo\r\naté o pescoço."
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "You okay, Taupy?",
+          "pt": "Tudo bem aí, Taupy?"
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "This is my girl.\r\nName's Muffy.",
+          "pt": "Essa é a minha garota.\r\nSe chama Muffy."
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "Oh! You brought company?!",
+          "pt": "Oh! Você trouxe visitas?!"
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "I thought we were alone.\r\nHow embarrassing!",
+          "pt": "Achei que estivéssemos\r\nsós. Que vergonha!"
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "Nothing to be ashamed of,\r\nkitten.",
+          "pt": "Não há do que ter\r\nvergonha, gatinha."
+        },
+        {
+          "pos": 10,
+          "sid": 10,
+          "en": "You're a class act. I'd\r\nparade you around on my\r\nshoulders if I could.",
+          "pt": "Você é demais. Até te\r\ncarregaria nos ombros\r\nse eu conseguisse."
+        },
+        {
+          "pos": 11,
+          "sid": 11,
+          "en": "Aww, Taupy! You flatterer!",
+          "pt": "Ah, Taupy! Seu bajulador!"
+        },
+        {
+          "pos": 12,
+          "sid": 12,
+          "en": "Ooof!\r\nYou always were a tomboy.\r\nThat's why I love you.",
+          "pt": "Ufa!\r\nVocê sempre foi moleca.\r\nPor isso que eu te amo."
+        },
+        {
+          "pos": 13,
+          "sid": 13,
+          "en": "I think we've gone beyond\r\ntomboy...",
+          "pt": "Acho que já passamos bem\r\nde moleca..."
+        },
+        {
+          "pos": 14,
+          "sid": 14,
+          "en": "Does Muffy look familiar\r\nto you, Agan?",
+          "pt": "A Muffy parece familiar\r\npara você, Agan?"
+        },
+        {
+          "pos": 15,
+          "sid": 15,
+          "en": "Are you kidding? How many\r\ngiant, pink bears do you\r\nthink there can be?",
+          "pt": "Tá brincando? Quantas\r\nursas rosas gigantes acha\r\nque existem por aí?"
+        },
+        {
+          "pos": 16,
+          "sid": 16,
+          "en": "Well, come in!\r\nMake yourselves at home.\r\nI'll put on some tea.",
+          "pt": "Bem, entrem!\r\nSintam-se em casa.\r\nVou passar um chá."
+        },
+        {
+          "pos": 17,
+          "sid": 17,
+          "en": "The lift is water-powered.",
+          "pt": "O elevador funciona a água."
+        },
+        {
+          "pos": 18,
+          "sid": 18,
+          "en": "Sounds more like magic to\r\nme.",
+          "pt": "Pra mim parece mais magia."
+        },
+        {
+          "pos": 19,
+          "sid": 19,
+          "en": "Water, magic, who cares?\r\nWe just need to get it to\r\nmove.",
+          "pt": "Água, magia, tanto faz!\r\nSó precisamos que ele\r\nse mova."
+        },
+        {
+          "pos": 20,
+          "sid": 20,
+          "en": "The point is, Rana Rex\r\nwould be the one to give\r\nus the papers to use it.",
+          "pt": "A questão é que Rana Rex\r\nseria quem nos daria os\r\npapéis para usá-lo."
+        },
+        {
+          "pos": 21,
+          "sid": 21,
+          "en": "Rana Rex?",
+          "pt": "Rana Rex?"
+        },
+        {
+          "pos": 22,
+          "sid": 22,
+          "en": "One of the beastlords.",
+          "pt": "Um dos Lordes das Feras."
+        },
+        {
+          "pos": 23,
+          "sid": 23,
+          "en": "He's in charge of the\r\nBotanical Gardens.",
+          "pt": "Ele comanda os Jardins\r\nBotânicos."
+        },
+        {
+          "pos": 24,
+          "sid": 24,
+          "en": "That's right.\r\nI remember reading about\r\nhim in Galoa.",
+          "pt": "Isso mesmo. Lembro de\r\nter lido sobre ele\r\nem Galoa."
+        },
+        {
+          "pos": 25,
+          "sid": 25,
+          "en": "So we kill Rana Rex and\r\ntake the papers from his\r\ncorpse.",
+          "pt": "Então matamos Rana Rex e\r\npegamos os papéis do\r\ncadáver dele."
+        },
+        {
+          "pos": 26,
+          "sid": 26,
+          "en": "I'd suggest a less violent\r\ncourse of action, but who\r\nwould listen?",
+          "pt": "Eu sugeriria um plano\r\nmenos violento, mas quem\r\né que me ouviria?"
+        },
+        {
+          "pos": 27,
+          "sid": 27,
+          "en": "Now we know where we're\r\nheaded. Let's move.",
+          "pt": "Agora sabemos para onde\r\nir. Vamos nessa."
+        },
+        {
+          "pos": 28,
+          "sid": 28,
+          "en": "But we just got here.\r\nIsn't that a little rude?",
+          "pt": "Mas acabamos de chegar.\r\nNão é um pouco rude?"
+        },
+        {
+          "pos": 29,
+          "sid": 29,
+          "en": "Oh, don't worry about me.",
+          "pt": "Oh, não se preocupem\r\ncomigo."
+        },
+        {
+          "pos": 30,
+          "sid": 30,
+          "en": "That Taupy came by at all\r\nis enough for me. I know\r\nhe's a busy bear.",
+          "pt": "Só de o Taupy aparecer já\r\nme basta. Sei que ele é\r\num urso ocupado."
+        },
+        {
+          "pos": 31,
+          "sid": 31,
+          "en": "See you soon, kitten.\r\nBe a good girl while I'm\r\nout, yeah?",
+          "pt": "Até logo, gatinha.\r\nComporte-se enquanto eu\r\nestiver fora, tá?"
+        },
+        {
+          "pos": 32,
+          "sid": 32,
+          "en": "(Or at least until the\r\nnext time you summon her.)",
+          "pt": "(Ou pelo menos até a\r\npróxima vez que a invocar.)"
+        },
+        {
+          "pos": 33,
+          "sid": 33,
+          "en": "Next time I'm back, I'll\r\nhave to get in some of\r\nyour home cooking.",
+          "pt": "Quando eu voltar, quero\r\nprovar um pouco da sua\r\ncomida caseira."
+        },
+        {
+          "pos": 34,
+          "sid": 34,
+          "en": "I'll make some of that\r\nborscht you like so much!",
+          "pt": "Vou fazer aquele borscht\r\nque você tanto adora!"
+        },
+        {
+          "pos": 35,
+          "sid": 35,
+          "en": "Here's looking at you,\r\nkitten.",
+          "pt": "Um brinde a você,\r\ngatinha."
+        },
+        {
+          "pos": 36,
+          "sid": 36,
+          "en": "I can't help but see a\r\nmother bear pushing her\r\ncub out of the cave.",
+          "pt": "Parece até uma mãe ursa\r\nempurrando o filhote\r\npara fora da caverna."
+        },
+        {
+          "pos": 37,
+          "sid": 37,
+          "en": "A one-eyed bounty hunter\r\ncub, but sure.",
+          "pt": "Um filhote caçador de\r\nrecompensas caolho, mas tá."
+        },
+        {
+          "pos": 38,
+          "sid": 38,
+          "en": "Here's looking at you,\r\nTaupy.",
+          "pt": "Um brinde a você, Taupy."
+        }
+      ]
+    },
+    {
+      "archive": "data/31.iear",
+      "sub_idx": 158,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "Get over here!",
+          "pt": "Volte aqui já!"
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "Let me go! No!",
+          "pt": "Me larga! Não!"
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "Who are you people?\r\nWhat are you doing here?!",
+          "pt": "Quem são vocês?\r\nO que fazem aqui?!"
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "Thanks!",
+          "pt": "Obrigado!"
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "Glad to help. What was\r\nall that fuss about,\r\nanyway?",
+          "pt": "De nada. Mas o que estava\r\nacontecendo aqui, afinal?"
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "They had me working in\r\nRana Rex's temple.",
+          "pt": "Eles me faziam trabalhar\r\nno templo de Rana Rex."
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "Me and two of my friends\r\nran away, but they caught\r\nme.",
+          "pt": "Eu e dois amigos fugimos,\r\nmas eles me pegaram."
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "You showed up just in\r\ntime.",
+          "pt": "Vocês apareceram bem\r\nna hora."
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "Do you think you could\r\nhelp the rest of my\r\nfriends?",
+          "pt": "Será que vocês podem\r\najudar os meus outros\r\namigos?"
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "They're around here\r\nsomewhere. And there are\r\nmore kids in the temple!",
+          "pt": "Eles estão por aqui.\r\nE há mais crianças lá\r\ndentro do templo!"
+        },
+        {
+          "pos": 10,
+          "sid": 10,
+          "en": "Whoa, slow down.",
+          "pt": "Opa, vai com calma."
+        },
+        {
+          "pos": 11,
+          "sid": 11,
+          "en": "Please!",
+          "pt": "Por favor!"
+        },
+        {
+          "pos": 12,
+          "sid": 12,
+          "en": "We'll do it.",
+          "pt": "Nós vamos ajudar."
+        },
+        {
+          "pos": 13,
+          "sid": 13,
+          "en": "Hold on, Kyrie!\r\nYou can't just go making\r\npromises like that.",
+          "pt": "Espera aí, Kyrie! Não dá\r\npra sair fazendo promessas\r\nassim do nada."
+        },
+        {
+          "pos": 14,
+          "sid": 14,
+          "en": "We can't just leave them\r\nhere, either.",
+          "pt": "Também não podemos\r\ndeixá-los aqui."
+        },
+        {
+          "pos": 15,
+          "sid": 15,
+          "en": "I guess you're right...",
+          "pt": "Acho que você tem razão..."
+        },
+        {
+          "pos": 16,
+          "sid": 16,
+          "en": "Thank you!",
+          "pt": "Muito obrigado!"
+        },
+        {
+          "pos": 17,
+          "sid": 17,
+          "en": "Here, take this with you.",
+          "pt": "Aqui, levem isto com vocês."
+        },
+        {
+          "pos": 18,
+          "sid": 18,
+          "en": "What is it?",
+          "pt": "O que é isso?"
+        },
+        {
+          "pos": 19,
+          "sid": 19,
+          "en": "You'll need it to get into\r\nthe temple.",
+          "pt": "Vão precisar disso para\r\nentrar no templo."
+        },
+        {
+          "pos": 20,
+          "sid": 20,
+          "en": "All right, thanks.",
+          "pt": "Certo, obrigado."
+        },
+        {
+          "pos": 21,
+          "sid": 21,
+          "en": "Remember, you promised!",
+          "pt": "Lembrem-se, prometeram!"
+        }
+      ]
+    },
+    {
+      "archive": "data/31.iear",
+      "sub_idx": 160,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "I know you're out here\r\nsomewhere!",
+          "pt": "Eu sei que você está aí\r\nem algum lugar!"
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "You don't belong here!\r\nStay where you are!",
+          "pt": "Não pertencem a este lugar!\r\nFiquem onde estão!"
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "Thank you so much!",
+          "pt": "Muito obrigado mesmo!"
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "You're one of the kids\r\nwho ran from the temple,\r\nright?",
+          "pt": "Você é uma das crianças\r\nque fugiram do templo,\r\nnão é?"
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "Y-Yeah...",
+          "pt": "S-Sim..."
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "Who are you?",
+          "pt": "Quem são vocês?"
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "We're here to help get you\r\nand your friends at the\r\ntemple to someplace safe.",
+          "pt": "Viemos levar você e seus\r\namigos do templo para um\r\nlugar seguro."
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "Really?",
+          "pt": "Sério?"
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "That's great! Oh! Wait,\r\nthen you'll need this.",
+          "pt": "Que ótimo! Ah! Esperem,\r\nentão vão precisar disto."
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "What's that?",
+          "pt": "O que é isso?"
+        },
+        {
+          "pos": 10,
+          "sid": 10,
+          "en": "It works the bridge in\r\nfront of the temple!",
+          "pt": "Isso aciona a ponte em\r\nfrente ao templo!"
+        },
+        {
+          "pos": 11,
+          "sid": 11,
+          "en": "There's a bridge?",
+          "pt": "Tem uma ponte?"
+        },
+        {
+          "pos": 12,
+          "sid": 12,
+          "en": "Yup!",
+          "pt": "Aham!"
+        },
+        {
+          "pos": 13,
+          "sid": 13,
+          "en": "So here, you can have it!",
+          "pt": "Então tomem, podem ficar!"
+        }
+      ]
+    },
+    {
+      "archive": "data/31.iear",
+      "sub_idx": 162,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "Help! Somebody!",
+          "pt": "Socorro! Alguém!"
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "You're comin' with me,\r\nlike it or not.",
+          "pt": "Você vem comigo,\r\nquerendo ou não."
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "No! Get away!",
+          "pt": "Não! Sai de perto!"
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "Hand over the kid!",
+          "pt": "Solte o garoto!"
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "He doesn't want to go.",
+          "pt": "Ele não quer ir."
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "Who asked you?!",
+          "pt": "E quem pediu sua opinião?!"
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "Whoa... You really showed\r\nhim!",
+          "pt": "Uau... Vocês acabaram\r\ncom ele!"
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "You're one of the kids\r\nwho ran from the temple,\r\naren't you?",
+          "pt": "Você é uma das crianças\r\nque fugiram do templo,\r\nné?"
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "You're not gonna take\r\nme back, are you?",
+          "pt": "Vocês não vão me levar\r\nde volta, vão?"
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "One of your friends asked\r\nus to come help you.",
+          "pt": "Um dos seus amigos pediu\r\npara virmos ajudar você."
+        },
+        {
+          "pos": 10,
+          "sid": 10,
+          "en": "You're here to save us?",
+          "pt": "Vieram salvar a gente?"
+        },
+        {
+          "pos": 11,
+          "sid": 11,
+          "en": "Here! You need this, then!\r\nIt's all yours!",
+          "pt": "Aqui! Então precisam disto!\r\nÉ todo de vocês!"
+        },
+        {
+          "pos": 12,
+          "sid": 12,
+          "en": "You'll need it to get into\r\nthe temple!",
+          "pt": "Vão precisar disso para\r\nentrar no templo!"
+        }
+      ]
+    },
+    {
+      "archive": "data/31.iear",
+      "sub_idx": 164,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "It won't stay down.",
+          "pt": "Não fica abaixado."
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "Hm?",
+          "pt": "Hm?"
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "There's a keyhole here.",
+          "pt": "Tem uma fechadura aqui."
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "Those kids gave you a key,\r\nright?",
+          "pt": "Aquelas crianças te deram\r\numa chave, não foi?"
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "Maybe it goes here.",
+          "pt": "Talvez encaixe aqui."
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "That did it!",
+          "pt": "Deu certo!"
+        }
+      ]
+    },
+    {
+      "archive": "data/31.iear",
+      "sub_idx": 166,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "Rana Rex.",
+          "pt": "Rana Rex."
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "I was starting to think\r\nyou'd never show up!",
+          "pt": "Já estava achando que\r\nnão apareceriam nunca!"
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "I am a beastlord, which\r\nmeans I'm both very\r\nimportant and very busy!",
+          "pt": "Sou um Lorde das Feras,\r\no que significa que sou\r\nmuito importante e ocupado!"
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "I can't afford to waste\r\ntime shuffling to and fro\r\nlike you servants.",
+          "pt": "Não posso perder tempo\r\nperambulando de lá pra cá\r\ncomo vocês, serviçais."
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "Servants?",
+          "pt": "Serviçais?"
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "If he thinks we're the\r\nhelp, I'm not about to\r\ntell him otherwise.",
+          "pt": "Se ele acha que somos da\r\nequipe, não serei eu a\r\ndizer o contrário."
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "You there! No chitchat!",
+          "pt": "Ei, vocês! Sem conversa!"
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "Do you know what a rare\r\nprivilege it is to be\r\nchosen to work here?",
+          "pt": "Sabem que privilégio raro\r\né ser escolhido para\r\ntrabalhar aqui?"
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "These gardens are the\r\nfinest in the world!",
+          "pt": "Estes jardins são os mais\r\nbelos do mundo!"
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "My plants require constant\r\ncare. You'll work until\r\nyou can work no more!",
+          "pt": "Minhas plantas exigem zelo\r\nconstante. Trabalharão até\r\nnão aguentarem mais!"
+        },
+        {
+          "pos": 10,
+          "sid": 10,
+          "en": "And when you can work no\r\nmore, you'll make fine\r\nmulch for the garden.",
+          "pt": "E quando não aguentarem,\r\nvirarão um ótimo adubo\r\npara o jardim."
+        },
+        {
+          "pos": 11,
+          "sid": 11,
+          "en": "Human flesh and bone has\r\nan abundance of nutrients\r\na growing plant needs.",
+          "pt": "Carne e ossos humanos têm\r\nos nutrientes que uma\r\nplanta precisa para crescer."
+        },
+        {
+          "pos": 12,
+          "sid": 12,
+          "en": "So you use the children\r\nfor fertilizer?",
+          "pt": "Então você usa as crianças\r\ncomo fertilizante?"
+        },
+        {
+          "pos": 13,
+          "sid": 13,
+          "en": "Of course!\r\nThe fresher the meat,\r\nthe finer the flower!",
+          "pt": "Mas é claro!\r\nQuanto mais fresca a carne,\r\nmais bela a flor!"
+        },
+        {
+          "pos": 14,
+          "sid": 14,
+          "en": "But my gardeners should\r\nknow that well enough.",
+          "pt": "Mas meus jardineiros já\r\ndeveriam saber disso."
+        },
+        {
+          "pos": 15,
+          "sid": 15,
+          "en": "It can't be!",
+          "pt": "Não pode ser!"
+        },
+        {
+          "pos": 16,
+          "sid": 16,
+          "en": "You're next\r\non the World Annihilation\r\nFront's agenda!",
+          "pt": "Você é o próximo na lista\r\nda Frente de Aniquilação\r\nMundial!"
+        },
+        {
+          "pos": 17,
+          "sid": 17,
+          "en": "I don't usually join in,\r\nbut I'll make an exception\r\nfor a beastlord!",
+          "pt": "Não costumo me meter, mas\r\nvou abrir uma exceção para\r\num Lorde das Feras!"
+        },
+        {
+          "pos": 18,
+          "sid": 18,
+          "en": "This... this is madness!",
+          "pt": "Isso... isso é loucura!"
+        },
+        {
+          "pos": 19,
+          "sid": 19,
+          "en": "What will become of my...\r\nmy garden? My flowers?",
+          "pt": "O que será do meu...\r\nmeu jardim? Minhas flores?"
+        },
+        {
+          "pos": 20,
+          "sid": 20,
+          "en": "I'm sure they'll be fine.",
+          "pt": "Com certeza vão ficar bem."
+        },
+        {
+          "pos": 21,
+          "sid": 21,
+          "en": "They have your corpse to\r\nfeed on now.",
+          "pt": "Agora elas têm o seu\r\ncadáver para se alimentar."
+        }
+      ]
+    },
+    {
+      "archive": "data/31.iear",
+      "sub_idx": 168,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "This what we were looking\r\nfor?",
+          "pt": "Era isso que estávamos\r\nprocurando?"
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "I'd say so.\r\nOnly one way to be sure.\r\nC'mon.",
+          "pt": "Eu diria que sim.\r\nSó há um jeito de saber.\r\nVamos."
+        }
+      ]
+    },
+    {
+      "archive": "data/31.iear",
+      "sub_idx": 170,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "Hold there!\r\nLet's see some papers.",
+          "pt": "Pare aí!\r\nQuero ver os papéis."
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "Show him the writ?",
+          "pt": "Mostrar o salvo-conduto?"
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "Yes",
+          "pt": "Sim"
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "No",
+          "pt": "Não"
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "Here you go.",
+          "pt": "Aqui está."
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "Hmm. Papers are in order.\r\nAll right, hop on!",
+          "pt": "Hmm. Papéis em ordem.\r\nTudo bem, podem subir!"
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "Worked like a charm!\r\nAzure Tower, here we\r\ncome!",
+          "pt": "Funcionou perfeitamente!\r\nTorre Azul, lá vamos nós!"
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "If you've no papers,\r\nyou've no business here.\r\nMove along!",
+          "pt": "Se não têm papéis, não têm\r\no que fazer aqui.\r\nCirculando!"
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "Go on. Off with you!",
+          "pt": "Andem. Sumam daqui!"
+        }
+      ]
+    },
+    {
+      "archive": "data/31.iear",
+      "sub_idx": 172,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "So this is the tower...",
+          "pt": "Então esta é a torre..."
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "Ready to face off against\r\nour first Primal Lord?",
+          "pt": "Prontos para enfrentar\r\nnosso primeiro Lorde Primal?"
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "You're really going\r\nthrough with this, Mort?",
+          "pt": "Você vai mesmo até o fim\r\ncom isso, Mort?"
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "Of course I am!\r\n{C7}No looking back!{/C}",
+          "pt": "Claro que vou!\r\n{C7}Sem olhar para trás!{/C}"
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "*sigh*",
+          "pt": "*suspiro*"
+        }
+      ]
+    },
+    {
+      "archive": "data/31.iear",
+      "sub_idx": 176,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "There's nothing here.",
+          "pt": "Não tem nada aqui."
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "That's weird. Where would\r\na Primal Lord go?",
+          "pt": "Estranho. Aonde um Lorde\r\nPrimal iria parar?"
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "I hope I never find out.\r\nThis was a bad idea to\r\nbegin with. Let's go.",
+          "pt": "Espero nunca descobrir.\r\nJá foi má ideia desde o\r\ncomeço. Vamos embora."
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "Who disturbs me?",
+          "pt": "Quem me perturba?"
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "Over there!",
+          "pt": "Ali!"
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "The water's gathering!",
+          "pt": "A água está se reunindo!"
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "Destruct.\r\nYou must be tested; washed\r\nof impurity by my waves.",
+          "pt": "Destruidor. Deves ser\r\ntestado e lavado de toda\r\nimpureza por minhas ondas."
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "Prepare yourself!",
+          "pt": "Prepare-se!"
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "Flood-bringer... I grant\r\nyou my power, that you may\r\nwash this world clean.",
+          "pt": "Arauto do Dilúvio...\r\nConcedo-te meu poder, para\r\nque laves e limpes o mundo."
+        }
+      ]
+    },
+    {
+      "archive": "data/31.iear",
+      "sub_idx": 178,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "Is that some sort of egg?",
+          "pt": "Aquilo é algum tipo de ovo?"
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "Does this count as\r\nannihilating him?",
+          "pt": "Isso conta como tê-lo\r\naniquilado?"
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "Hard to say.",
+          "pt": "Difícil dizer."
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "The world's in for a\r\nrough ride either way.",
+          "pt": "De qualquer forma, o mundo\r\nvai passar por maus bocados."
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "New orders.",
+          "pt": "Novas ordens."
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "How did they get these\r\ninside the tower?",
+          "pt": "Como eles colocaram isso\r\ndentro da torre?"
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "I stopped asking\r\nquestions like that.",
+          "pt": "Já parei de fazer esse\r\ntipo de pergunta."
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "I'm not sure I want to\r\nknow either.",
+          "pt": "Nem sei se quero saber."
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "Let's see...\r\n\"Slay the Golden Earth.\"\r\nSimple enough.",
+          "pt": "Vejamos...\r\n\"Abater a Terra Dourada.\"\r\nSimples o bastante."
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "Another Primal Lord?\r\nHow many do you plan to\r\nwhack, Mort?",
+          "pt": "Outro Lorde Primal?\r\nQuantos você pretende\r\nderrubar, Mort?"
+        },
+        {
+          "pos": 10,
+          "sid": 10,
+          "en": "All four, I should think.",
+          "pt": "Todos os quatro, eu diria."
+        },
+        {
+          "pos": 11,
+          "sid": 11,
+          "en": "This isn't funny.\r\nYou'll throw the whole\r\nworld into chaos!",
+          "pt": "Isso não tem graça.\r\nVocê vai jogar o mundo\r\ninteiro no caos!"
+        },
+        {
+          "pos": 12,
+          "sid": 12,
+          "en": "What now?",
+          "pt": "E agora?"
+        },
+        {
+          "pos": 13,
+          "sid": 13,
+          "en": "It's for you, Agan.",
+          "pt": "É para você, Agan."
+        },
+        {
+          "pos": 14,
+          "sid": 14,
+          "en": "For me? Wait, the World\r\nAnnihilation Front's\r\nsending me mail by name?!",
+          "pt": "Pra mim? A Frente de\r\nAniquilação Mundial manda\r\ncarta no meu nome agora?!"
+        },
+        {
+          "pos": 15,
+          "sid": 15,
+          "en": "\"Agan the Green and Red\r\nlends his colors to the\r\nWorld Annihilation Front!\"",
+          "pt": "\"Agan, o Verde e Vermelho,\r\nune suas cores à Frente de\r\nAniquilação Mundial!\""
+        },
+        {
+          "pos": 16,
+          "sid": 16,
+          "en": "The hell I do!",
+          "pt": "Mas nem morto!"
+        },
+        {
+          "pos": 17,
+          "sid": 17,
+          "en": "There it is in black and\r\nwhite.",
+          "pt": "Tá aí, preto no branco."
+        },
+        {
+          "pos": 18,
+          "sid": 18,
+          "en": "Don't believe everything\r\nyou read.",
+          "pt": "Não acredite em tudo que\r\nvocê lê."
+        },
+        {
+          "pos": 19,
+          "sid": 19,
+          "en": "Oh, lighten up. You were\r\nalready a member in all\r\nbut name.",
+          "pt": "Ah, relaxa. Você já era\r\nmembro em tudo, menos\r\nno nome."
+        },
+        {
+          "pos": 20,
+          "sid": 20,
+          "en": "Really? You had me fooled.",
+          "pt": "Sério? Enganou direitinho."
+        },
+        {
+          "pos": 21,
+          "sid": 21,
+          "en": "I didn't have anyone\r\nfooled! I wasn't a member\r\nthen, and I'm not now!",
+          "pt": "Não enganei ninguém! Eu\r\nnão era membro antes e\r\nnão sou agora!"
+        },
+        {
+          "pos": 22,
+          "sid": 22,
+          "en": "The flyer disagrees.",
+          "pt": "O panfleto diz o contrário."
+        },
+        {
+          "pos": 23,
+          "sid": 23,
+          "en": "I don't care about the\r\nflyer!",
+          "pt": "Eu não tô nem aí pro\r\npanfleto!"
+        },
+        {
+          "pos": 24,
+          "sid": 24,
+          "en": "This isn't the place for\r\na shouting match. Let's\r\nhead back down.",
+          "pt": "Aqui não é lugar para\r\nbate-boca. Vamos descer."
+        },
+        {
+          "pos": 25,
+          "sid": 25,
+          "en": "Good idea, Taupy.",
+          "pt": "Boa ideia, Taupy."
+        },
+        {
+          "pos": 26,
+          "sid": 26,
+          "en": "Don't think this is over!",
+          "pt": "Não pense que isso acabou!"
+        },
+        {
+          "pos": 27,
+          "sid": 27,
+          "en": "Persist.",
+          "pt": "Persista."
+        },
+        {
+          "pos": 28,
+          "sid": 28,
+          "en": "Huh?",
+          "pt": "Hã?"
+        },
+        {
+          "pos": 29,
+          "sid": 29,
+          "en": "Persist, Destruct.",
+          "pt": "Persista, Destruidor."
+        },
+        {
+          "pos": 30,
+          "sid": 30,
+          "en": "That voice... It's the\r\nsame as in Barni.",
+          "pt": "Essa voz... É a mesma\r\nde Barni."
+        },
+        {
+          "pos": 31,
+          "sid": 31,
+          "en": "Hello? Who are you?!",
+          "pt": "Alô? Quem é você?!"
+        },
+        {
+          "pos": 32,
+          "sid": 32,
+          "en": "Persist unto the end.\r\nUntil the world falls.",
+          "pt": "Persista até o fim.\r\nAté o mundo ruir."
+        },
+        {
+          "pos": 33,
+          "sid": 33,
+          "en": "What's the holdup?",
+          "pt": "Qual é a demora?"
+        },
+        {
+          "pos": 34,
+          "sid": 34,
+          "en": "The voice--did you hear\r\nit?",
+          "pt": "A voz--você ouviu?"
+        },
+        {
+          "pos": 35,
+          "sid": 35,
+          "en": "The only voice I heard was\r\nyours. You feelin' okay?",
+          "pt": "A única voz que ouvi foi\r\na sua. Tá se sentindo bem?"
+        },
+        {
+          "pos": 36,
+          "sid": 36,
+          "en": "I know I heard it...",
+          "pt": "Eu sei que ouvi..."
+        },
+        {
+          "pos": 37,
+          "sid": 37,
+          "en": "C'mon, kid. Let's hurry up\r\nand get out of here.",
+          "pt": "Vamos, garoto. Vamos logo\r\nsair daqui."
+        }
+      ]
+    },
+    {
+      "archive": "data/31.iear",
+      "sub_idx": 180,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "New orders.",
+          "pt": "Novas ordens."
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "How did they get these\r\ninside the tower?",
+          "pt": "Como eles colocaram isso\r\ndentro da torre?"
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "I stopped asking\r\nquestions like that.",
+          "pt": "Já parei de fazer esse\r\ntipo de pergunta."
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "I'm not sure I want to\r\nknow either.",
+          "pt": "Nem sei se quero saber."
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "Let's see...\r\n\"Slay the Golden Earth.\"\r\nSimple enough.",
+          "pt": "Vejamos...\r\n\"Abater a Terra Dourada.\"\r\nSimples o bastante."
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "Another Primal Lord?\r\nHow many do you plan to\r\nwhack, Mort?",
+          "pt": "Outro Lorde Primal?\r\nQuantos você pretende\r\nderrubar, Mort?"
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "All four, I should think.",
+          "pt": "Todos os quatro, eu diria."
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "This isn't funny.\r\nYou'll throw the whole\r\nworld into chaos!",
+          "pt": "Isso não tem graça.\r\nVocê vai jogar o mundo\r\ninteiro no caos!"
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "What now?",
+          "pt": "E agora?"
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "It's for you, Agan.",
+          "pt": "É para você, Agan."
+        },
+        {
+          "pos": 10,
+          "sid": 10,
+          "en": "For me? Wait, the World\r\nAnnihilation Front's\r\nsending me mail by name?!",
+          "pt": "Pra mim? A Frente de\r\nAniquilação Mundial manda\r\ncarta no meu nome agora?!"
+        },
+        {
+          "pos": 11,
+          "sid": 11,
+          "en": "\"Agan the Green and Red\r\nlends his colors to the\r\nWorld Annihilation Front!\"",
+          "pt": "\"Agan, o Verde e Vermelho,\r\nune suas cores à Frente de\r\nAniquilação Mundial!\""
+        },
+        {
+          "pos": 12,
+          "sid": 12,
+          "en": "The hell I do!",
+          "pt": "Mas nem morto!"
+        },
+        {
+          "pos": 13,
+          "sid": 13,
+          "en": "There it is in black and\r\nwhite.",
+          "pt": "Tá aí, preto no branco."
+        },
+        {
+          "pos": 14,
+          "sid": 14,
+          "en": "Don't believe everything\r\nyou read.",
+          "pt": "Não acredite em tudo que\r\nvocê lê."
+        },
+        {
+          "pos": 15,
+          "sid": 15,
+          "en": "Oh, lighten up. You were\r\nalready a member in all\r\nbut name.",
+          "pt": "Ah, relaxa. Você já era\r\nmembro em tudo, menos\r\nno nome."
+        },
+        {
+          "pos": 16,
+          "sid": 16,
+          "en": "Really? You had me fooled.",
+          "pt": "Sério? Enganou direitinho."
+        },
+        {
+          "pos": 17,
+          "sid": 17,
+          "en": "I didn't have anyone\r\nfooled! I wasn't a member\r\nthen, and I'm not now!",
+          "pt": "Não enganei ninguém! Eu\r\nnão era membro antes e\r\nnão sou agora!"
+        },
+        {
+          "pos": 18,
+          "sid": 18,
+          "en": "The flyer disagrees.",
+          "pt": "O panfleto diz o contrário."
+        },
+        {
+          "pos": 19,
+          "sid": 19,
+          "en": "I don't care about the\r\nflyer!",
+          "pt": "Eu não tô nem aí pro\r\npanfleto!"
+        },
+        {
+          "pos": 20,
+          "sid": 20,
+          "en": "This isn't the place for\r\na shouting match. Let's\r\nhead back down.",
+          "pt": "Aqui não é lugar para\r\nbate-boca. Vamos descer."
+        },
+        {
+          "pos": 21,
+          "sid": 21,
+          "en": "Good idea, Taupy.",
+          "pt": "Boa ideia, Taupy."
+        },
+        {
+          "pos": 22,
+          "sid": 22,
+          "en": "Don't think this is over!",
+          "pt": "Não pense que isso acabou!"
+        },
+        {
+          "pos": 23,
+          "sid": 23,
+          "en": "Persist.",
+          "pt": "Persista."
+        },
+        {
+          "pos": 24,
+          "sid": 24,
+          "en": "Huh?",
+          "pt": "Hã?"
+        },
+        {
+          "pos": 25,
+          "sid": 25,
+          "en": "Persist, Destruct.",
+          "pt": "Persista, Destruidor."
+        },
+        {
+          "pos": 26,
+          "sid": 26,
+          "en": "That voice... It's the\r\nsame as in Barni.",
+          "pt": "Essa voz... É a mesma\r\nde Barni."
+        },
+        {
+          "pos": 27,
+          "sid": 27,
+          "en": "Hello? Who are you?!",
+          "pt": "Alô? Quem é você?!"
+        },
+        {
+          "pos": 28,
+          "sid": 28,
+          "en": "Persist unto the end.\r\nUntil the world falls.",
+          "pt": "Persista até o fim.\r\nAté o mundo ruir."
+        },
+        {
+          "pos": 29,
+          "sid": 29,
+          "en": "What's the holdup?",
+          "pt": "Qual é a demora?"
+        },
+        {
+          "pos": 30,
+          "sid": 30,
+          "en": "The voice--did you hear\r\nit?",
+          "pt": "A voz--você ouviu?"
+        },
+        {
+          "pos": 31,
+          "sid": 31,
+          "en": "The only voice I heard was\r\nyours. You feelin' okay?",
+          "pt": "A única voz que ouvi foi\r\na sua. Tá se sentindo bem?"
+        },
+        {
+          "pos": 32,
+          "sid": 32,
+          "en": "I know I heard it...",
+          "pt": "Eu sei que ouvi..."
+        },
+        {
+          "pos": 33,
+          "sid": 33,
+          "en": "C'mon, kid. Let's hurry up\r\nand get out of here.",
+          "pt": "Vamos, garoto. Vamos logo\r\nsair daqui."
+        }
+      ]
+    },
+    {
+      "archive": "data/31.iear",
+      "sub_idx": 182,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "The Azure Sea has returned\r\nto the egg state.",
+          "pt": "O Mar Celeste retornou ao\r\nestado de ovo."
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "This is insanity...",
+          "pt": "Isso é loucura..."
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "If all four Primal Lords\r\nmeet the same fate, there\r\nwill be no going back.",
+          "pt": "Se os quatro Lordes Primais\r\ntiverem o mesmo destino,\r\nnão haverá mais volta."
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "We have no choice but to\r\nstop the Destruct!",
+          "pt": "Não temos escolha senão\r\ndeter o Destruidor!"
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "It must be done without\r\ndelay. Are we agreed?",
+          "pt": "Deve ser feito sem demora.\r\nEstamos todos de acordo?"
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "We speak as one.",
+          "pt": "Falamos em uma só voz."
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "It comes to this...",
+          "pt": "Chegamos a este ponto..."
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "I see no alternative.",
+          "pt": "Não vejo outra saída."
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "The Destruct must be\r\nstopped at any cost!",
+          "pt": "O Destruidor deve ser\r\ndetido a qualquer custo!"
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "Violence is often the\r\nonly path to peace.",
+          "pt": "A violência costuma ser o\r\núnico caminho para a paz."
+        },
+        {
+          "pos": 10,
+          "sid": 10,
+          "en": "Well spoken.\r\nThe salvation of our\r\nworld must come first!",
+          "pt": "Bem dito. A salvação do\r\nnosso mundo deve vir\r\nem primeiro lugar!"
+        },
+        {
+          "pos": 11,
+          "sid": 11,
+          "en": "We speak as one.",
+          "pt": "Falamos em uma só voz."
+        },
+        {
+          "pos": 12,
+          "sid": 12,
+          "en": "Even now the bells toll\r\nthe coming of the end.",
+          "pt": "Mesmo agora, os sinos\r\nanunciam a chegada do fim."
+        }
+      ]
+    },
+    {
+      "archive": "data/31.iear",
+      "sub_idx": 184,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "What does Felis Rex want\r\nwith us now?",
+          "pt": "O que Felis Rex quer\r\ncom a gente agora?"
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "I don't know. We brought\r\nhim the sceptre. Our debts\r\nare paid.",
+          "pt": "Não sei. Trouxemos o cetro\r\npara ele. Nossas dívidas\r\nestão pagas."
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "My apologies for keeping\r\nyou, friends.",
+          "pt": "Perdoem-me por fazê-los\r\nesperar, amigos."
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "What do you need this\r\ntime?",
+          "pt": "O que você precisa desta\r\nvez?"
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "Not me, miss.\r\nLady Rhi'a.",
+          "pt": "Não sou eu, senhorita.\r\nLady Rhi'a."
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "Hmmm...",
+          "pt": "Hmmm..."
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "Not this again.",
+          "pt": "De novo isso, não."
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "So you slew the Azure Sea.",
+          "pt": "Então abateram\r\no Mar Celeste."
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "How did they found out?",
+          "pt": "Como eles descobriram?"
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "Don't look at me!",
+          "pt": "Não olhem para mim!"
+        },
+        {
+          "pos": 10,
+          "sid": 10,
+          "en": "I guess that's right.\r\nMakes sense.",
+          "pt": "Sim, era de se esperar.\r\nFaz sentido."
+        },
+        {
+          "pos": 11,
+          "sid": 11,
+          "en": "Um, what?",
+          "pt": "Hã, o quê?"
+        },
+        {
+          "pos": 12,
+          "sid": 12,
+          "en": "Very well.\r\nI'm coming with you.",
+          "pt": "Muito bem.\r\nEu vou com vocês."
+        },
+        {
+          "pos": 13,
+          "sid": 13,
+          "en": "Huh?",
+          "pt": "O quê?"
+        },
+        {
+          "pos": 14,
+          "sid": 14,
+          "en": "I'm going to see this\r\nthrough to the end.\r\nIt's the thing to do.",
+          "pt": "Vou acompanhar tudo isso\r\naté o fim.\r\nÉ o que deve ser feito."
+        },
+        {
+          "pos": 15,
+          "sid": 15,
+          "en": "That being the case,\r\nhello.",
+          "pt": "Sendo assim,\r\nolá."
+        },
+        {
+          "pos": 16,
+          "sid": 16,
+          "en": "Uh, hi?",
+          "pt": "Ah, oi?"
+        },
+        {
+          "pos": 17,
+          "sid": 17,
+          "en": "Hey, not so fast!\r\nYou can't just invite\r\nyourself along!",
+          "pt": "Ei, não vá com tanta sede!\r\nVocê não pode simplesmente\r\nse convidar assim!"
+        },
+        {
+          "pos": 18,
+          "sid": 18,
+          "en": "I just did.\r\n{C7}You're not too bright,{/C}\r\n{C7}are you?{/C}",
+          "pt": "Acabei de fazer.\r\n{C7}Você não é muito esperta,{/C}\r\n{C7}não é?{/C}"
+        },
+        {
+          "pos": 19,
+          "sid": 19,
+          "en": "Well, Kyrie?",
+          "pt": "E aí, Kyrie?"
+        },
+        {
+          "pos": 20,
+          "sid": 20,
+          "en": "Huh? I don't see how it's\r\nmy place to tell her what\r\nto do.",
+          "pt": "Hã? Não acho que caiba a\r\nmim dizer o que ela deve\r\nfazer."
+        },
+        {
+          "pos": 21,
+          "sid": 21,
+          "en": "I'm not going to complain\r\nabout having extra help.\r\nThe more the merrier.",
+          "pt": "Não vou reclamar de uma\r\najuda extra.\r\nQuanto mais, melhor."
+        },
+        {
+          "pos": 22,
+          "sid": 22,
+          "en": "*sigh* Well, if no one\r\nelse has any objections.",
+          "pt": "*suspiro* Bom, se mais\r\nninguém tem objeções."
+        },
+        {
+          "pos": 23,
+          "sid": 23,
+          "en": "Lady Rhi'a?",
+          "pt": "Lady Rhi'a?"
+        },
+        {
+          "pos": 24,
+          "sid": 24,
+          "en": "Farewell, Meow.",
+          "pt": "Adeus, Miau."
+        },
+        {
+          "pos": 25,
+          "sid": 25,
+          "en": "If that is your wish,\r\nI won't object.\r\nPlease do be careful.",
+          "pt": "Se esse é o seu desejo, não\r\nme oporei. Por favor, tome\r\nmuito cuidado."
+        },
+        {
+          "pos": 26,
+          "sid": 26,
+          "en": "Remember to make each\r\nmoment count.",
+          "pt": "Lembre-se de aproveitar\r\ncada momento."
+        },
+        {
+          "pos": 27,
+          "sid": 27,
+          "en": "I will.\r\nBe well, Meow.",
+          "pt": "Eu vou.\r\nFique bem, Miau."
+        },
+        {
+          "pos": 28,
+          "sid": 28,
+          "en": "All right, let's lay in\r\nsome supplies at the\r\ncaravan first.",
+          "pt": "Certo, vamos reabastecer\r\nos suprimentos na caravana\r\nprimeiro."
+        },
+        {
+          "pos": 29,
+          "sid": 29,
+          "en": "Good plan. We can drop in\r\non the Chief while we're\r\nthere.",
+          "pt": "Bom plano. Podemos passar\r\npra ver a Chefe enquanto\r\nestivermos lá."
+        },
+        {
+          "pos": 30,
+          "sid": 30,
+          "en": "I don't see any reason to\r\nbother her, do you?",
+          "pt": "Não vejo motivo para\r\nincomodá-la, e vocês?"
+        }
+      ]
+    },
+    {
+      "archive": "data/31.iear",
+      "sub_idx": 186,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "This fog came out of\r\nnowhere.",
+          "pt": "Essa névoa surgiu do nada."
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "Thick, too.",
+          "pt": "E é bem densa."
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "I can't see a thing.",
+          "pt": "Não consigo ver nada."
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "There shouldn't be fog\r\nfor leagues. Certainly\r\nnothing like this.",
+          "pt": "Não devia haver névoa por\r\nléguas. Com certeza nada\r\ncomo isso."
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "I don't like it. Agan,\r\nturn this thing around.",
+          "pt": "Não gostei disso. Agan,\r\ndê meia-volta nisso aqui."
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "I would if I could.\r\nIt's just too thick.",
+          "pt": "Eu daria se pudesse.\r\nEstá densa demais."
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "Is it time to start\r\nworrying?",
+          "pt": "Já é hora de começar a\r\nse preocupar?"
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "It's so white!",
+          "pt": "É tudo tão branco!"
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "Where is everyone?",
+          "pt": "Cadê todo mundo?"
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "Hello? Anyone?!",
+          "pt": "Alô? Tem alguém aí?!"
+        }
+      ]
+    },
+    {
+      "archive": "data/31.iear",
+      "sub_idx": 188,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "Where--where am I?",
+          "pt": "Onde... onde eu estou?"
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "Morte! Are you there?",
+          "pt": "Morte! Você está aí?"
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "Agan?\r\nTaupy!\r\nRhi'a?!",
+          "pt": "Agan?\r\nTaupy!\r\nRhi'a?!"
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "I've gotta find them!",
+          "pt": "Preciso encontrá-los!"
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "Ah, Kyrie.",
+          "pt": "Ah, Kyrie."
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "Rhi'a! Am I ever glad\r\nto see you!",
+          "pt": "Rhi'a! Que alívio ver\r\nvocê!"
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "Looks like you're by\r\nyourself. Let's go find\r\nthe others.",
+          "pt": "Parece que está sozinha.\r\nVamos procurar os outros."
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "After you.",
+          "pt": "Depois de você."
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "Agan and Morte aren't\r\nwith you?",
+          "pt": "Agan e Morte não estão\r\ncom você?"
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "No, we haven't found them.\r\nLet's keep looking.",
+          "pt": "Não, ainda não os achamos.\r\nVamos continuar procurando."
+        },
+        {
+          "pos": 10,
+          "sid": 10,
+          "en": "There you are! Whew, I was\r\nworried for a while there.",
+          "pt": "Aí estão! Ufa, cheguei a\r\nficar preocupado aqui."
+        },
+        {
+          "pos": 11,
+          "sid": 11,
+          "en": "Let's find Mort and show\r\nour backs to this place.",
+          "pt": "Vamos achar a Mort e dar\r\no fora deste lugar."
+        },
+        {
+          "pos": 12,
+          "sid": 12,
+          "en": "Take a deep breath.\r\nHave to keep a clear\r\nhead.",
+          "pt": "Respire fundo.\r\nPrecisamos manter a cabeça\r\nno lugar."
+        },
+        {
+          "pos": 13,
+          "sid": 13,
+          "en": "Going in one mirror drops\r\nus out another.",
+          "pt": "Entrar num espelho nos faz\r\nsair por outro."
+        },
+        {
+          "pos": 14,
+          "sid": 14,
+          "en": "But it does more than\r\ntake us to the nearest\r\nmirror.",
+          "pt": "Mas não nos leva só para\r\no espelho mais próximo."
+        },
+        {
+          "pos": 15,
+          "sid": 15,
+          "en": "There's got to be some\r\nkind of pattern.",
+          "pt": "Tem que existir algum\r\ntipo de padrão."
+        },
+        {
+          "pos": 16,
+          "sid": 16,
+          "en": "It's all laid out in a\r\ngrid. That can't be\r\nchance.",
+          "pt": "Está tudo disposto em\r\ngrade. Não pode ser acaso."
+        },
+        {
+          "pos": 17,
+          "sid": 17,
+          "en": "Like a gigantic game\r\nboard.",
+          "pt": "Como um tabuleiro gigante\r\nde jogo."
+        },
+        {
+          "pos": 18,
+          "sid": 18,
+          "en": "In any case, it's going\r\nto take a clear head to\r\nget through this.",
+          "pt": "Seja como for, vai exigir\r\nmente fria para passar\r\npor isso."
+        },
+        {
+          "pos": 19,
+          "sid": 19,
+          "en": "Now let's figure this out.",
+          "pt": "Agora vamos decifrar isso."
+        },
+        {
+          "pos": 20,
+          "sid": 20,
+          "en": "I get it.",
+          "pt": "Entendi."
+        },
+        {
+          "pos": 21,
+          "sid": 21,
+          "en": "Get what?",
+          "pt": "Entendeu o quê?"
+        },
+        {
+          "pos": 22,
+          "sid": 22,
+          "en": "The mirrors.\r\nThere is a pattern.",
+          "pt": "Os espelhos.\r\nExiste um padrão."
+        },
+        {
+          "pos": 23,
+          "sid": 23,
+          "en": "Really?",
+          "pt": "Sério?"
+        },
+        {
+          "pos": 24,
+          "sid": 24,
+          "en": "Smarter than the average\r\nbear.",
+          "pt": "Mais esperto que a média\r\ndos ursos."
+        },
+        {
+          "pos": 25,
+          "sid": 25,
+          "en": "Each mirror skips ahead\r\ntwo squares.",
+          "pt": "Cada espelho pula duas\r\ncasas à frente."
+        },
+        {
+          "pos": 26,
+          "sid": 26,
+          "en": "How do you mean?",
+          "pt": "Como assim?"
+        },
+        {
+          "pos": 27,
+          "sid": 27,
+          "en": "Give you an example.",
+          "pt": "Vou dar um exemplo."
+        },
+        {
+          "pos": 28,
+          "sid": 28,
+          "en": "Say you walk into that\r\nred mirror there.",
+          "pt": "Digamos que você entre\r\nnaquele espelho vermelho."
+        },
+        {
+          "pos": 29,
+          "sid": 29,
+          "en": "It'll skip you forward\r\ntwo squares...",
+          "pt": "Ele vai pular você duas\r\ncasas para frente..."
+        },
+        {
+          "pos": 30,
+          "sid": 30,
+          "en": "Then one square right.\r\nPop you out of the blue\r\nmirror on the left.",
+          "pt": "E uma casa à direita.\r\nSai pelo espelho azul\r\nna esquerda."
+        },
+        {
+          "pos": 31,
+          "sid": 31,
+          "en": "So you move forward two\r\nand to the side one?",
+          "pt": "Então avança duas casas\r\ne vai uma para o lado?"
+        },
+        {
+          "pos": 32,
+          "sid": 32,
+          "en": "That's right. We'll move\r\nin the direction we're\r\nfacing, more or less.",
+          "pt": "Isso aí. Nos movemos na\r\ndireção para onde olhamos,\r\nmais ou menos."
+        },
+        {
+          "pos": 33,
+          "sid": 33,
+          "en": "Now to put that to use and\r\nget out of this place.",
+          "pt": "Agora é usar isso para\r\nsair deste lugar."
+        },
+        {
+          "pos": 34,
+          "sid": 34,
+          "en": "Even knowing the trick,\r\nit won't be easy.",
+          "pt": "Mesmo sabendo o truque,\r\nnão vai ser fácil."
+        },
+        {
+          "pos": 35,
+          "sid": 35,
+          "en": "If we get lost, it may\r\nbe faster to just start\r\nover from the corner.",
+          "pt": "Se nos perdermos, pode ser\r\nmais rápido recomeçar lá\r\ndo canto."
+        },
+        {
+          "pos": 36,
+          "sid": 36,
+          "en": "Let's give it a try.",
+          "pt": "Vamos tentar."
+        },
+        {
+          "pos": 37,
+          "sid": 37,
+          "en": "Here we go.",
+          "pt": "Lá vamos nós."
+        }
+      ]
+    },
+    {
+      "archive": "data/31.iear",
+      "sub_idx": 190,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "Morte!",
+          "pt": "Morte!"
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "Oh, thank goodness.\r\nI was so worried...",
+          "pt": "Ah, graças a Deus.\r\nEu estava tão preocupado..."
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "You okay, Mort?",
+          "pt": "Você tá bem, Mort?"
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "Maybe she's hurt.",
+          "pt": "Talvez esteja ferida."
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "Nh... sss...",
+          "pt": "Nh... sss..."
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "Kyrie, get back!",
+          "pt": "Kyrie, para trás!"
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "Argh!",
+          "pt": "Argh!"
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "Grh...",
+          "pt": "Grh..."
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "What's gotten into you?",
+          "pt": "O que deu em você?"
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "You've really lost it\r\nthis time, Mort!",
+          "pt": "Dessa vez você perdeu a\r\ncabeça de vez, Mort!"
+        },
+        {
+          "pos": 10,
+          "sid": 10,
+          "en": "No. This isn't Morte!",
+          "pt": "Não. Essa não é a Morte!"
+        },
+        {
+          "pos": 11,
+          "sid": 11,
+          "en": "Something must be\r\nmaking her do this.",
+          "pt": "Algo deve estar forçando\r\nela a fazer isso."
+        },
+        {
+          "pos": 12,
+          "sid": 12,
+          "en": "Hsss!",
+          "pt": "Hsss!"
+        },
+        {
+          "pos": 13,
+          "sid": 13,
+          "en": "Someone's controlling her?",
+          "pt": "Tem alguém controlando ela?"
+        },
+        {
+          "pos": 14,
+          "sid": 14,
+          "en": "Looking through another's\r\neyes is in bad taste.\r\nShow yourself.",
+          "pt": "Olhar pelos olhos de outra\r\npessoa é de mau gosto.\r\nMostre-se."
+        },
+        {
+          "pos": 15,
+          "sid": 15,
+          "en": "Aww, you caught me.",
+          "pt": "Ora, você me pegou."
+        },
+        {
+          "pos": 16,
+          "sid": 16,
+          "en": "What would bring a\r\ndragonkin to such a\r\nplace, I wonder?",
+          "pt": "O que traria uma draconiana\r\na um lugar como este,\r\neu me pergunto?"
+        },
+        {
+          "pos": 17,
+          "sid": 17,
+          "en": "Quiet, snake.",
+          "pt": "Quieta, serpente."
+        },
+        {
+          "pos": 18,
+          "sid": 18,
+          "en": "This isn't... Serpens Rex?",
+          "pt": "Esse não é... Serpens Rex?"
+        },
+        {
+          "pos": 19,
+          "sid": 19,
+          "en": "A beastlord needs no\r\nintroduction.",
+          "pt": "Um Lorde das Feras dispensa\r\napresentações."
+        },
+        {
+          "pos": 20,
+          "sid": 20,
+          "en": "Let Morte go!",
+          "pt": "Solte a Morte!"
+        },
+        {
+          "pos": 21,
+          "sid": 21,
+          "en": "Oh, but she's so strong\r\nof body and mind, and so\r\nfair to look upon!",
+          "pt": "Oh, mas ela tem corpo e\r\nmente tão fortes, além de\r\nser tão bela!"
+        },
+        {
+          "pos": 22,
+          "sid": 22,
+          "en": "Nh... nnuaagh...",
+          "pt": "Nh... nnuaagh..."
+        },
+        {
+          "pos": 23,
+          "sid": 23,
+          "en": "It's an injustice, truly.",
+          "pt": "Uma injustiça, de fato."
+        },
+        {
+          "pos": 24,
+          "sid": 24,
+          "en": "And it makes my cold blood\r\nboil! So, I'll just have\r\nyou kill her for me.",
+          "pt": "E ferve meu sangue frio!\r\nEntão vou fazê-los\r\nmatá-la por mim."
+        },
+        {
+          "pos": 25,
+          "sid": 25,
+          "en": "Let's see how well you\r\nfight against one of your\r\nown!",
+          "pt": "Vamos ver como lutam contra\r\numa dos seus!"
+        },
+        {
+          "pos": 26,
+          "sid": 26,
+          "en": "Gnnh... Hsss...\r\nDon't think you've... won.",
+          "pt": "Gnnh... Hsss...\r\nNão pensem que... venceram."
+        },
+        {
+          "pos": 27,
+          "sid": 27,
+          "en": "You won't be rid of me\r\nso... easily!",
+          "pt": "Não vão se livrar de mim\r\ntão... facilmente!"
+        },
+        {
+          "pos": 28,
+          "sid": 28,
+          "en": "Come... with me...\r\nHa ha ha!",
+          "pt": "Venha... comigo...\r\nHa ha ha!"
+        }
+      ]
+    },
+    {
+      "archive": "data/31.iear",
+      "sub_idx": 192,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "I hate snakes.",
+          "pt": "Eu odeio cobras."
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "Morte! Morte, are you\r\nokay?",
+          "pt": "Morte! Morte, você está\r\nbem?"
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "Nngh... nh...",
+          "pt": "Nngh... nh..."
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "She's pale as a ghost and\r\ncovered in sweat. This is\r\nserious.",
+          "pt": "Ela está pálida como um\r\nfantasma e suando frio.\r\nIsso é sério."
+        }
+      ]
+    },
+    {
+      "archive": "data/31.iear",
+      "sub_idx": 194,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "Nh... uungh...",
+          "pt": "Nh... uungh..."
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "Morte...",
+          "pt": "Morte..."
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "Her fever's not coming\r\ndown at all.",
+          "pt": "A febre dela não baixa\r\nde jeito nenhum."
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "Dammit, Mort, what's\r\ngoing on in there?!",
+          "pt": "Droga, Mort, o que está\r\nacontecendo aí dentro?!"
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "Shhh!\r\nShe needs her rest.",
+          "pt": "Shhh!\r\nEla precisa descansar."
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "Sorry, you're right.\r\nI'm just worried.",
+          "pt": "Desculpa, você tem razão.\r\nSó estou preocupado."
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "We need to get her to a\r\ndoctor.",
+          "pt": "Precisamos levá-la a um\r\nmédico."
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "I agree. I'll put in at\r\nthe nearest port.",
+          "pt": "Concordo. Vou atracar no\r\nporto mais próximo."
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "Your average sawbones\r\nwon't be much help.",
+          "pt": "Um médico qualquer não vai\r\najudar muito."
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "This is no disease.\r\nIt's a curse.",
+          "pt": "Isso não é doença.\r\nÉ uma maldição."
+        },
+        {
+          "pos": 10,
+          "sid": 10,
+          "en": "You're saying that snake's\r\ndying words did this?",
+          "pt": "Quer dizer que as últimas\r\npalavras da cobra fizeram\r\nisso?"
+        },
+        {
+          "pos": 11,
+          "sid": 11,
+          "en": "So that's it? We just\r\nwait for her to die?",
+          "pt": "Então é isso? Só ficamos\r\nesperando ela morrer?"
+        },
+        {
+          "pos": 12,
+          "sid": 12,
+          "en": "A curse can be lifted.",
+          "pt": "Uma maldição pode ser\r\ndesfeita."
+        },
+        {
+          "pos": 13,
+          "sid": 13,
+          "en": "How?",
+          "pt": "Como?"
+        },
+        {
+          "pos": 14,
+          "sid": 14,
+          "en": "Woolly will know.",
+          "pt": "O Peludo vai saber."
+        },
+        {
+          "pos": 15,
+          "sid": 15,
+          "en": "Woolly?",
+          "pt": "Peludo?"
+        },
+        {
+          "pos": 16,
+          "sid": 16,
+          "en": "You might know him as\r\nElephas Rex.",
+          "pt": "Devem conhecê-lo como\r\nElephas Rex."
+        },
+        {
+          "pos": 17,
+          "sid": 17,
+          "en": "If anyone can cure her,\r\nit's probably him.",
+          "pt": "Se alguém pode curá-la,\r\nprovavelmente é ele."
+        },
+        {
+          "pos": 18,
+          "sid": 18,
+          "en": "We're supposed to just\r\nwalk up to a beastlord\r\nand ask for help?",
+          "pt": "Quer que a gente chegue\r\nnum Lorde das Feras e peça\r\najuda assim?"
+        },
+        {
+          "pos": 19,
+          "sid": 19,
+          "en": "Ngh... aaagh!\r\n*huff*",
+          "pt": "Ngh... aaagh!\r\n*ofego*"
+        },
+        {
+          "pos": 20,
+          "sid": 20,
+          "en": "Agan, we have to try.\r\nIf there's a chance he\r\ncan help, we have to.",
+          "pt": "Agan, temos que tentar.\r\nSe há chance de ele ajudar,\r\ntemos que ir."
+        },
+        {
+          "pos": 21,
+          "sid": 21,
+          "en": "Kyrie, there are bounties\r\non our heads.",
+          "pt": "Kyrie, há recompensas\r\npelas nossas cabeças."
+        },
+        {
+          "pos": 22,
+          "sid": 22,
+          "en": "How many beastlords have\r\nwe killed? Do you think\r\nthey'll want to help us?",
+          "pt": "Quantos Lordes das Feras\r\njá matamos? Acha que eles\r\nvão querer nos ajudar?"
+        },
+        {
+          "pos": 23,
+          "sid": 23,
+          "en": "I'll beg if I have to.\r\nHe may not listen, but\r\nI'm going to try.",
+          "pt": "Eu imploro se for preciso.\r\nEle pode não ouvir, mas eu\r\nvou tentar."
+        },
+        {
+          "pos": 24,
+          "sid": 24,
+          "en": "Please, Agan.",
+          "pt": "Por favor, Agan."
+        },
+        {
+          "pos": 25,
+          "sid": 25,
+          "en": "I admit we don't seem to\r\nhave many other options.",
+          "pt": "Admito que não parecemos\r\nter muitas outras opções."
+        },
+        {
+          "pos": 26,
+          "sid": 26,
+          "en": "But we have to be careful.\r\nThese beastlords are\r\ndangerous.",
+          "pt": "Mas temos que ter cuidado.\r\nEsses Lordes das Feras\r\nsão perigosos."
+        },
+        {
+          "pos": 27,
+          "sid": 27,
+          "en": "Not Woolly.\r\nHe'll help her.",
+          "pt": "O Peludo, não.\r\nEle vai ajudá-la."
+        },
+        {
+          "pos": 28,
+          "sid": 28,
+          "en": "Let's hope so.\r\nNow let's get to Meonne.",
+          "pt": "Tomara que sim.\r\nAgora vamos para Meonne."
+        }
+      ]
+    }
+  ]
+}

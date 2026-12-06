@@ -1,0 +1,2544 @@
+{
+  "batch": 11,
+  "entry_count": 408,
+  "scenes": [
+    {
+      "archive": "data/31b.iear",
+      "sub_idx": 38,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "Can I help you?",
+          "pt": "Posso ajudar?"
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "I gotcha.",
+          "pt": "Entendido."
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "Listen, there's a girl in\r\na cell down below--take\r\nthis to her, would you?",
+          "pt": "Escuta, tem uma garota na\r\ncela lá embaixo--leva\r\nisso pra ela, faz favor?"
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "Where was that cell?",
+          "pt": "Onde fica essa cela?"
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "All I remember is it's\r\nthe only cell there when\r\nyou come in off the ramp.",
+          "pt": "Só lembro que é a única\r\ncela logo depois que você\r\nsai da rampa."
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "You'll know it when you\r\nsee it.",
+          "pt": "Vai reconhecer na hora."
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "You gave it to her?\r\nThanks!",
+          "pt": "Entregou pra ela?\r\nValeu!"
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "The girl's down a level--\r\nthe only cell there when\r\nyou come in off the ramp.",
+          "pt": "A garota tá um andar\r\nabaixo--a única cela\r\nlogo ao sair da rampa."
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "This serves me right for\r\nwhat I did.",
+          "pt": "É bem feito pelo que eu\r\nfiz."
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "I'd like to get my\r\nhands on the bloke who\r\nsold me down the river.",
+          "pt": "Eu queria pôr as mãos no\r\nsujeito que me traiu."
+        },
+        {
+          "pos": 10,
+          "sid": 10,
+          "en": "Hm? Something for me?",
+          "pt": "Hm? Algo pra mim?"
+        },
+        {
+          "pos": 11,
+          "sid": 11,
+          "en": "This must be from that\r\nold guy, huh?",
+          "pt": "Deve ser daquele velho,\r\nné?"
+        },
+        {
+          "pos": 12,
+          "sid": 12,
+          "en": "Thanks.",
+          "pt": "Obrigada."
+        },
+        {
+          "pos": 13,
+          "sid": 13,
+          "en": "Mind helping me out, too?",
+          "pt": "Se importa de me ajudar\r\ntambém?"
+        },
+        {
+          "pos": 14,
+          "sid": 14,
+          "en": "This needs to get to the\r\nfellow in solitary down\r\nbelow.",
+          "pt": "Preciso mandar isto pro\r\nrapaz na solitária lá\r\nembaixo."
+        },
+        {
+          "pos": 15,
+          "sid": 15,
+          "en": "I bet he's half mad from\r\nloneliness.",
+          "pt": "Aposto que está quase\r\nlouco de solidão."
+        },
+        {
+          "pos": 16,
+          "sid": 16,
+          "en": "Give him this from me, and\r\nspend a minute with him,\r\nwould you?",
+          "pt": "Dê isto a ele por mim e\r\nfique um pouco com ele,\r\ntá bom?"
+        },
+        {
+          "pos": 17,
+          "sid": 17,
+          "en": "It'd mean a lot to him--\r\nand me.",
+          "pt": "Significaria muito pra\r\nele--e pra mim."
+        },
+        {
+          "pos": 18,
+          "sid": 18,
+          "en": "How was he holding up?",
+          "pt": "Como ele estava?"
+        },
+        {
+          "pos": 19,
+          "sid": 19,
+          "en": "He's down a level in a\r\ncell all by itself.",
+          "pt": "Ele está um andar abaixo,\r\nnuma cela isolada."
+        },
+        {
+          "pos": 20,
+          "sid": 20,
+          "en": "Thanks.",
+          "pt": "Obrigada."
+        },
+        {
+          "pos": 21,
+          "sid": 21,
+          "en": "I'd like to get my\r\nhands on the bloke who\r\nsold me down the river.",
+          "pt": "Eu queria pôr as mãos no\r\nsujeito que me traiu."
+        },
+        {
+          "pos": 22,
+          "sid": 22,
+          "en": "I'll pay you anything you\r\nask, just get me out!",
+          "pt": "Pago o que você quiser,\r\nsó me tire daqui!"
+        },
+        {
+          "pos": 23,
+          "sid": 23,
+          "en": "What are you looking at?",
+          "pt": "O que você tá olhando?"
+        },
+        {
+          "pos": 24,
+          "sid": 24,
+          "en": "He sent this, did he?",
+          "pt": "Ele mandou isto, é?"
+        },
+        {
+          "pos": 25,
+          "sid": 25,
+          "en": "Hmm.",
+          "pt": "Hmm."
+        },
+        {
+          "pos": 26,
+          "sid": 26,
+          "en": "Think you could help me\r\nout a bit, too?",
+          "pt": "Acha que pode me dar uma\r\nmãozinha também?"
+        },
+        {
+          "pos": 27,
+          "sid": 27,
+          "en": "I'd do it myself, but--\r\nwell, look at me.",
+          "pt": "Eu mesmo faria, mas--\r\nbom, olhe pra mim."
+        },
+        {
+          "pos": 28,
+          "sid": 28,
+          "en": "This for the man in the\r\nroom with a hole leading\r\ndeeper into the gaol.",
+          "pt": "É pro homem na sala com\r\num buraco que leva mais\r\nfundo na prisão."
+        },
+        {
+          "pos": 29,
+          "sid": 29,
+          "en": "You delivered it? Thanks.",
+          "pt": "Entregou? Obrigado."
+        },
+        {
+          "pos": 30,
+          "sid": 30,
+          "en": "He's a Sand Tribe man.\r\nCell's in a room with a\r\nhole to the level below.",
+          "pt": "É da Tribo da Areia.\r\nA cela fica na sala com\r\num buraco pro outro andar."
+        },
+        {
+          "pos": 31,
+          "sid": 31,
+          "en": "I'll pay you anything you\r\nask, just get me out!",
+          "pt": "Pago o que você quiser,\r\nsó me tire daqui!"
+        },
+        {
+          "pos": 32,
+          "sid": 32,
+          "en": "Would you do this old man\r\na little kindness?",
+          "pt": "Faria uma gentileza a\r\neste velho?"
+        },
+        {
+          "pos": 33,
+          "sid": 33,
+          "en": "I've got a message I need\r\nto get to one of the young\r\nfolk in here.",
+          "pt": "Tenho um recado para um\r\ndos jovens daqui."
+        },
+        {
+          "pos": 34,
+          "sid": 34,
+          "en": "He should be on this\r\nlevel in a room with a\r\nladder leading down.",
+          "pt": "Deve estar neste andar,\r\nnuma sala com uma escada\r\nque desce."
+        },
+        {
+          "pos": 35,
+          "sid": 35,
+          "en": "Would you mind, son?",
+          "pt": "Se importa, meu rapaz?"
+        },
+        {
+          "pos": 36,
+          "sid": 36,
+          "en": "Brought him the message,\r\ndid you? Sorry for the\r\ntrouble.",
+          "pt": "Levou o recado a ele?\r\nDesculpe o incômodo."
+        },
+        {
+          "pos": 37,
+          "sid": 37,
+          "en": "He's on this level in a\r\nroom with a ladder leading\r\ndown.",
+          "pt": "Está neste andar, numa\r\nsala com uma escada que\r\ndesce."
+        },
+        {
+          "pos": 38,
+          "sid": 38,
+          "en": "A message from the old\r\nman?",
+          "pt": "Um recado do velho?"
+        },
+        {
+          "pos": 39,
+          "sid": 39,
+          "en": "Thanks for bringing it\r\nto me!",
+          "pt": "Obrigado por trazer!"
+        },
+        {
+          "pos": 40,
+          "sid": 40,
+          "en": "Hey, while I got you here,\r\nthink I could ask you to\r\npass on one more message?",
+          "pt": "Ei, já que tá aqui, posso\r\npedir pra entregar mais\r\num recado?"
+        },
+        {
+          "pos": 41,
+          "sid": 41,
+          "en": "Head down that pit and\r\nto the end of the hall.\r\nYou'll find a lady there.",
+          "pt": "Desça por aquele buraco e\r\nvá até o fim do corredor.\r\nTem uma moça lá."
+        },
+        {
+          "pos": 42,
+          "sid": 42,
+          "en": "Pass this note on to her!",
+          "pt": "Entregue este bilhete\r\na ela!"
+        },
+        {
+          "pos": 43,
+          "sid": 43,
+          "en": "Thanks.",
+          "pt": "Valeu."
+        },
+        {
+          "pos": 44,
+          "sid": 44,
+          "en": "Down through this hole\r\nand to the end of the\r\nhall. Can't miss her.",
+          "pt": "Desça por este buraco e\r\nvá até o fim do corredor.\r\nNão tem erro."
+        },
+        {
+          "pos": 45,
+          "sid": 45,
+          "en": "Look, never mind.\r\nForget the whole thing.",
+          "pt": "Olha, deixa pra lá.\r\nEsqueça tudo isso."
+        },
+        {
+          "pos": 46,
+          "sid": 46,
+          "en": "A fellow in a green coat?",
+          "pt": "Um cara de casaco verde?"
+        },
+        {
+          "pos": 47,
+          "sid": 47,
+          "en": "I think I saw your man\r\ntaken down the corridor\r\nback there.",
+          "pt": "Acho que vi seu amigo ser\r\nlevado pelo corredor\r\nlogo ali atrás."
+        },
+        {
+          "pos": 48,
+          "sid": 48,
+          "en": "The far corridor, not the\r\nnear one. Follow me?",
+          "pt": "O corredor mais distante,\r\nnão o de perto. Entendeu?"
+        },
+        {
+          "pos": 49,
+          "sid": 49,
+          "en": "There's old green-coat.",
+          "pt": "Lá está o casaco verde."
+        },
+        {
+          "pos": 50,
+          "sid": 50,
+          "en": "Glad you're okay. I was\r\nworried they were going\r\nto rough you up good.",
+          "pt": "Que bom que tá bem. Tava\r\ncom medo de que fossem te\r\ndar uma surra."
+        }
+      ]
+    },
+    {
+      "archive": "data/31b.iear",
+      "sub_idx": 40,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "And who might you be?",
+          "pt": "E quem seria você?"
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "Ah, I see. You have my\r\nthanks, young man.",
+          "pt": "Ah, entendo. Meus\r\nagradecimentos, jovem."
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "I'd dearly like to get\r\nthis message to another\r\nprisoner. Would you mind?",
+          "pt": "Gostaria muito de mandar\r\neste recado a outro preso.\r\nPode me ajudar?"
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "He's a swordsman. They've\r\ngot him locked up near the\r\nsolitary block.",
+          "pt": "É um espadachim. Prenderam\r\nele perto da ala da\r\nsolitária."
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "You have my thanks.",
+          "pt": "Fico muito grato."
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "You've delivered it?\r\nWonderful. Thank you.",
+          "pt": "Você entregou?\r\nMaravilha. Obrigado."
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "Please give the message to\r\nthe swordsman locked up\r\nnear solitary.",
+          "pt": "Entregue o recado ao\r\nespadachim preso perto da\r\nsolitária, por favor."
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "Being locked up in here\r\njust makes me ache to see\r\nmy family.",
+          "pt": "Ficar trancado aqui só me\r\nfaz morrer de saudade da\r\nminha família."
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "I hope they're well.",
+          "pt": "Espero que estejam bem."
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "Lupus Rex's chambers?",
+          "pt": "Aposentos de Lupus Rex?"
+        },
+        {
+          "pos": 10,
+          "sid": 10,
+          "en": "I hear you have to take\r\nthe lift up ahead to reach\r\nthem.",
+          "pt": "Ouvi dizer que precisa\r\npegar o elevador ali na\r\nfrente pra chegar lá."
+        },
+        {
+          "pos": 11,
+          "sid": 11,
+          "en": "Whatever would you want to\r\ngo there for?",
+          "pt": "Mas pra que você ia querer\r\nir até lá?"
+        },
+        {
+          "pos": 12,
+          "sid": 12,
+          "en": "Please! Please let me go!",
+          "pt": "Por favor! Me soltem!"
+        },
+        {
+          "pos": 13,
+          "sid": 13,
+          "en": "I can't stand this dank,\r\ndark pit another day!",
+          "pt": "Não aguento mais um dia\r\nnesse buraco úmido e\r\nescuro!"
+        },
+        {
+          "pos": 14,
+          "sid": 14,
+          "en": "I wonder if I'll end my\r\ndays in this place.",
+          "pt": "Será que vou passar o\r\nresto dos dias aqui?"
+        },
+        {
+          "pos": 15,
+          "sid": 15,
+          "en": "Am I to die here?",
+          "pt": "Vou morrer aqui?"
+        },
+        {
+          "pos": 16,
+          "sid": 16,
+          "en": "I heard terrible screams.",
+          "pt": "Ouvi gritos terríveis."
+        },
+        {
+          "pos": 17,
+          "sid": 17,
+          "en": "Has something happened?",
+          "pt": "Aconteceu alguma coisa?"
+        },
+        {
+          "pos": 18,
+          "sid": 18,
+          "en": "Being in here saps the\r\nwill to live.",
+          "pt": "Ficar aqui dentro suga a\r\nvontade de viver."
+        },
+        {
+          "pos": 19,
+          "sid": 19,
+          "en": "What I wouldn't give\r\nfor the chance to get out\r\nand raise some hell.",
+          "pt": "O que eu não daria para\r\nsair daqui e fazer uma\r\nbagunça."
+        },
+        {
+          "pos": 20,
+          "sid": 20,
+          "en": "There's a lift just past\r\nhere that will take you\r\nto Lupus Rex's chambers.",
+          "pt": "Tem um elevador logo\r\nadiante que leva aos\r\naposentos de Lupus Rex."
+        },
+        {
+          "pos": 21,
+          "sid": 21,
+          "en": "One word against the\r\nferals, and this is where\r\nit gets me.",
+          "pt": "Uma palavra contra os\r\nferais, e olha onde vim\r\nparar."
+        },
+        {
+          "pos": 22,
+          "sid": 22,
+          "en": "Best watch your tongues.",
+          "pt": "Melhor cuidar da língua."
+        },
+        {
+          "pos": 23,
+          "sid": 23,
+          "en": "The wolves look after\r\ntheir own.",
+          "pt": "Os lobos protegem os\r\nseus."
+        },
+        {
+          "pos": 24,
+          "sid": 24,
+          "en": "If we don't hightail it\r\nout of here, they're gonna\r\nbe on us in a hurry!",
+          "pt": "Se não dermos o fora\r\ndaqui logo, vão cair em\r\ncima da gente num segundo!"
+        }
+      ]
+    },
+    {
+      "archive": "data/31b.iear",
+      "sub_idx": 42,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "Well this is a surprise.\r\nDon't get many visitors\r\ndown here.",
+          "pt": "Mas que surpresa.\r\nNão recebemos muitas\r\nvisitas por aqui."
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "Why are you here?",
+          "pt": "Por que está aqui?"
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "Wait, forget I asked.\r\nI've got enough troubles\r\nas it is.",
+          "pt": "Espera, esquece. Já tenho\r\nproblemas demais como\r\nas coisas estão."
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "So long as you're here,\r\nthink you could do me a\r\nfavor?",
+          "pt": "Já que está aqui, acha\r\nque podia me fazer um\r\nfavor?"
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "See, I'm kinda stuck here,\r\nright?",
+          "pt": "Sabe como é, tô meio\r\npreso aqui, né?"
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "I want you to give this to\r\nthe man two cells down.",
+          "pt": "Quero que entregue isto\r\nao homem duas celas\r\nadiante."
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "He'll know what it is.\r\nThanks!",
+          "pt": "Ele vai saber o que é.\r\nValeu!"
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "You gave it to him?\r\nThank you!",
+          "pt": "Entregou pra ele?\r\nObrigado!"
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "He's two cells down.\r\nYou can't miss him!",
+          "pt": "Fica duas celas adiante.\r\nNão tem como errar!"
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "Hm? What's this?",
+          "pt": "Hm? O que é isso?"
+        },
+        {
+          "pos": 10,
+          "sid": 10,
+          "en": "I see.",
+          "pt": "Entendo."
+        },
+        {
+          "pos": 11,
+          "sid": 11,
+          "en": "I'm sorry to ask, but\r\ncould you give this to the\r\nyoung'un below me?",
+          "pt": "Desculpe pedir, mas pode\r\nentregar isto ao jovem\r\nlogo abaixo de mim?"
+        },
+        {
+          "pos": 12,
+          "sid": 12,
+          "en": "He's just below this cell.",
+          "pt": "Ele fica logo abaixo\r\ndesta cela."
+        },
+        {
+          "pos": 13,
+          "sid": 13,
+          "en": "You passed it along? Thank\r\nyou, son.",
+          "pt": "Já entregou? Obrigado,\r\nmeu filho."
+        },
+        {
+          "pos": 14,
+          "sid": 14,
+          "en": "He's just below this cell.",
+          "pt": "Ele fica logo abaixo\r\ndesta cela."
+        },
+        {
+          "pos": 15,
+          "sid": 15,
+          "en": "I'm not giving up hope.\r\nI won't die in this pit!",
+          "pt": "Não vou perder a\r\nesperança. Não morrerei\r\nnesse buraco!"
+        },
+        {
+          "pos": 16,
+          "sid": 16,
+          "en": "Who are you?",
+          "pt": "Quem é você?"
+        },
+        {
+          "pos": 17,
+          "sid": 17,
+          "en": "From him, is it?",
+          "pt": "Veio dele, é?"
+        },
+        {
+          "pos": 18,
+          "sid": 18,
+          "en": "I see. Thank you so much\r\nfor bringing this to me.",
+          "pt": "Entendi. Muito obrigado\r\npor trazer isto para mim."
+        },
+        {
+          "pos": 19,
+          "sid": 19,
+          "en": "Here, take this.",
+          "pt": "Aqui, pegue isto."
+        },
+        {
+          "pos": 20,
+          "sid": 20,
+          "en": "I only wish I could give\r\nmore.",
+          "pt": "Queria poder dar mais."
+        },
+        {
+          "pos": 21,
+          "sid": 21,
+          "en": "Thank you. Truly.",
+          "pt": "Obrigado. De verdade."
+        },
+        {
+          "pos": 22,
+          "sid": 22,
+          "en": "*sigh* I don't suppose\r\nI'll ever see him again.",
+          "pt": "*suspiro* Acho que nunca\r\nmais vou vê-lo de novo."
+        },
+        {
+          "pos": 23,
+          "sid": 23,
+          "en": "Man in a green coat?\r\nYeah, I saw them drag him\r\ndown that ladder there.",
+          "pt": "Homem de casaco verde?\r\nSim, vi arrastarem ele\r\npor aquela escada ali."
+        },
+        {
+          "pos": 24,
+          "sid": 24,
+          "en": "Oh, I just wish I could\r\nsee my village again.",
+          "pt": "Ah, eu só queria ver\r\nminha aldeia de novo."
+        }
+      ]
+    },
+    {
+      "archive": "data/31b.iear",
+      "sub_idx": 46,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "Things have only gotten\r\nworse since the new\r\nwarden took over.",
+          "pt": "As coisas só pioraram\r\ndesde que o novo diretor\r\nassumiu."
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "We've no choice but to\r\nendure it as best we can.",
+          "pt": "Não temos escolha senão\r\naguentar como der."
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "A man in a green coat?\r\nThey brought him through\r\nhere and down that ladder.",
+          "pt": "Um homem de casaco verde?\r\nPassaram com ele por aqui\r\ne desceram aquela escada."
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "Anyway, listen to this!\r\nThey locked me up for one\r\nlittle insult, the dogs!",
+          "pt": "Enfim, escuta essa! Me\r\nprenderam por um simples\r\ninsulto, esses cães!"
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "A man in a green coat?\r\nThey marched him outside\r\na while ago.",
+          "pt": "Um homem de casaco verde?\r\nLevaram ele lá pra fora\r\nfaz um tempo."
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "I just want to go home and\r\nsee my parents.",
+          "pt": "Só quero voltar pra casa\r\ne ver meus pais."
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "They locked me up for one\r\nlittle insult, can you\r\nbelieve it?",
+          "pt": "Me prenderam por um\r\nsimples insulto, dá pra\r\nacreditar?"
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "Oh, it's you! I'm glad to\r\nsee you're still in one\r\npiece.",
+          "pt": "Ah, é você! Que bom ver\r\nque ainda está inteiro."
+        }
+      ]
+    },
+    {
+      "archive": "data/31b.iear",
+      "sub_idx": 50,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "For me?",
+          "pt": "Pra mim?"
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "Thanks!",
+          "pt": "Valeu!"
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "Could you send this around\r\nto the old fellow on this\r\nlevel for me? Please!",
+          "pt": "Poderia mandar isto pro\r\nvelho que está neste\r\nandar? Por favor!"
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "He said he was sharing a\r\ncell with a feral.",
+          "pt": "Ele disse que dividia a\r\ncela com um feral."
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "There can't be too many\r\nferals locked up in here.\r\nYou'll spot him!",
+          "pt": "Não deve ter tantos\r\nferais presos aqui.\r\nVocê vai achar!"
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "Thanks so much!",
+          "pt": "Muito obrigado!"
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "What was the feral like?",
+          "pt": "Como era o feral?"
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "You gave it to him?",
+          "pt": "Entregou pra ele?"
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "He's an older fellow\r\nsharing a cell with a\r\nferal.",
+          "pt": "É um senhor mais velho\r\ndividindo cela com um\r\nferal."
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "I didn't do anything to\r\ndeserve this!",
+          "pt": "Não fiz nada para merecer\r\nisso!"
+        },
+        {
+          "pos": 10,
+          "sid": 10,
+          "en": "Hm? Yes?",
+          "pt": "Hm? Pois não?"
+        },
+        {
+          "pos": 11,
+          "sid": 11,
+          "en": "This, for me? I see.\r\nAh, wait just a moment.",
+          "pt": "Isso, para mim? Entendo.\r\nAh, espere só um instante."
+        },
+        {
+          "pos": 12,
+          "sid": 12,
+          "en": "Please, give this to the\r\nyoung swordsman upstairs.",
+          "pt": "Por favor, dê isto ao\r\njovem espadachim lá em\r\ncima."
+        },
+        {
+          "pos": 13,
+          "sid": 13,
+          "en": "There may be guards--\r\nsomeone broke out of there\r\nnot long ago.",
+          "pt": "Pode haver guardas--\r\nalguém fugiu de lá faz\r\npouco tempo."
+        },
+        {
+          "pos": 14,
+          "sid": 14,
+          "en": "I know it's dangerous, but\r\nI'll be grateful.",
+          "pt": "Sei que é perigoso, mas\r\nficarei muito grato."
+        },
+        {
+          "pos": 15,
+          "sid": 15,
+          "en": "Thank you so much.",
+          "pt": "Muito obrigado."
+        },
+        {
+          "pos": 16,
+          "sid": 16,
+          "en": "He's a swordsman on the\r\nlevel above.",
+          "pt": "É um espadachim no andar\r\nde cima."
+        },
+        {
+          "pos": 17,
+          "sid": 17,
+          "en": "You may run into guards\r\nnearby, so be careful.",
+          "pt": "Pode cruzar com guardas\r\npor perto, então cuidado."
+        },
+        {
+          "pos": 18,
+          "sid": 18,
+          "en": "How long has it been since\r\nthey threw me in here?",
+          "pt": "Quanto tempo faz desde\r\nque me jogaram aqui?"
+        },
+        {
+          "pos": 19,
+          "sid": 19,
+          "en": "I've stopped counting the\r\ndays...",
+          "pt": "Parei de contar os\r\ndias..."
+        },
+        {
+          "pos": 20,
+          "sid": 20,
+          "en": "I know a lot of really\r\ndecent humans.",
+          "pt": "Conheço muitos humanos\r\nbastante decentes."
+        },
+        {
+          "pos": 21,
+          "sid": 21,
+          "en": "I don't see why we all\r\ncan't get along better.",
+          "pt": "Não vejo por que não\r\npodemos nos dar melhor."
+        },
+        {
+          "pos": 22,
+          "sid": 22,
+          "en": "If I knew I'd wind up\r\nhere, I'd never have\r\ntouched that bottle.",
+          "pt": "Se soubesse que ia parar\r\naqui, nunca teria tocado\r\nnaquela garrafa."
+        },
+        {
+          "pos": 23,
+          "sid": 23,
+          "en": "Hm? Green coat?\r\nYeah, they brought him\r\nupstairs through there.",
+          "pt": "Hm? Casaco verde?\r\nSim, levaram ele lá pra\r\ncima por ali."
+        },
+        {
+          "pos": 24,
+          "sid": 24,
+          "en": "Hm? Do I know you, dear?",
+          "pt": "Hm? Eu te conheço,\r\nquerido?"
+        },
+        {
+          "pos": 25,
+          "sid": 25,
+          "en": "From old man Quincy?",
+          "pt": "Do velho Quincy?"
+        },
+        {
+          "pos": 26,
+          "sid": 26,
+          "en": "Goodness, I'm surprised.\r\nThis isn't like him.",
+          "pt": "Nossa, estou surpresa.\r\nIsso não é feitio dele."
+        },
+        {
+          "pos": 27,
+          "sid": 27,
+          "en": "Still, thank you for\r\nbringing this to me, dear.",
+          "pt": "Mesmo assim, obrigada por\r\ntrazer isso, querido."
+        },
+        {
+          "pos": 28,
+          "sid": 28,
+          "en": "If you get the chance,\r\ngive this to Quincy for\r\nme, would you?",
+          "pt": "Se tiver chance, entregue\r\nisto ao Quincy por mim,\r\nfaz favor?"
+        },
+        {
+          "pos": 29,
+          "sid": 29,
+          "en": "You brought it to him?\r\nOh, thank you, dear.",
+          "pt": "Entregou para ele?\r\nAh, obrigada, querido."
+        },
+        {
+          "pos": 30,
+          "sid": 30,
+          "en": "If you could, give this\r\nback to the man who sent\r\nyou to me.",
+          "pt": "Se puder, devolva isto ao\r\nhomem que mandou você até\r\nmim."
+        },
+        {
+          "pos": 31,
+          "sid": 31,
+          "en": "I just hope my daughter\r\nis all right.",
+          "pt": "Só espero que minha filha\r\nesteja bem."
+        },
+        {
+          "pos": 32,
+          "sid": 32,
+          "en": "Betrayed by a man I\r\nthought was my friend.",
+          "pt": "Traído por um homem que\r\neu achava ser meu amigo."
+        },
+        {
+          "pos": 33,
+          "sid": 33,
+          "en": "I swear, I'll never trust\r\na feral again!",
+          "pt": "Juro, nunca mais confio\r\nem um feral!"
+        },
+        {
+          "pos": 34,
+          "sid": 34,
+          "en": "*sigh* If I ever get out\r\nof this place, I'm going\r\nsober, I swear it.",
+          "pt": "*suspiro* Se eu sair\r\ndaqui, largo a bebida,\r\njuro por tudo."
+        }
+      ]
+    },
+    {
+      "archive": "data/31b.iear",
+      "sub_idx": 52,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "Hmm? Goodness, it's a rare\r\ntreat to see someone else\r\nin here.",
+          "pt": "Hmm? Nossa, é raro ver\r\noutro rosto por aqui."
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "I don't know why they're\r\nwasting their time worried\r\nabout an old man like me.",
+          "pt": "Não sei por que perdem\r\ntempo preocupados com um\r\nvelho como eu."
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "Thank you, young man.",
+          "pt": "Obrigado, meu jovem."
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "I'd like to ask you to\r\nsend along a message, too.",
+          "pt": "Queria pedir para você\r\nlevar um recado também."
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "There's a young man in the\r\ncell closest to the spot\r\nwhere they moor the ships.",
+          "pt": "Há um rapaz na cela mais\r\npróxima de onde atracam\r\nos navios."
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "Please, bring this to him.",
+          "pt": "Por favor, leve isto\r\na ele."
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "He's in the cell nearest\r\nthe moorings, son.",
+          "pt": "Fica na cela mais perto\r\ndas docas, meu rapaz."
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "I've got no one to talk to\r\nin here.",
+          "pt": "Não tenho ninguém pra\r\nconversar aqui dentro."
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "It's bitter lonesome.",
+          "pt": "É uma solidão amarga."
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "He said that?",
+          "pt": "Ele disse isso?"
+        },
+        {
+          "pos": 10,
+          "sid": 10,
+          "en": "Well, thank you for coming\r\nall this way to tell me.",
+          "pt": "Bem, obrigado por vir até\r\naqui para me contar."
+        },
+        {
+          "pos": 11,
+          "sid": 11,
+          "en": "I can't imagine it was an\r\neasy trip to make.",
+          "pt": "Imagino que não tenha\r\nsido um caminho fácil."
+        },
+        {
+          "pos": 12,
+          "sid": 12,
+          "en": "I hope grandpa and my son\r\nare getting by all right.",
+          "pt": "Espero que o vô e meu\r\nfilho estejam se virando\r\nbem."
+        },
+        {
+          "pos": 13,
+          "sid": 13,
+          "en": "Could I persuade you to do\r\nme a favor?",
+          "pt": "Será que posso te pedir\r\num favor?"
+        },
+        {
+          "pos": 14,
+          "sid": 14,
+          "en": "There's an older lady in\r\nhere I'd like you to find\r\nand give a message to.",
+          "pt": "Tem uma senhora aqui que\r\neu queria que achasse pra\r\nentregar um recado."
+        },
+        {
+          "pos": 15,
+          "sid": 15,
+          "en": "Word is she's in solitary.\r\nHers is the only cell in\r\nthe entryway.",
+          "pt": "Dizem que tá na solitária.\r\nA dela é a única cela no\r\nsaguão de entrada."
+        },
+        {
+          "pos": 16,
+          "sid": 16,
+          "en": "Will you do it for me?",
+          "pt": "Faz isso por mim?"
+        },
+        {
+          "pos": 17,
+          "sid": 17,
+          "en": "Thank you, son. You're a\r\ngood man.",
+          "pt": "Obrigado, filho. Você é\r\num bom sujeito."
+        },
+        {
+          "pos": 18,
+          "sid": 18,
+          "en": "She's locked up in a cell\r\nby itself. It's the only\r\none in that entryway.",
+          "pt": "Ela está numa cela\r\nisolada. É a única\r\nnaquela entrada."
+        },
+        {
+          "pos": 19,
+          "sid": 19,
+          "en": "Where? Where did I go\r\nwrong?",
+          "pt": "Onde? Onde foi que eu\r\nerrei?"
+        },
+        {
+          "pos": 20,
+          "sid": 20,
+          "en": "Hm? A green coat, you say?\r\nSorry, haven't seen him.",
+          "pt": "Hm? Casaco verde, disse?\r\nDesculpe, não vi."
+        },
+        {
+          "pos": 21,
+          "sid": 21,
+          "en": "A man in a green coat?\r\nSorry, but I don't think\r\nI've seen him.",
+          "pt": "Homem de casaco verde?\r\nDesculpe, acho que não\r\nvi ninguém assim."
+        },
+        {
+          "pos": 22,
+          "sid": 22,
+          "en": "Hey, don't let it get you\r\ndown. Home's where you\r\nhang your hat, right?",
+          "pt": "Ei, não desanime. Casa é\r\nonde você pendura o\r\nchapéu, certo?"
+        },
+        {
+          "pos": 23,
+          "sid": 23,
+          "en": "I don't understand.\r\nWhere did I get on the\r\nwrong track?",
+          "pt": "Não entendo.\r\nOnde foi que peguei o\r\ncaminho errado?"
+        },
+        {
+          "pos": 24,
+          "sid": 24,
+          "en": "Where?",
+          "pt": "Onde?"
+        },
+        {
+          "pos": 25,
+          "sid": 25,
+          "en": "You know, this place ain't\r\nall that bad.",
+          "pt": "Quer saber, esse lugar\r\nnem é tão ruim assim."
+        },
+        {
+          "pos": 26,
+          "sid": 26,
+          "en": "Food and a roof's all I\r\nneed to get me by.",
+          "pt": "Comida e um teto já são\r\no bastante pra mim."
+        }
+      ]
+    },
+    {
+      "archive": "data/31b.iear",
+      "sub_idx": 68,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "We ask that you keep quiet\r\nin the halls of the Hand.",
+          "pt": "Pedimos silêncio nos\r\ncorredores da Mão."
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "Poor Elephas Rex is\r\nsomething of an outsider\r\nto the other beastlords.",
+          "pt": "O pobre Elephas Rex é\r\nmeio excluído pelos\r\noutros lordes das feras."
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "As a man of medicine, he\r\ncan't bear to see those\r\naround him suffer.",
+          "pt": "Como médico, ele não\r\nsuporta ver quem está à\r\nsua volta sofrer."
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "He's a model physician.",
+          "pt": "É um médico exemplar."
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "My leg was wounded.\r\nI'd given up hope.",
+          "pt": "Minha perna estava ferida.\r\nJá tinha perdido a fé."
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "But Elephas Rex promised\r\nme I'll walk again, and\r\nI believe him.",
+          "pt": "Mas Elephas Rex prometeu\r\nque voltarei a andar, e\r\neu acredito nele."
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "He's a savior to us all.",
+          "pt": "Ele é o salvador de todos\r\nnós."
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "This place really does\r\ntreat us humans the same\r\nas ferals. It's amazing.",
+          "pt": "Aqui tratam a gente igual\r\naos ferais mesmo.\r\nÉ incrível."
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "I still don't see why I\r\nshould have to share a\r\nroom with some human.",
+          "pt": "Ainda não entendo por que\r\ntenho que dividir quarto\r\ncom um humano."
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "I'm feeling better again\r\nbecause Elephas Rex made\r\nmy sickness go away!",
+          "pt": "Já estou melhor porque o\r\nElephas Rex mandou a\r\nminha doença embora!"
+        },
+        {
+          "pos": 10,
+          "sid": 10,
+          "en": "I love him!",
+          "pt": "Eu adoro ele!"
+        },
+        {
+          "pos": 11,
+          "sid": 11,
+          "en": "Silvervine?",
+          "pt": "Erva-prata?"
+        },
+        {
+          "pos": 12,
+          "sid": 12,
+          "en": "I've heard it grows in\r\nthe Fallenmire, but I'd\r\nthink twice about going.",
+          "pt": "Ouvi dizer que cresce no\r\nPântano Caído, mas eu\r\npensaria duas vezes."
+        },
+        {
+          "pos": 13,
+          "sid": 13,
+          "en": "It's a place every bit as\r\nforeboding as it sounds.",
+          "pt": "O lugar é tão sinistro\r\nquanto o nome."
+        },
+        {
+          "pos": 14,
+          "sid": 14,
+          "en": "I'm afraid Elephas Rex is\r\naway today.",
+          "pt": "Receio que Elephas Rex\r\nnão esteja hoje."
+        },
+        {
+          "pos": 15,
+          "sid": 15,
+          "en": "We ask that you keep quiet\r\nin the halls of the Hand.",
+          "pt": "Pedimos silêncio nos\r\ncorredores da Mão."
+        },
+        {
+          "pos": 16,
+          "sid": 16,
+          "en": "Poor Elephas Rex is\r\nsomething of an outsider\r\nto the other beastlords.",
+          "pt": "O pobre Elephas Rex é\r\nmeio excluído pelos\r\noutros lordes das feras."
+        },
+        {
+          "pos": 17,
+          "sid": 17,
+          "en": "As a man of medicine, he\r\ncan't bear to see those\r\naround him suffer.",
+          "pt": "Como médico, ele não\r\nsuporta ver quem está à\r\nsua volta sofrer."
+        },
+        {
+          "pos": 18,
+          "sid": 18,
+          "en": "He's a model physician.",
+          "pt": "É um médico exemplar."
+        },
+        {
+          "pos": 19,
+          "sid": 19,
+          "en": "I never thought I'd be up\r\nand walking again!",
+          "pt": "Nunca achei que voltaria\r\na andar por aí!"
+        },
+        {
+          "pos": 20,
+          "sid": 20,
+          "en": "The doctor here really is\r\na miracle worker.",
+          "pt": "O doutor daqui faz\r\nmilagres mesmo."
+        },
+        {
+          "pos": 21,
+          "sid": 21,
+          "en": "This place really does\r\ntreat us humans the same\r\nas ferals. It's amazing.",
+          "pt": "Aqui tratam a gente igual\r\naos ferais mesmo.\r\nÉ incrível."
+        },
+        {
+          "pos": 22,
+          "sid": 22,
+          "en": "I still don't see why I\r\nshould have to share a\r\nroom with some human.",
+          "pt": "Ainda não entendo por que\r\ntenho que dividir quarto\r\ncom um humano."
+        },
+        {
+          "pos": 23,
+          "sid": 23,
+          "en": "I'm feeling better again\r\nbecause Elephas Rex made\r\nmy sickness go away!",
+          "pt": "Já estou melhor porque o\r\nElephas Rex mandou a\r\nminha doença embora!"
+        },
+        {
+          "pos": 24,
+          "sid": 24,
+          "en": "I love him!",
+          "pt": "Eu adoro ele!"
+        },
+        {
+          "pos": 25,
+          "sid": 25,
+          "en": "There's no ailment\r\nElephas Rex can't cure!",
+          "pt": "Não há mal que Elephas\r\nRex não possa curar!"
+        },
+        {
+          "pos": 26,
+          "sid": 26,
+          "en": "He's a living wonder!",
+          "pt": "É uma maravilha viva!"
+        },
+        {
+          "pos": 27,
+          "sid": 27,
+          "en": "Looks like Mort's going\r\nto pull through.",
+          "pt": "Parece que a Morte vai\r\nse recuperar."
+        },
+        {
+          "pos": 28,
+          "sid": 28,
+          "en": "Never thought I'd see\r\nthe day a beastlord saved\r\nour necks.",
+          "pt": "Nunca achei que veria um\r\nlorde das feras salvar\r\na nossa pele."
+        },
+        {
+          "pos": 29,
+          "sid": 29,
+          "en": "Why the long face, kid?",
+          "pt": "Por que essa cara, garoto?"
+        },
+        {
+          "pos": 30,
+          "sid": 30,
+          "en": "Elephas Rex is treating\r\nher personally. She'll be\r\njust fine.",
+          "pt": "Elephas Rex está tratando\r\ndela pessoalmente. Ela\r\nficará ótima."
+        },
+        {
+          "pos": 31,
+          "sid": 31,
+          "en": "Try to relax, Kyrie.",
+          "pt": "Tente relaxar, Kyrie."
+        },
+        {
+          "pos": 32,
+          "sid": 32,
+          "en": "Woolly really is a great\r\ndoctor. He can cure just\r\nabout anything!",
+          "pt": "Woolly é um médico ótimo\r\nmesmo. Ele cura quase\r\ntudo!"
+        },
+        {
+          "pos": 33,
+          "sid": 33,
+          "en": "Morte might need me.\r\nI should stay close.",
+          "pt": "Morte pode precisar de\r\nmim. Melhor ficar perto."
+        },
+        {
+          "pos": 34,
+          "sid": 34,
+          "en": "We ask that you keep quiet\r\nin the halls of the Hand.",
+          "pt": "Pedimos silêncio nos\r\ncorredores da Mão."
+        },
+        {
+          "pos": 35,
+          "sid": 35,
+          "en": "Poor Elephas Rex is\r\nsomething of an outsider\r\nto the other beastlords.",
+          "pt": "O pobre Elephas Rex é\r\nmeio excluído pelos\r\noutros lordes das feras."
+        },
+        {
+          "pos": 36,
+          "sid": 36,
+          "en": "As a man of medicine, he\r\ncan't bear to see those\r\naround him suffer.",
+          "pt": "Como médico, ele não\r\nsuporta ver quem está à\r\nsua volta sofrer."
+        },
+        {
+          "pos": 37,
+          "sid": 37,
+          "en": "He's a model physician.",
+          "pt": "É um médico exemplar."
+        },
+        {
+          "pos": 38,
+          "sid": 38,
+          "en": "I never thought I'd be up\r\nand walking again!",
+          "pt": "Nunca achei que voltaria\r\na andar por aí!"
+        },
+        {
+          "pos": 39,
+          "sid": 39,
+          "en": "The doctor here really is\r\na miracle worker.",
+          "pt": "O doutor daqui faz\r\nmilagres mesmo."
+        },
+        {
+          "pos": 40,
+          "sid": 40,
+          "en": "This place really does\r\ntreat us humans the same\r\nas ferals. It's amazing.",
+          "pt": "Aqui tratam a gente igual\r\naos ferais mesmo.\r\nÉ incrível."
+        },
+        {
+          "pos": 41,
+          "sid": 41,
+          "en": "I still don't see why I\r\nshould have to share a\r\nroom with some human.",
+          "pt": "Ainda não entendo por que\r\ntenho que dividir quarto\r\ncom um humano."
+        },
+        {
+          "pos": 42,
+          "sid": 42,
+          "en": "I'm feeling better again\r\nbecause Elephas Rex made\r\nmy sickness go away!",
+          "pt": "Já estou melhor porque o\r\nElephas Rex mandou a\r\nminha doença embora!"
+        },
+        {
+          "pos": 43,
+          "sid": 43,
+          "en": "I love him!",
+          "pt": "Eu adoro ele!"
+        },
+        {
+          "pos": 44,
+          "sid": 44,
+          "en": "There's no ailment\r\nElephas Rex can't cure!",
+          "pt": "Não há mal que Elephas\r\nRex não possa curar!"
+        },
+        {
+          "pos": 45,
+          "sid": 45,
+          "en": "He's a living wonder!",
+          "pt": "É uma maravilha viva!"
+        },
+        {
+          "pos": 46,
+          "sid": 46,
+          "en": "She's in the clear. Now\r\nall we have to do is wait.",
+          "pt": "Ela saiu de perigo.\r\nAgora é só esperar."
+        },
+        {
+          "pos": 47,
+          "sid": 47,
+          "en": "She had me sweating for\r\na minute there, though.",
+          "pt": "Mas ela me fez suar frio\r\npor um instante."
+        },
+        {
+          "pos": 48,
+          "sid": 48,
+          "en": "He's every bit the\r\ndoctor they say he is.",
+          "pt": "Ele é tão bom médico\r\nquanto dizem."
+        },
+        {
+          "pos": 49,
+          "sid": 49,
+          "en": "I hope Morte's feeling\r\nbetter soon.",
+          "pt": "Espero que Morte melhore\r\nlogo."
+        },
+        {
+          "pos": 50,
+          "sid": 50,
+          "en": "You might want to get\r\nsome rest yourself.",
+          "pt": "Talvez você também deva\r\ndescansar um pouco."
+        },
+        {
+          "pos": 51,
+          "sid": 51,
+          "en": "Morte might need me.\r\nI should stay close.",
+          "pt": "Morte pode precisar de\r\nmim. Melhor ficar perto."
+        },
+        {
+          "pos": 52,
+          "sid": 52,
+          "en": "Lady Morte is asleep.",
+          "pt": "Lady Morte está dormindo."
+        },
+        {
+          "pos": 53,
+          "sid": 53,
+          "en": "She needs her rest at\r\nthe moment, sir.",
+          "pt": "Ela precisa descansar\r\nagora, senhor."
+        },
+        {
+          "pos": 54,
+          "sid": 54,
+          "en": "Sure, of course. Sorry.",
+          "pt": "Sim, claro. Desculpe."
+        },
+        {
+          "pos": 55,
+          "sid": 55,
+          "en": "We ask that you keep quiet\r\nin the halls of the Hand.",
+          "pt": "Pedimos silêncio nos\r\ncorredores da Mão."
+        },
+        {
+          "pos": 56,
+          "sid": 56,
+          "en": "I'm glad she's recovered.",
+          "pt": "Que bom que ela se\r\nrecuperou."
+        },
+        {
+          "pos": 57,
+          "sid": 57,
+          "en": "I can finally walk again.\r\nI should be happy.",
+          "pt": "Finalmente posso andar.\r\nEu deveria estar feliz."
+        },
+        {
+          "pos": 58,
+          "sid": 58,
+          "en": "But what good are legs\r\nwhen the world's ending?",
+          "pt": "Mas pra que pernas se o\r\nmundo está acabando?"
+        },
+        {
+          "pos": 59,
+          "sid": 59,
+          "en": "This place really does\r\ntreat us humans the same\r\nas ferals. It's amazing.",
+          "pt": "Aqui tratam a gente igual\r\naos ferais mesmo.\r\nÉ incrível."
+        },
+        {
+          "pos": 60,
+          "sid": 60,
+          "en": "I'll tell you what's\r\ncausing the plagues\r\nsweeping the world.",
+          "pt": "Eu te digo o que está\r\ncausando as pragas pelo\r\nmundo."
+        },
+        {
+          "pos": 61,
+          "sid": 61,
+          "en": "It's the doing of the\r\nWorld Annihilation Front!",
+          "pt": "É obra da Frente de\r\nAniquilação Mundial!"
+        },
+        {
+          "pos": 62,
+          "sid": 62,
+          "en": "I'm feeling better again\r\nbecause Elephas Rex made\r\nmy sickness go away!",
+          "pt": "Já estou melhor porque o\r\nElephas Rex mandou a\r\nminha doença embora!"
+        },
+        {
+          "pos": 63,
+          "sid": 63,
+          "en": "I love him!",
+          "pt": "Eu adoro ele!"
+        },
+        {
+          "pos": 64,
+          "sid": 64,
+          "en": "There's no ailment\r\nElephas Rex can't cure!",
+          "pt": "Não há mal que Elephas\r\nRex não possa curar!"
+        },
+        {
+          "pos": 65,
+          "sid": 65,
+          "en": "He's a living wonder!",
+          "pt": "É uma maravilha viva!"
+        },
+        {
+          "pos": 66,
+          "sid": 66,
+          "en": "We ask that you keep quiet\r\nin the halls of the Hand.",
+          "pt": "Pedimos silêncio nos\r\ncorredores da Mão."
+        },
+        {
+          "pos": 67,
+          "sid": 67,
+          "en": "I hope Elephas Rex is all\r\nright.",
+          "pt": "Espero que Elephas Rex\r\nesteja bem."
+        },
+        {
+          "pos": 68,
+          "sid": 68,
+          "en": "He seemed quite beside\r\nhimself when he left.\r\nI'm worried.",
+          "pt": "Parecia fora de si quando\r\nsaiu. Estou preocupado."
+        },
+        {
+          "pos": 69,
+          "sid": 69,
+          "en": "I can finally walk again.\r\nI should be happy.",
+          "pt": "Finalmente posso andar.\r\nEu deveria estar feliz."
+        },
+        {
+          "pos": 70,
+          "sid": 70,
+          "en": "But what good are legs\r\nwhen the world's ending?",
+          "pt": "Mas pra que pernas se o\r\nmundo está acabando?"
+        },
+        {
+          "pos": 71,
+          "sid": 71,
+          "en": "This place really does\r\ntreat us humans the same\r\nas ferals. It's amazing.",
+          "pt": "Aqui tratam a gente igual\r\naos ferais mesmo.\r\nÉ incrível."
+        },
+        {
+          "pos": 72,
+          "sid": 72,
+          "en": "I'll tell you what's\r\ncausing the plagues\r\nsweeping the world.",
+          "pt": "Eu te digo o que está\r\ncausando as pragas pelo\r\nmundo."
+        },
+        {
+          "pos": 73,
+          "sid": 73,
+          "en": "It's the doing of the\r\nWorld Annihilation Front!",
+          "pt": "É obra da Frente de\r\nAniquilação Mundial!"
+        },
+        {
+          "pos": 74,
+          "sid": 74,
+          "en": "I'm feeling better again\r\nbecause Elephas Rex made\r\nmy sickness go away!",
+          "pt": "Já estou melhor porque o\r\nElephas Rex mandou a\r\nminha doença embora!"
+        },
+        {
+          "pos": 75,
+          "sid": 75,
+          "en": "I love him!",
+          "pt": "Eu adoro ele!"
+        },
+        {
+          "pos": 76,
+          "sid": 76,
+          "en": "There's no ailment\r\nElephas Rex can't cure!",
+          "pt": "Não há mal que Elephas\r\nRex não possa curar!"
+        },
+        {
+          "pos": 77,
+          "sid": 77,
+          "en": "He's a living wonder!",
+          "pt": "É uma maravilha viva!"
+        },
+        {
+          "pos": 78,
+          "sid": 78,
+          "en": "Oh, goodness. You seem a\r\nbit under the weather.",
+          "pt": "Nossa. Vocês parecem\r\nmeio abatidos."
+        },
+        {
+          "pos": 79,
+          "sid": 79,
+          "en": "Why not rest with us\r\nbefore moving on?",
+          "pt": "Por que não descansam\r\naqui antes de seguir?"
+        },
+        {
+          "pos": 80,
+          "sid": 80,
+          "en": "Did you rest well?",
+          "pt": "Descansaram bem?"
+        },
+        {
+          "pos": 81,
+          "sid": 81,
+          "en": "Just let me know if you\r\never need me to prepare a\r\nroom for you.",
+          "pt": "É só avisar se quiserem\r\nque eu prepare um quarto."
+        },
+        {
+          "pos": 82,
+          "sid": 82,
+          "en": "Of course! Right this way.",
+          "pt": "Claro! Por aqui."
+        }
+      ]
+    },
+    {
+      "archive": "data/31b.iear",
+      "sub_idx": 80,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "A pillar of black crystal\r\nstands here.",
+          "pt": "Há um pilar de cristal\r\nnegro aqui."
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "It appears to be blocking\r\nthe light from reaching\r\nthe floor below.",
+          "pt": "Parece bloquear a luz que\r\ndeveria alcançar o andar\r\nde baixo."
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "Destroy the pillar?",
+          "pt": "Destruir o pilar?"
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "Please, wait! Who are you?",
+          "pt": "Esperem! Quem são vocês?"
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "C'mon, let's chase him!",
+          "pt": "Vamos atrás dele!"
+        }
+      ]
+    },
+    {
+      "archive": "data/31b.iear",
+      "sub_idx": 82,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "...",
+          "pt": "..."
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "Say something!\r\nDon't just stare at us!",
+          "pt": "Diga alguma coisa!\r\nNão fique só encarando!"
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "...",
+          "pt": "..."
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "The clock's hands advanced\r\nfive minutes.",
+          "pt": "Os ponteiros do relógio\r\navançaram cinco minutos."
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "The clock's hands returned\r\nto 6 o'clock.",
+          "pt": "Os ponteiros do relógio\r\nvoltaram para as 6 horas."
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "The clock's hands advanced\r\nthree hours.",
+          "pt": "Os ponteiros do relógio\r\navançaram três horas."
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "The clock's hands\r\nretreated two hours.",
+          "pt": "Os ponteiros do relógio\r\nrecuaram duas horas."
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "Ugh, we don't have time to\r\nbeing messing with this!",
+          "pt": "Argh, não temos tempo pra\r\nficar mexendo nisso!"
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "Next room!",
+          "pt": "Próxima sala!"
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "A lever lies on the\r\nground.",
+          "pt": "Há uma alavanca no chão."
+        }
+      ]
+    },
+    {
+      "archive": "data/31b.iear",
+      "sub_idx": 86,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "A yellow dais stands here.",
+          "pt": "Há um estrado amarelo\r\naqui."
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "A red dais stands here.",
+          "pt": "Há um estrado vermelho\r\naqui."
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "A green dais stands here.",
+          "pt": "Há um estrado verde aqui."
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "A blue dais stands here.",
+          "pt": "Há um estrado azul aqui."
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "A dais stands here.",
+          "pt": "Há um estrado aqui."
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "The top has a round hollow\r\ncarved away.",
+          "pt": "O topo tem uma cavidade\r\nredonda esculpida."
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "What's this yellow mist?",
+          "pt": "Que névoa amarela é essa?"
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "It's solid as rock.\r\nWe're not getting through.",
+          "pt": "É sólida feito rocha.\r\nNão dá pra passar."
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "I think we need to double\r\nback.",
+          "pt": "Acho que precisamos\r\nvoltar."
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "What's this blue mist?",
+          "pt": "Que névoa azul é essa?"
+        },
+        {
+          "pos": 10,
+          "sid": 10,
+          "en": "*grunt* There's no getting\r\nthrough this.",
+          "pt": "*grunhido* Não dá pra\r\npassar por aqui."
+        },
+        {
+          "pos": 11,
+          "sid": 11,
+          "en": "An egg-shaped stone the\r\ncolor of clay lies here.",
+          "pt": "Há uma pedra oval da cor\r\nde barro aqui."
+        },
+        {
+          "pos": 12,
+          "sid": 12,
+          "en": "An egg-shaped stone the\r\ncolor of water lies here.",
+          "pt": "Há uma pedra oval da cor\r\nda água aqui."
+        },
+        {
+          "pos": 13,
+          "sid": 13,
+          "en": "Pick it up?",
+          "pt": "Pegar?"
+        },
+        {
+          "pos": 14,
+          "sid": 14,
+          "en": "Hey, what's this red mist?",
+          "pt": "Ei, que névoa vermelha\r\né essa?"
+        },
+        {
+          "pos": 15,
+          "sid": 15,
+          "en": "I don't think we can get\r\npast it this way.",
+          "pt": "Acho que não dá pra\r\npassar por este lado."
+        },
+        {
+          "pos": 16,
+          "sid": 16,
+          "en": "Hey, there's a green mist\r\nblocking the way.",
+          "pt": "Ei, tem uma névoa verde\r\nbloqueando o caminho."
+        },
+        {
+          "pos": 17,
+          "sid": 17,
+          "en": "I don't think we can get\r\nthrough here.",
+          "pt": "Acho que não podemos\r\npassar por aqui."
+        },
+        {
+          "pos": 18,
+          "sid": 18,
+          "en": "What's with this mist?",
+          "pt": "Que névoa é essa?"
+        },
+        {
+          "pos": 19,
+          "sid": 19,
+          "en": "Whatever it is, I don't\r\nthink we can get past it.",
+          "pt": "Seja o que for, acho que\r\nnão dá pra passar."
+        },
+        {
+          "pos": 20,
+          "sid": 20,
+          "en": "A round object sits atop\r\nthe dais.",
+          "pt": "Há um objeto redondo no\r\ntopo do estrado."
+        },
+        {
+          "pos": 21,
+          "sid": 21,
+          "en": "The dais has sunk into the\r\nground under its weight.",
+          "pt": "O estrado afundou no chão\r\nsob o peso."
+        },
+        {
+          "pos": 22,
+          "sid": 22,
+          "en": "The dais appears to be\r\nslightly raised.",
+          "pt": "O estrado parece estar\r\num pouco erguido."
+        },
+        {
+          "pos": 23,
+          "sid": 23,
+          "en": "Placing a weight in the\r\nround hollow atop it\r\nmight lower it.",
+          "pt": "Pôr um peso na cavidade\r\nredonda pode baixá-lo."
+        }
+      ]
+    },
+    {
+      "archive": "data/31b.iear",
+      "sub_idx": 88,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "...",
+          "pt": "..."
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "This is the Azure Tower.",
+          "pt": "Esta é a Torre Azul."
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "We had to take that lift\r\nto get up here.",
+          "pt": "Tivemos que pegar aquele\r\nelevador pra subir aqui."
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "This is the Tower of\r\nLight.",
+          "pt": "Esta é a Torre da Luz."
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "This is where you brought\r\nme back, Morte.",
+          "pt": "Foi aqui que você me\r\ntrouxe de volta, Morte."
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "This one was Agi.",
+          "pt": "Esta era Agi."
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "This was the first place\r\nwe visited together,\r\nTaupy. You remember?",
+          "pt": "Foi o primeiro lugar que\r\nvisitamos juntos, Taupy.\r\nLembra?"
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "Ah, right, this is Mechto.",
+          "pt": "Ah, certo, aqui é Mechto."
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "This's where we fought\r\nAquila Rex. We barely\r\nmade it in one piece.",
+          "pt": "Foi aqui que enfrentamos\r\nAquila Rex. Quase não\r\nsaímos inteiros."
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "This is Lyse.",
+          "pt": "Esta é Lyse."
+        },
+        {
+          "pos": 10,
+          "sid": 10,
+          "en": "I didn't realize how much\r\nyou had to go through to\r\nget me back.",
+          "pt": "Não sabia por tudo que\r\nvocês passaram para me\r\ntrazer de volta."
+        },
+        {
+          "pos": 11,
+          "sid": 11,
+          "en": "This's the caravan, right?",
+          "pt": "Essa é a caravana, né?"
+        },
+        {
+          "pos": 12,
+          "sid": 12,
+          "en": "We came here looking for a\r\nship after we delivered\r\nFelis Rex his rose.",
+          "pt": "Viemos procurar um navio\r\napós entregar a rosa a\r\nFelis Rex."
+        },
+        {
+          "pos": 13,
+          "sid": 13,
+          "en": "Zetska Manor--Ursa Rex's\r\nhome.",
+          "pt": "Mansão Zetska--a casa\r\nde Ursa Rex."
+        },
+        {
+          "pos": 14,
+          "sid": 14,
+          "en": "This place is nothing but\r\nsand now.",
+          "pt": "Este lugar agora é só\r\nareia."
+        },
+        {
+          "pos": 15,
+          "sid": 15,
+          "en": "The Tower of Earth.",
+          "pt": "A Torre da Terra."
+        },
+        {
+          "pos": 16,
+          "sid": 16,
+          "en": "We came here after our\r\nbattle with Aquila Rex.",
+          "pt": "Viemos para cá depois da\r\nluta contra Aquila Rex."
+        },
+        {
+          "pos": 17,
+          "sid": 17,
+          "en": "The Valley of Dragons.",
+          "pt": "O Vale dos Dragões."
+        },
+        {
+          "pos": 18,
+          "sid": 18,
+          "en": "This is where I asked Naja\r\nto kill me.",
+          "pt": "Foi aqui que pedi para\r\nNaja me matar."
+        },
+        {
+          "pos": 19,
+          "sid": 19,
+          "en": "This is Barni--my\r\nhometown.",
+          "pt": "Esta é Barni--minha\r\ncidade natal."
+        },
+        {
+          "pos": 20,
+          "sid": 20,
+          "en": "Or at least it was.",
+          "pt": "Ou pelo menos era."
+        },
+        {
+          "pos": 21,
+          "sid": 21,
+          "en": "The Academy at Galoa.",
+          "pt": "A Academia de Galoa."
+        },
+        {
+          "pos": 22,
+          "sid": 22,
+          "en": "We came here looking for\r\nFelis Rex's blue rose.",
+          "pt": "Viemos aqui procurar a\r\nrosa azul de Felis Rex."
+        },
+        {
+          "pos": 23,
+          "sid": 23,
+          "en": "Viteau, the Azure City.",
+          "pt": "Viteau, a Cidade Azul."
+        },
+        {
+          "pos": 24,
+          "sid": 24,
+          "en": "We came here on our way to\r\nget the blue rose and\r\nfought Porcus Rex.",
+          "pt": "Passamos aqui atrás da\r\nrosa azul e enfrentamos\r\nPorcus Rex."
+        },
+        {
+          "pos": 25,
+          "sid": 25,
+          "en": "We went to Lyse before\r\nthat, right?",
+          "pt": "Fomos a Lyse antes\r\ndisso, certo?"
+        },
+        {
+          "pos": 26,
+          "sid": 26,
+          "en": "Before that, we went to\r\nthe Valley of Dragons.",
+          "pt": "Antes disso, fomos ao\r\nVale dos Dragões."
+        },
+        {
+          "pos": 27,
+          "sid": 27,
+          "en": "Before that, we beat the\r\nGolden Earth in the Tower\r\nof Earth, right?",
+          "pt": "Antes disso, derrotamos a\r\nTerra Dourada na Torre\r\nda Terra, né?"
+        },
+        {
+          "pos": 28,
+          "sid": 28,
+          "en": "Before that, we fought\r\nAquila Rex in Mechto.",
+          "pt": "Antes disso, enfrentamos\r\nAquila Rex em Mechto."
+        },
+        {
+          "pos": 29,
+          "sid": 29,
+          "en": "Before that, we fought the\r\nAzure Sea in the Azure\r\nTower, didn't we?",
+          "pt": "Antes disso, enfrentamos\r\no Mar Celeste na Torre\r\nAzul, não foi?"
+        },
+        {
+          "pos": 30,
+          "sid": 30,
+          "en": "We passed through the\r\ncaravan before that,\r\nright?",
+          "pt": "Passamos pela caravana\r\nantes disso, certo?"
+        },
+        {
+          "pos": 31,
+          "sid": 31,
+          "en": "Before that was when we\r\npassed through Viteau and\r\nfought Porcus Rex, huh?",
+          "pt": "Antes disso passamos por\r\nViteau e enfrentamos\r\nPorcus Rex, né?"
+        },
+        {
+          "pos": 32,
+          "sid": 32,
+          "en": "Before that, we had to go\r\nto the library at Galoa to\r\nlook up the blue rose.",
+          "pt": "Antes disso, fomos à\r\nbiblioteca de Galoa\r\npesquisar a rosa azul."
+        },
+        {
+          "pos": 33,
+          "sid": 33,
+          "en": "Before that, we ran that\r\nerrand for Felis Rex by\r\nway of Agi, didn't we?",
+          "pt": "Antes disso, fizemos um\r\nfavor para Felis Rex\r\npassando por Agi, né?"
+        },
+        {
+          "pos": 34,
+          "sid": 34,
+          "en": "Before that is before\r\nI met up with Morte, I\r\nguess. Ursa Rex's manor.",
+          "pt": "Antes disso foi antes de\r\nencontrar Morte, acho.\r\nA mansão de Ursa Rex."
+        },
+        {
+          "pos": 35,
+          "sid": 35,
+          "en": "Before that would be the\r\nplace I started out.\r\nBarni.",
+          "pt": "Antes disso seria o lugar\r\nonde tudo começou.\r\nBarni."
+        },
+        {
+          "pos": 36,
+          "sid": 36,
+          "en": "We moved again? And what's\r\nwith the color of this\r\nvortex?",
+          "pt": "Mudamos de lugar? E que\r\ncor estranha é essa neste\r\nvórtice?"
+        },
+        {
+          "pos": 37,
+          "sid": 37,
+          "en": "Funny. I thought I heard\r\nsomething coming from the\r\nmiddle.",
+          "pt": "Engraçado. Achei ter\r\nouvido algo vindo do\r\nmeio."
+        },
+        {
+          "pos": 38,
+          "sid": 38,
+          "en": "Huh?",
+          "pt": "Hã?"
+        },
+        {
+          "pos": 39,
+          "sid": 39,
+          "en": "Wrong again.",
+          "pt": "Errado de novo."
+        },
+        {
+          "pos": 40,
+          "sid": 40,
+          "en": "If we're right, we want\r\nthe place we went before\r\nthis--the Tower of Light.",
+          "pt": "Se acertarmos, queremos o\r\nlugar anterior a este--\r\na Torre da Luz."
+        },
+        {
+          "pos": 41,
+          "sid": 41,
+          "en": "We're trying to go from\r\nmost recent to the oldest\r\nspots, right?",
+          "pt": "Estamos indo do lugar\r\nmais recente ao mais\r\nantigo, certo?"
+        }
+      ]
+    },
+    {
+      "archive": "data/31b.iear",
+      "sub_idx": 90,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "Whoa, that's some wind!",
+          "pt": "Uau, que ventania!"
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "It's no use. We're not\r\nmaking any progress.",
+          "pt": "Não adianta. Não estamos\r\nconseguindo avançar."
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "A pillar of ice stands\r\nhere.",
+          "pt": "Há um pilar de gelo aqui."
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "It appears fragile enough\r\nto be dropped down below.",
+          "pt": "Parece frágil o bastante\r\npara cair lá embaixo."
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "Drop the ice pillar?",
+          "pt": "Derrubar o pilar de gelo?"
+        }
+      ]
+    },
+    {
+      "archive": "data/31b.iear",
+      "sub_idx": 92,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "That door's not opening.\r\nThe feral master has the\r\nkey.",
+          "pt": "Essa porta não abre.\r\nO mestre feral está com\r\na chave."
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "Just who are you kids?",
+          "pt": "Quem são vocês, moleques?"
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "Where are you going?",
+          "pt": "Onde pensam que vão?"
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "We've got uninvited guests\r\naboard. I'd stay down here\r\nif I were you.",
+          "pt": "Temos intrusos a bordo.\r\nEu ficaria aqui embaixo\r\nse fosse vocês."
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "Takes some serious brass\r\nto sneak onto the Zifnir.",
+          "pt": "É preciso muita coragem\r\npra invadir o Zifnir."
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "The treasure room key--\r\nit's missing.",
+          "pt": "A chave da sala do\r\ntesouro--sumiu."
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "Must've dropped it while I\r\nwas working down below.",
+          "pt": "Devo ter deixado cair\r\nenquanto trabalhava lá\r\nembaixo."
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "Hear that, did you?\r\nDon't go tellin' Felis Rex\r\non me, okay?",
+          "pt": "Ouviu isso, é?\r\nNão vá contar pro Felis\r\nRex, tá bem?"
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "Eh, I'll find it later.",
+          "pt": "Bah, eu acho depois."
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "We're all treated as\r\nequals here.",
+          "pt": "Aqui todos somos tratados\r\ncomo iguais."
+        },
+        {
+          "pos": 10,
+          "sid": 10,
+          "en": "*sigh* I hope I get to\r\nsee Lady Rhi'a again.",
+          "pt": "*suspiro* Tomara que eu\r\nveja Lady Rhi'a de novo."
+        },
+        {
+          "pos": 11,
+          "sid": 11,
+          "en": "Lady Rhi'a?",
+          "pt": "Lady Rhi'a?"
+        },
+        {
+          "pos": 12,
+          "sid": 12,
+          "en": "If you'd met her, you'd\r\nremember.",
+          "pt": "Se a tivesse conhecido,\r\nvocê lembraria."
+        },
+        {
+          "pos": 13,
+          "sid": 13,
+          "en": "I've only seen her a\r\nhandful of times, but\r\nshe's beautiful.",
+          "pt": "Só a vi poucas vezes,\r\nmas ela é linda."
+        },
+        {
+          "pos": 14,
+          "sid": 14,
+          "en": "Oh, Lady Rhi'a...",
+          "pt": "Ah, Lady Rhi'a..."
+        },
+        {
+          "pos": 15,
+          "sid": 15,
+          "en": "What an odd place to find\r\na key.",
+          "pt": "Que lugar estranho pra\r\nachar uma chave."
+        },
+        {
+          "pos": 16,
+          "sid": 16,
+          "en": "Yoink!",
+          "pt": "Peguei!"
+        },
+        {
+          "pos": 17,
+          "sid": 17,
+          "en": "In any case, do you kids\r\nneed anything?",
+          "pt": "De qualquer forma,\r\nprecisam de algo?"
+        },
+        {
+          "pos": 18,
+          "sid": 18,
+          "en": "I'll sell you something as\r\na special favor.",
+          "pt": "Vendo algo a vocês como\r\num favor especial."
+        }
+      ]
+    },
+    {
+      "archive": "data/31b.iear",
+      "sub_idx": 96,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "Commencing rectangular\r\npanel check.\r\n......",
+          "pt": "Iniciando checagem do\r\npainel retangular.\r\n......"
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "Activation key--\r\nrectangle. Confirmed.",
+          "pt": "Chave de ativação--\r\nretângulo. Confirmada."
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "Verifying code.\r\nConfirming password.",
+          "pt": "Verificando código.\r\nConfirmando senha."
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "Code confirmed--Destruct.\r\nRectangle lock disengaged.",
+          "pt": "Código confirmado:\r\nDestruidor. Trava\r\nretangular liberada."
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "Activating diamond system.\r\nProceed to disengage\r\ndiamond lock.",
+          "pt": "Ativando sistema losango.\r\nProssiga para liberar a\r\ntrava de losango."
+        },
+        {
+          "pos": 5,
+          "sid": 5,
+          "en": "Commencing diamond panel\r\ncheck.",
+          "pt": "Iniciando checagem do\r\npainel de losango."
+        },
+        {
+          "pos": 6,
+          "sid": 6,
+          "en": "Activation key--\r\ndiamond. Confirmed.",
+          "pt": "Chave de ativação--\r\nlosango. Confirmada."
+        },
+        {
+          "pos": 7,
+          "sid": 7,
+          "en": "Verifying code.\r\nConfirming password.",
+          "pt": "Verificando código.\r\nConfirmando senha."
+        },
+        {
+          "pos": 8,
+          "sid": 8,
+          "en": "Code confirmed--Destruct.\r\nDiamond lock disengaged.",
+          "pt": "Código confirmado:\r\nDestruidor. Trava de\r\nlosango liberada."
+        },
+        {
+          "pos": 9,
+          "sid": 9,
+          "en": "Activating triangular\r\nsystem. Proceed to\r\ndisengage triangle lock.",
+          "pt": "Ativando sistema triângulo.\r\nProssiga para liberar a\r\ntrava triangular."
+        },
+        {
+          "pos": 10,
+          "sid": 10,
+          "en": "Commencing triangular\r\npanel check.",
+          "pt": "Iniciando checagem do\r\npainel triangular."
+        },
+        {
+          "pos": 11,
+          "sid": 11,
+          "en": "Activation key--\r\ntriangle. Confirmed.",
+          "pt": "Chave de ativação--\r\ntriângulo. Confirmada."
+        },
+        {
+          "pos": 12,
+          "sid": 12,
+          "en": "Verifying code.\r\nConfirming password.",
+          "pt": "Verificando código.\r\nConfirmando senha."
+        },
+        {
+          "pos": 13,
+          "sid": 13,
+          "en": "Code confirmed--Destruct.\r\nTriangle lock disengaged.",
+          "pt": "Código confirmado:\r\nDestruidor. Trava\r\ntriangular liberada."
+        },
+        {
+          "pos": 14,
+          "sid": 14,
+          "en": "All systems nominal.\r\nCommencing activation.",
+          "pt": "Todos os sistemas em ordem.\r\nIniciando ativação."
+        },
+        {
+          "pos": 15,
+          "sid": 15,
+          "en": "All locks disengaged.",
+          "pt": "Todas as travas liberadas."
+        },
+        {
+          "pos": 16,
+          "sid": 16,
+          "en": "Nothing's happening.\r\nI guess it's missing a\r\npiece or something.",
+          "pt": "Nada acontece. Acho que\r\nfalta alguma peça ou\r\ncoisa assim."
+        },
+        {
+          "pos": 17,
+          "sid": 17,
+          "en": "The door is bolted shut\r\nand shows no sign of\r\nopening.",
+          "pt": "A porta está trancada\r\ne não dá sinal de que\r\nvai abrir."
+        },
+        {
+          "pos": 18,
+          "sid": 18,
+          "en": "Disengaging lock.",
+          "pt": "Liberando trava."
+        },
+        {
+          "pos": 19,
+          "sid": 19,
+          "en": "Error detected in\r\ndisengage sequence.",
+          "pt": "Erro detectado na\r\nsequência de liberação."
+        },
+        {
+          "pos": 20,
+          "sid": 20,
+          "en": "Unauthorized access.\r\nSecurity alert.",
+          "pt": "Acesso não autorizado.\r\nAlerta de segurança."
+        },
+        {
+          "pos": 21,
+          "sid": 21,
+          "en": "Destruct identification\r\nsystem operational.",
+          "pt": "Sistema de identificação\r\ndo Destruidor ativo."
+        },
+        {
+          "pos": 22,
+          "sid": 22,
+          "en": "Insert identification\r\nmodules.",
+          "pt": "Insira os módulos de\r\nidentificação."
+        },
+        {
+          "pos": 23,
+          "sid": 23,
+          "en": "Activating rectangular\r\nsystem. Proceed to\r\ndisengage rectangle lock.",
+          "pt": "Ativando sistema retângulo.\r\nProssiga para liberar a\r\ntrava retangular."
+        },
+        {
+          "pos": 24,
+          "sid": 24,
+          "en": "What does that mean?",
+          "pt": "O que isso quer dizer?"
+        },
+        {
+          "pos": 25,
+          "sid": 25,
+          "en": "The panel features four\r\nrectangular depressions\r\nmade to hold flat objects.",
+          "pt": "O painel tem quatro\r\nfendas retangulares para\r\nobjetos planos."
+        },
+        {
+          "pos": 26,
+          "sid": 26,
+          "en": "The panel features four\r\ndiamond depressions made\r\nto hold flat objects.",
+          "pt": "O painel tem quatro\r\nfendas em losango para\r\nobjetos planos."
+        },
+        {
+          "pos": 27,
+          "sid": 27,
+          "en": "The panel features three\r\ntriangular depressions\r\nmade to hold flat objects.",
+          "pt": "O painel tem três\r\nfendas triangulares para\r\nobjetos planos."
+        },
+        {
+          "pos": 28,
+          "sid": 28,
+          "en": "Insufficient data.\r\nPlease verify all modules\r\nare inserted.",
+          "pt": "Dados insuficientes.\r\nVerifique se todos os\r\nmódulos foram inseridos."
+        },
+        {
+          "pos": 29,
+          "sid": 29,
+          "en": "Retrieve identification\r\nmodules from Block 4.",
+          "pt": "Recupere os módulos de\r\nidentificação do Bloco 4."
+        },
+        {
+          "pos": 30,
+          "sid": 30,
+          "en": "Activating verification\r\nsystem.",
+          "pt": "Ativando sistema de\r\nverificação."
+        },
+        {
+          "pos": 31,
+          "sid": 31,
+          "en": "Commencing biometric\r\npattern verification.",
+          "pt": "Iniciando verificação de\r\npadrão biométrico."
+        },
+        {
+          "pos": 32,
+          "sid": 32,
+          "en": "Commencing dental\r\nverification.",
+          "pt": "Iniciando verificação\r\ndentária."
+        },
+        {
+          "pos": 33,
+          "sid": 33,
+          "en": "Commencing blood\r\nverification.",
+          "pt": "Iniciando verificação\r\nsanguínea."
+        },
+        {
+          "pos": 34,
+          "sid": 34,
+          "en": "Commencing epithelial cell\r\nDNA verification.",
+          "pt": "Iniciando verificação:\r\nDNA de célula epitelial."
+        },
+        {
+          "pos": 35,
+          "sid": 35,
+          "en": "Energy signature:\r\nAzure Sea, positive.",
+          "pt": "Assinatura de energia:\r\nMar Celeste, positiva."
+        },
+        {
+          "pos": 36,
+          "sid": 36,
+          "en": "Energy signature:\r\nGolden Earth, positive.",
+          "pt": "Assinatura de energia:\r\nTerra Dourada, positiva."
+        },
+        {
+          "pos": 37,
+          "sid": 37,
+          "en": "Energy signature:\r\nJade Zephyr, positive.",
+          "pt": "Assinatura de energia:\r\nZéfiro de Jade, positiva."
+        },
+        {
+          "pos": 38,
+          "sid": 38,
+          "en": "Energy signature:\r\nCrimson Sun, positive.",
+          "pt": "Assinatura de energia:\r\nSol Carmesim, positiva."
+        },
+        {
+          "pos": 39,
+          "sid": 39,
+          "en": "Commencing retina\r\nidentification.",
+          "pt": "Iniciando identificação\r\nde retina."
+        },
+        {
+          "pos": 40,
+          "sid": 40,
+          "en": "Commencing fingerprint\r\nidentification.",
+          "pt": "Iniciando identificação\r\nde impressão digital."
+        },
+        {
+          "pos": 41,
+          "sid": 41,
+          "en": "Commencing voiceprint\r\nidentification.",
+          "pt": "Iniciando identificação\r\nde padrão de voz."
+        },
+        {
+          "pos": 42,
+          "sid": 42,
+          "en": "Identification complete.\r\nProducing module.",
+          "pt": "Identificação concluída.\r\nProduzindo módulo."
+        },
+        {
+          "pos": 43,
+          "sid": 43,
+          "en": "System reset.",
+          "pt": "Sistema reiniciado."
+        }
+      ]
+    },
+    {
+      "archive": "data/31b.iear",
+      "sub_idx": 98,
+      "entries": [
+        {
+          "pos": 0,
+          "sid": 0,
+          "en": "A crystal pillar stands\r\nhere.",
+          "pt": "Há um pilar de cristal\r\naqui."
+        },
+        {
+          "pos": 1,
+          "sid": 1,
+          "en": "It appears breakable.",
+          "pt": "Parece quebrável."
+        },
+        {
+          "pos": 2,
+          "sid": 2,
+          "en": "Break the pillar?",
+          "pt": "Quebrar o pilar?"
+        },
+        {
+          "pos": 3,
+          "sid": 3,
+          "en": "A crystal covers the\r\nmirror.",
+          "pt": "Um cristal cobre o\r\nespelho."
+        },
+        {
+          "pos": 4,
+          "sid": 4,
+          "en": "The crystal cannot be\r\nbroken without breaking\r\nthe mirror.",
+          "pt": "Não dá para quebrar o\r\ncristal sem quebrar o\r\nespelho."
+        }
+      ]
+    }
+  ]
+}

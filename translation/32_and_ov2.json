@@ -1,0 +1,657 @@
+{
+  "field_prompts_32_16": [
+    {
+      "slot": 0,
+      "en": "Yes",
+      "pt": "Sim"
+    },
+    {
+      "slot": 1,
+      "en": "No",
+      "pt": "Não"
+    },
+    {
+      "slot": 15,
+      "en": "The lever is missing.",
+      "pt": "A alavanca está faltando."
+    },
+    {
+      "slot": 23,
+      "en": "Search?",
+      "pt": "Vasculhar?"
+    },
+    {
+      "slot": 24,
+      "en": "There is nothing here.",
+      "pt": "Não há nada aqui."
+    },
+    {
+      "slot": 25,
+      "en": "There is a ladder here.",
+      "pt": "Há uma escada aqui."
+    },
+    {
+      "slot": 26,
+      "en": "Climb up?",
+      "pt": "Subir?"
+    },
+    {
+      "slot": 27,
+      "en": "Climb down?",
+      "pt": "Descer?"
+    },
+    {
+      "slot": 28,
+      "en": "Rest?",
+      "pt": "Descansar?"
+    },
+    {
+      "slot": 29,
+      "en": "There is a lift here.",
+      "pt": "Há um elevador aqui."
+    },
+    {
+      "slot": 30,
+      "en": "Use the lift?",
+      "pt": "Usar o elevador?"
+    },
+    {
+      "slot": 31,
+      "en": "Go up.",
+      "pt": "Subir."
+    },
+    {
+      "slot": 32,
+      "en": "Go down.",
+      "pt": "Descer."
+    },
+    {
+      "slot": 33,
+      "en": "There's a switch here.",
+      "pt": "Há um interruptor aqui."
+    },
+    {
+      "slot": 34,
+      "en": "Press the switch?",
+      "pt": "Apertar o interruptor?"
+    },
+    {
+      "slot": 35,
+      "en": "Move.",
+      "pt": "Mover."
+    },
+    {
+      "slot": 38,
+      "en": "There is a pillar here.",
+      "pt": "Há um pilar aqui."
+    },
+    {
+      "slot": 39,
+      "en": "It looks weak at the base.",
+      "pt": "Parece frágil na base."
+    },
+    {
+      "slot": 45,
+      "en": "Use the lever?",
+      "pt": "Usar a alavanca?"
+    },
+    {
+      "slot": 46,
+      "en": "The switch is now on.",
+      "pt": "O interruptor foi ligado."
+    },
+    {
+      "slot": 47,
+      "en": "The switch is now off.",
+      "pt": "O interruptor foi desligado."
+    },
+    {
+      "slot": 48,
+      "en": "Kyrie learned a new Quip.",
+      "pt": "Kyrie aprendeu uma nova Frase."
+    },
+    {
+      "slot": 49,
+      "en": "HP/SP fully restored.",
+      "pt": "HP/SP totalmente restaurados."
+    },
+    {
+      "slot": 50,
+      "en": "It's locked.",
+      "pt": "Está trancado."
+    },
+    {
+      "slot": 51,
+      "en": "You can't open it.",
+      "pt": "Não é possível abrir."
+    },
+    {
+      "slot": 53,
+      "en": "Move here?",
+      "pt": "Mover para cá?"
+    },
+    {
+      "slot": 54,
+      "en": "Enter?",
+      "pt": "Entrar?"
+    },
+    {
+      "slot": 55,
+      "en": "Make yourself at home.",
+      "pt": "Fique à vontade."
+    },
+    {
+      "slot": 56,
+      "en": "Please come again.",
+      "pt": "Volte sempre."
+    },
+    {
+      "slot": 57,
+      "en": "Open the lock?",
+      "pt": "Abrir a fechadura?"
+    },
+    {
+      "slot": 60,
+      "en": "Cancel",
+      "pt": "Cancelar"
+    },
+    {
+      "slot": 62,
+      "en": "Morte learned a new Quip.",
+      "pt": "Morte aprendeu uma nova Frase."
+    },
+    {
+      "slot": 63,
+      "en": "Agan learned a new Quip.",
+      "pt": "Agan aprendeu uma nova Frase."
+    },
+    {
+      "slot": 64,
+      "en": "Naja learned a new Quip.",
+      "pt": "Naja aprendeu uma nova Frase."
+    },
+    {
+      "slot": 65,
+      "en": "Rhi'a learned a new Quip.",
+      "pt": "Rhi'a aprendeu uma nova Frase."
+    },
+    {
+      "slot": 66,
+      "en": "Taupy learned a new Quip.",
+      "pt": "Taupy aprendeu uma nova Frase."
+    },
+    {
+      "slot": 68,
+      "en": "Please discard something.",
+      "pt": "Por favor, descarte algo."
+    },
+    {
+      "slot": 70,
+      "en": "Trade?",
+      "pt": "Trocar?"
+    }
+  ],
+  "item_effects_32_17": [
+    {
+      "slot": 0,
+      "en": "+30 HP",
+      "pt": "+30 HP"
+    },
+    {
+      "slot": 1,
+      "en": "+100 HP",
+      "pt": "+100 HP"
+    },
+    {
+      "slot": 2,
+      "en": "+300 HP",
+      "pt": "+300 HP"
+    },
+    {
+      "slot": 3,
+      "en": "Party HP +25%",
+      "pt": "HP do Grupo +25%"
+    },
+    {
+      "slot": 4,
+      "en": "Party HP +50%",
+      "pt": "HP do Grupo +50%"
+    },
+    {
+      "slot": 5,
+      "en": "Party HP +100%",
+      "pt": "HP do Grupo +100%"
+    },
+    {
+      "slot": 6,
+      "en": "+10 SP",
+      "pt": "+10 SP"
+    },
+    {
+      "slot": 7,
+      "en": "+50 SP",
+      "pt": "+50 SP"
+    },
+    {
+      "slot": 8,
+      "en": "+150 SP",
+      "pt": "+150 SP"
+    },
+    {
+      "slot": 9,
+      "en": "+20 HP/SP",
+      "pt": "+20 HP/SP"
+    },
+    {
+      "slot": 10,
+      "en": "+40 HP/SP",
+      "pt": "+40 HP/SP"
+    },
+    {
+      "slot": 11,
+      "en": "+100 HP/SP",
+      "pt": "+100 HP/SP"
+    },
+    {
+      "slot": 12,
+      "en": "+100% HP/SP",
+      "pt": "+100% HP/SP"
+    },
+    {
+      "slot": 13,
+      "en": "+100% HP/SP",
+      "pt": "+100% HP/SP"
+    },
+    {
+      "slot": 14,
+      "en": "Cure Debuffs",
+      "pt": "Curar Penalidades"
+    },
+    {
+      "slot": 15,
+      "en": "Cure Venom",
+      "pt": "Curar Veneno"
+    },
+    {
+      "slot": 16,
+      "en": "Cure Bind",
+      "pt": "Curar Prisão"
+    },
+    {
+      "slot": 17,
+      "en": "Cure Stone",
+      "pt": "Curar Pedra"
+    },
+    {
+      "slot": 18,
+      "en": "Cure All Debuffs",
+      "pt": "Curar Todas Penalid."
+    },
+    {
+      "slot": 19,
+      "en": "Revive",
+      "pt": "Reviver"
+    },
+    {
+      "slot": 20,
+      "en": "Revive and Heal",
+      "pt": "Reviver e Curar"
+    },
+    {
+      "slot": 21,
+      "en": "Revive Party",
+      "pt": "Reviver Grupo"
+    },
+    {
+      "slot": 22,
+      "en": "+Battle Rate",
+      "pt": "+Taxa de Batalha"
+    },
+    {
+      "slot": 23,
+      "en": "-Battle Rate",
+      "pt": "-Taxa de Batalha"
+    },
+    {
+      "slot": 24,
+      "en": "Reset Skill",
+      "pt": "Redefinir Habilidade"
+    },
+    {
+      "slot": 25,
+      "en": "Reset Attack",
+      "pt": "Redefinir Ataque"
+    },
+    {
+      "slot": 26,
+      "en": "+10 CP",
+      "pt": "+10 CP"
+    },
+    {
+      "slot": 27,
+      "en": "+50 CP",
+      "pt": "+50 CP"
+    },
+    {
+      "slot": 28,
+      "en": "+100 CP",
+      "pt": "+100 CP"
+    },
+    {
+      "slot": 29,
+      "en": "Flee Battle",
+      "pt": "Fugir da Batalha"
+    },
+    {
+      "slot": 30,
+      "en": "Buff Stats",
+      "pt": "Elevar Atributos"
+    },
+    {
+      "slot": 31,
+      "en": "Buff ATK",
+      "pt": "Elevar ATK"
+    },
+    {
+      "slot": 32,
+      "en": "Buff DEF",
+      "pt": "Elevar DEF"
+    },
+    {
+      "slot": 33,
+      "en": "Buff AGI",
+      "pt": "Elevar AGI"
+    },
+    {
+      "slot": 34,
+      "en": "Regen HP",
+      "pt": "Regen. HP"
+    },
+    {
+      "slot": 35,
+      "en": "Non-Elemental",
+      "pt": "Sem Elemento"
+    },
+    {
+      "slot": 36,
+      "en": "Non-Elemental",
+      "pt": "Sem Elemento"
+    },
+    {
+      "slot": 37,
+      "en": "Non-Elemental",
+      "pt": "Sem Elemento"
+    },
+    {
+      "slot": 38,
+      "en": "Non-Elemental",
+      "pt": "Sem Elemento"
+    },
+    {
+      "slot": 39,
+      "en": "Fire Damage",
+      "pt": "Dano de Fogo"
+    },
+    {
+      "slot": 40,
+      "en": "Fire Damage",
+      "pt": "Dano de Fogo"
+    },
+    {
+      "slot": 41,
+      "en": "Fire Damage",
+      "pt": "Dano de Fogo"
+    },
+    {
+      "slot": 42,
+      "en": "Fire Damage",
+      "pt": "Dano de Fogo"
+    },
+    {
+      "slot": 43,
+      "en": "Water Damage",
+      "pt": "Dano de Água"
+    },
+    {
+      "slot": 44,
+      "en": "Water Damage",
+      "pt": "Dano de Água"
+    },
+    {
+      "slot": 45,
+      "en": "Water Damage",
+      "pt": "Dano de Água"
+    },
+    {
+      "slot": 46,
+      "en": "Water Damage",
+      "pt": "Dano de Água"
+    },
+    {
+      "slot": 47,
+      "en": "Earth Damage",
+      "pt": "Dano de Terra"
+    },
+    {
+      "slot": 48,
+      "en": "Earth Damage",
+      "pt": "Dano de Terra"
+    },
+    {
+      "slot": 49,
+      "en": "Earth Damage",
+      "pt": "Dano de Terra"
+    },
+    {
+      "slot": 50,
+      "en": "Earth Damage",
+      "pt": "Dano de Terra"
+    },
+    {
+      "slot": 51,
+      "en": "Air Damage",
+      "pt": "Dano de Ar"
+    },
+    {
+      "slot": 52,
+      "en": "Air Damage",
+      "pt": "Dano de Ar"
+    },
+    {
+      "slot": 53,
+      "en": "Air Damage",
+      "pt": "Dano de Ar"
+    },
+    {
+      "slot": 54,
+      "en": "Air Damage",
+      "pt": "Dano de Ar"
+    },
+    {
+      "slot": 55,
+      "en": "Non-Elemental",
+      "pt": "Sem Elemento"
+    },
+    {
+      "slot": 56,
+      "en": "+CP",
+      "pt": "+CP"
+    }
+  ],
+  "ov2_battle": [
+    {
+      "offset": "0x08d4e8",
+      "max_len": 7,
+      "en": "Back",
+      "pt": "Voltar"
+    },
+    {
+      "offset": "0x08d4f0",
+      "max_len": 7,
+      "en": "Items",
+      "pt": "Itens"
+    },
+    {
+      "offset": "0x08d4f8",
+      "max_len": 7,
+      "en": "Defend",
+      "pt": "Defesa"
+    },
+    {
+      "offset": "0x08d500",
+      "max_len": 11,
+      "en": "Life Skills",
+      "pt": "Hab. Vitais"
+    },
+    {
+      "offset": "0x08d50c",
+      "max_len": 15,
+      "en": "Skills/Items",
+      "pt": "Habilid./Itens"
+    },
+    {
+      "offset": "0x08d51c",
+      "max_len": 15,
+      "en": "Blood Skills",
+      "pt": "Hab. de Sangue"
+    },
+    {
+      "offset": "0x08d908",
+      "max_len": 7,
+      "en": "Fled",
+      "pt": "Fugiu"
+    },
+    {
+      "offset": "0x08d910",
+      "max_len": 7,
+      "en": "Nul KO",
+      "pt": "Nul KO"
+    },
+    {
+      "offset": "0x08d920",
+      "max_len": 7,
+      "en": "Fleeing",
+      "pt": "Fugindo"
+    },
+    {
+      "offset": "0x08d928",
+      "max_len": 7,
+      "en": "Nul Air",
+      "pt": "Nul Ar"
+    },
+    {
+      "offset": "0x08d930",
+      "max_len": 7,
+      "en": "Nul Gun",
+      "pt": "N. Tiro"
+    },
+    {
+      "offset": "0x08d938",
+      "max_len": 11,
+      "en": "Nul Fire",
+      "pt": "Nul Fogo"
+    },
+    {
+      "offset": "0x08d944",
+      "max_len": 11,
+      "en": "Nul Doom",
+      "pt": "Nul Ruína"
+    },
+    {
+      "offset": "0x08d950",
+      "max_len": 11,
+      "en": "Nul Bind",
+      "pt": "Nul Prisão"
+    },
+    {
+      "offset": "0x08d95c",
+      "max_len": 11,
+      "en": "Ambushed",
+      "pt": "Emboscada"
+    },
+    {
+      "offset": "0x08d968",
+      "max_len": 11,
+      "en": "Nul Stun",
+      "pt": "Nul Atord."
+    },
+    {
+      "offset": "0x08d974",
+      "max_len": 11,
+      "en": "Nul Sleep",
+      "pt": "Nul Sono"
+    },
+    {
+      "offset": "0x08d980",
+      "max_len": 11,
+      "en": "Nul Water",
+      "pt": "Nul Água"
+    },
+    {
+      "offset": "0x08d98c",
+      "max_len": 11,
+      "en": "Nul Earth",
+      "pt": "Nul Terra"
+    },
+    {
+      "offset": "0x08d998",
+      "max_len": 11,
+      "en": "Nul Shave",
+      "pt": "Nul Corte"
+    },
+    {
+      "offset": "0x08d9a4",
+      "max_len": 11,
+      "en": "Nul Venom",
+      "pt": "Nul Veneno"
+    },
+    {
+      "offset": "0x08d9b0",
+      "max_len": 11,
+      "en": "Nul Blade",
+      "pt": "Nul Lâmina"
+    },
+    {
+      "offset": "0x08d9bc",
+      "max_len": 11,
+      "en": "Nul Blunt",
+      "pt": "Nul Impacto"
+    },
+    {
+      "offset": "0x08d9c8",
+      "max_len": 11,
+      "en": "Nul Weaken",
+      "pt": "Nul Fraq."
+    },
+    {
+      "offset": "0x08d9d4",
+      "max_len": 11,
+      "en": "Can't flee!",
+      "pt": "Sem fuga!"
+    },
+    {
+      "offset": "0x08d9ec",
+      "max_len": 11,
+      "en": "Nul Debuffs",
+      "pt": "Nul Penal."
+    },
+    {
+      "offset": "0x08d9f8",
+      "max_len": 15,
+      "en": "Nul Elements",
+      "pt": "Nul Elementos"
+    },
+    {
+      "offset": "0x08da08",
+      "max_len": 15,
+      "en": "First Strike",
+      "pt": "Ataque Inicial"
+    },
+    {
+      "offset": "0x08da18",
+      "max_len": 15,
+      "en": "Nul Physical",
+      "pt": "Nul Físico"
+    }
+  ]
+}

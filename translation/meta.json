@@ -1,0 +1,27 @@
+{
+  "source_rom": {
+    "filename": "Sands of Destruction (USA).nds",
+    "size": 268435456,
+    "crc32": "29c604ef",
+    "md5": "e511c35a6b354b0488c09077dfe57993",
+    "sha1": "6cd068f364eb235d7e2462bd5043c914ca5dd0e6",
+    "sha256": "6bdcd33fbe2b3c09b6fdc8d1c9025d8e4ff28fd66ed323b01e52fa02652117eb"
+  },
+  "counts": {
+    "04_system": 235,
+    "04_locations": 131,
+    "04_profile_misc": 90,
+    "04_bio_lines": 96,
+    "04_quips": 147,
+    "04_attacks": 257,
+    "04_skills_12": 129,
+    "04_items_14": 585,
+    "32_16": 38,
+    "32_17": 57,
+    "ov2_battle": 29,
+    "nc_player_unique_new": 1113,
+    "dialogue_scenes": 292,
+    "dialogue_entries": 5665,
+    "dialogue_batches": 14
+  }
+}

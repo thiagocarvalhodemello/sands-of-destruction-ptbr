@@ -1,0 +1,9580 @@
+{
+  "entries": [
+    {
+      "en": "Blade x2",
+      "pt": "Lâmina x2",
+      "max_len": 63,
+      "slots": [
+        2,
+        92,
+        95,
+        362
+      ]
+    },
+    {
+      "en": "Blade x3",
+      "pt": "Lâmina x3",
+      "max_len": 63,
+      "slots": [
+        5,
+        368
+      ]
+    },
+    {
+      "en": "Blade x5",
+      "pt": "Lâmina x5",
+      "max_len": 63,
+      "slots": [
+        8,
+        38
+      ]
+    },
+    {
+      "en": "Slash",
+      "pt": "Corte",
+      "max_len": 63,
+      "slots": [
+        11,
+        14,
+        197
+      ]
+    },
+    {
+      "en": "Slash/Toss",
+      "pt": "Corte/Arremesso",
+      "max_len": 63,
+      "slots": [
+        17,
+        104,
+        194
+      ]
+    },
+    {
+      "en": "Followup x7",
+      "pt": "Seguimento x7",
+      "max_len": 63,
+      "slots": [
+        20
+      ]
+    },
+    {
+      "en": "Air Blade x4",
+      "pt": "Lâmina Aérea x4",
+      "max_len": 63,
+      "slots": [
+        26,
+        116,
+        386
+      ]
+    },
+    {
+      "en": "Air Slash/KO",
+      "pt": "Corte Aéreo/KO",
+      "max_len": 63,
+      "slots": [
+        29,
+        119,
+        209
+      ]
+    },
+    {
+      "en": "Air Followup x6",
+      "pt": "Seguimento Aéreo x6",
+      "max_len": 63,
+      "slots": [
+        32,
+        122,
+        302,
+        392
+      ]
+    },
+    {
+      "en": "Kyrie Combo 1",
+      "pt": "Combo de Kyrie 1",
+      "max_len": 63,
+      "slots": [
+        37,
+        127
+      ]
+    },
+    {
+      "en": "Kyrie Combo 2",
+      "pt": "Combo de Kyrie 2",
+      "max_len": 63,
+      "slots": [
+        40,
+        130
+      ]
+    },
+    {
+      "en": "Blade x8",
+      "pt": "Lâmina x8",
+      "max_len": 63,
+      "slots": [
+        41,
+        98
+      ]
+    },
+    {
+      "en": "Kyrie Combo 3",
+      "pt": "Combo de Kyrie 3",
+      "max_len": 63,
+      "slots": [
+        43,
+        133
+      ]
+    },
+    {
+      "en": "Blade x10",
+      "pt": "Lâmina x10",
+      "max_len": 63,
+      "slots": [
+        44,
+        131
+      ]
+    },
+    {
+      "en": "Kyrie Combo 4",
+      "pt": "Combo de Kyrie 4",
+      "max_len": 63,
+      "slots": [
+        46,
+        136
+      ]
+    },
+    {
+      "en": "Slash/Blade x2",
+      "pt": "Corte/Lâmina x2",
+      "max_len": 63,
+      "slots": [
+        47
+      ]
+    },
+    {
+      "en": "Kyrie Combo 5",
+      "pt": "Combo de Kyrie 5",
+      "max_len": 63,
+      "slots": [
+        49,
+        139
+      ]
+    },
+    {
+      "en": "Slash/Blade x5",
+      "pt": "Corte/Lâmina x5",
+      "max_len": 63,
+      "slots": [
+        50,
+        56
+      ]
+    },
+    {
+      "en": "Kyrie Combo 6",
+      "pt": "Combo de Kyrie 6",
+      "max_len": 63,
+      "slots": [
+        52,
+        142
+      ]
+    },
+    {
+      "en": "Slash/Blade x3",
+      "pt": "Corte/Lâmina x3",
+      "max_len": 63,
+      "slots": [
+        53
+      ]
+    },
+    {
+      "en": "Kyrie Combo 7",
+      "pt": "Combo de Kyrie 7",
+      "max_len": 63,
+      "slots": [
+        55,
+        145
+      ]
+    },
+    {
+      "en": "Kyrie Combo 8",
+      "pt": "Combo de Kyrie 8",
+      "max_len": 63,
+      "slots": [
+        58,
+        148
+      ]
+    },
+    {
+      "en": "Slash/Blade x8",
+      "pt": "Corte/Lâmina x8",
+      "max_len": 63,
+      "slots": [
+        59
+      ]
+    },
+    {
+      "en": "Kyrie Combo 9",
+      "pt": "Combo de Kyrie 9",
+      "max_len": 63,
+      "slots": [
+        61,
+        151
+      ]
+    },
+    {
+      "en": "Slash/Blade x10",
+      "pt": "Corte/Lâmina x10",
+      "max_len": 63,
+      "slots": [
+        62
+      ]
+    },
+    {
+      "en": "Slash/KO",
+      "pt": "Corte/KO",
+      "max_len": 63,
+      "slots": [
+        101
+      ]
+    },
+    {
+      "en": "Slash/Bash",
+      "pt": "Corte/Pancada",
+      "max_len": 63,
+      "slots": [
+        107
+      ]
+    },
+    {
+      "en": "Followup x4",
+      "pt": "Seguimento x4",
+      "max_len": 63,
+      "slots": [
+        110,
+        200,
+        380
+      ]
+    },
+    {
+      "en": "Blade x4",
+      "pt": "Lâmina x4",
+      "max_len": 63,
+      "slots": [
+        128,
+        188,
+        365
+      ]
+    },
+    {
+      "en": "Blade x12",
+      "pt": "Lâmina x12",
+      "max_len": 63,
+      "slots": [
+        134
+      ]
+    },
+    {
+      "en": "Blade x4 +STR",
+      "pt": "Lâmina x4 +STR",
+      "max_len": 63,
+      "slots": [
+        137,
+        236,
+        413
+      ]
+    },
+    {
+      "en": "Blade x10 +STR",
+      "pt": "Lâmina x10 +STR",
+      "max_len": 63,
+      "slots": [
+        140,
+        149
+      ]
+    },
+    {
+      "en": "Blade x2 +STR",
+      "pt": "Lâmina x2 +STR",
+      "max_len": 63,
+      "slots": [
+        143,
+        407
+      ]
+    },
+    {
+      "en": "Blade x8 +STR",
+      "pt": "Lâmina x8 +STR",
+      "max_len": 63,
+      "slots": [
+        146
+      ]
+    },
+    {
+      "en": "Blade x12 +STR",
+      "pt": "Lâmina x12 +STR",
+      "max_len": 63,
+      "slots": [
+        152
+      ]
+    },
+    {
+      "en": "Blade x1",
+      "pt": "Lâmina x1",
+      "max_len": 63,
+      "slots": [
+        182
+      ]
+    },
+    {
+      "en": "Blunt x2",
+      "pt": "Impacto x2",
+      "max_len": 63,
+      "slots": [
+        185,
+        272,
+        542
+      ]
+    },
+    {
+      "en": "Slash/Lance",
+      "pt": "Corte/Perfurar",
+      "max_len": 63,
+      "slots": [
+        191
+      ]
+    },
+    {
+      "en": "Air Blade x2",
+      "pt": "Lâmina Aérea x2",
+      "max_len": 63,
+      "slots": [
+        206
+      ]
+    },
+    {
+      "en": "Air Followup x3",
+      "pt": "Seguimento Aéreo x3",
+      "max_len": 63,
+      "slots": [
+        212
+      ]
+    },
+    {
+      "en": "Morte Combo 1",
+      "pt": "Combo de Morte 1",
+      "max_len": 63,
+      "slots": [
+        217
+      ]
+    },
+    {
+      "en": "Strike x3",
+      "pt": "Golpe x3",
+      "max_len": 63,
+      "slots": [
+        218
+      ]
+    },
+    {
+      "en": "Morte Combo 2",
+      "pt": "Combo de Morte 2",
+      "max_len": 63,
+      "slots": [
+        220
+      ]
+    },
+    {
+      "en": "Strike x6",
+      "pt": "Golpe x6",
+      "max_len": 63,
+      "slots": [
+        221
+      ]
+    },
+    {
+      "en": "Morte Combo 3",
+      "pt": "Combo de Morte 3",
+      "max_len": 63,
+      "slots": [
+        223
+      ]
+    },
+    {
+      "en": "Strike x7",
+      "pt": "Golpe x7",
+      "max_len": 63,
+      "slots": [
+        224
+      ]
+    },
+    {
+      "en": "Morte Combo 4",
+      "pt": "Combo de Morte 4",
+      "max_len": 63,
+      "slots": [
+        226
+      ]
+    },
+    {
+      "en": "Blade x1 +STR",
+      "pt": "Lâmina x1 +STR",
+      "max_len": 63,
+      "slots": [
+        227
+      ]
+    },
+    {
+      "en": "Morte Combo 5",
+      "pt": "Combo de Morte 5",
+      "max_len": 63,
+      "slots": [
+        229
+      ]
+    },
+    {
+      "en": "Strike x3 + STR",
+      "pt": "Golpe x3 + STR",
+      "max_len": 63,
+      "slots": [
+        230,
+        239
+      ]
+    },
+    {
+      "en": "Morte Combo 6",
+      "pt": "Combo de Morte 6",
+      "max_len": 63,
+      "slots": [
+        232
+      ]
+    },
+    {
+      "en": "Blunt x2 +STR",
+      "pt": "Impacto x2 +STR",
+      "max_len": 63,
+      "slots": [
+        233,
+        317,
+        587
+      ]
+    },
+    {
+      "en": "Morte Combo 7",
+      "pt": "Combo de Morte 7",
+      "max_len": 63,
+      "slots": [
+        235
+      ]
+    },
+    {
+      "en": "Morte Combo 8",
+      "pt": "Combo de Morte 8",
+      "max_len": 63,
+      "slots": [
+        238
+      ]
+    },
+    {
+      "en": "Morte Combo 9",
+      "pt": "Combo de Morte 9",
+      "max_len": 63,
+      "slots": [
+        241
+      ]
+    },
+    {
+      "en": "Strike x7 + STR",
+      "pt": "Golpe x7 + STR",
+      "max_len": 63,
+      "slots": [
+        242
+      ]
+    },
+    {
+      "en": "Blunt x4",
+      "pt": "Impacto x4",
+      "max_len": 63,
+      "slots": [
+        275,
+        545
+      ]
+    },
+    {
+      "en": "Blunt x6",
+      "pt": "Impacto x6",
+      "max_len": 63,
+      "slots": [
+        278,
+        308,
+        548,
+        578
+      ]
+    },
+    {
+      "en": "Crush/Bash",
+      "pt": "Esmagar/Pancada",
+      "max_len": 63,
+      "slots": [
+        281,
+        371,
+        464,
+        557
+      ]
+    },
+    {
+      "en": "Crush/KO",
+      "pt": "Esmagar/KO",
+      "max_len": 63,
+      "slots": [
+        284,
+        377,
+        554
+      ]
+    },
+    {
+      "en": "Crush/Toss",
+      "pt": "Esmagar/Arremesso",
+      "max_len": 63,
+      "slots": [
+        287,
+        467,
+        551
+      ]
+    },
+    {
+      "en": "Followup x3",
+      "pt": "Seguimento x3",
+      "max_len": 63,
+      "slots": [
+        290
+      ]
+    },
+    {
+      "en": "Air Blunt x4",
+      "pt": "Impacto Aéreo x4",
+      "max_len": 63,
+      "slots": [
+        296
+      ]
+    },
+    {
+      "en": "Air Crush/KO",
+      "pt": "Esmagar Aéreo/KO",
+      "max_len": 63,
+      "slots": [
+        299,
+        389,
+        479,
+        569
+      ]
+    },
+    {
+      "en": "Blunt x10",
+      "pt": "Impacto x10",
+      "max_len": 63,
+      "slots": [
+        311,
+        581
+      ]
+    },
+    {
+      "en": "Blunt x12",
+      "pt": "Impacto x12",
+      "max_len": 63,
+      "slots": [
+        314,
+        584
+      ]
+    },
+    {
+      "en": "Blunt x6 +STR",
+      "pt": "Impacto x6 +STR",
+      "max_len": 63,
+      "slots": [
+        320,
+        326,
+        590,
+        596
+      ]
+    },
+    {
+      "en": "Blunt x4 +STR",
+      "pt": "Impacto x4 +STR",
+      "max_len": 63,
+      "slots": [
+        323,
+        593
+      ]
+    },
+    {
+      "en": "Blunt x10 +STR",
+      "pt": "Impacto x10 +STR",
+      "max_len": 63,
+      "slots": [
+        329,
+        599
+      ]
+    },
+    {
+      "en": "Blunt x12 +STR",
+      "pt": "Impacto x12 +STR",
+      "max_len": 63,
+      "slots": [
+        332,
+        602
+      ]
+    },
+    {
+      "en": "Crush",
+      "pt": "Esmagar",
+      "max_len": 63,
+      "slots": [
+        374,
+        461
+      ]
+    },
+    {
+      "en": "Naja Combo 1",
+      "pt": "Combo de Naja 1",
+      "max_len": 63,
+      "slots": [
+        397
+      ]
+    },
+    {
+      "en": "Blade x6",
+      "pt": "Lâmina x6",
+      "max_len": 63,
+      "slots": [
+        398
+      ]
+    },
+    {
+      "en": "Naja Combo 2",
+      "pt": "Combo de Naja 2",
+      "max_len": 63,
+      "slots": [
+        400
+      ]
+    },
+    {
+      "en": "Blade x7",
+      "pt": "Lâmina x7",
+      "max_len": 63,
+      "slots": [
+        401
+      ]
+    },
+    {
+      "en": "Naja Combo 3",
+      "pt": "Combo de Naja 3",
+      "max_len": 63,
+      "slots": [
+        403
+      ]
+    },
+    {
+      "en": "Blade x9",
+      "pt": "Lâmina x9",
+      "max_len": 63,
+      "slots": [
+        404
+      ]
+    },
+    {
+      "en": "Naja Combo 4",
+      "pt": "Combo de Naja 4",
+      "max_len": 63,
+      "slots": [
+        406
+      ]
+    },
+    {
+      "en": "Naja Combo 5",
+      "pt": "Combo de Naja 5",
+      "max_len": 63,
+      "slots": [
+        409
+      ]
+    },
+    {
+      "en": "Blade x6 +STR",
+      "pt": "Lâmina x6 +STR",
+      "max_len": 63,
+      "slots": [
+        410
+      ]
+    },
+    {
+      "en": "Naja Combo 6",
+      "pt": "Combo de Naja 6",
+      "max_len": 63,
+      "slots": [
+        412
+      ]
+    },
+    {
+      "en": "Naja Combo 7",
+      "pt": "Combo de Naja 7",
+      "max_len": 63,
+      "slots": [
+        415
+      ]
+    },
+    {
+      "en": "Blade x3 +STR",
+      "pt": "Lâmina x3 +STR",
+      "max_len": 63,
+      "slots": [
+        416
+      ]
+    },
+    {
+      "en": "Naja Combo 8",
+      "pt": "Combo de Naja 8",
+      "max_len": 63,
+      "slots": [
+        418
+      ]
+    },
+    {
+      "en": "Blade x7 +STR",
+      "pt": "Lâmina x7 +STR",
+      "max_len": 63,
+      "slots": [
+        419
+      ]
+    },
+    {
+      "en": "Naja Combo 9",
+      "pt": "Combo de Naja 9",
+      "max_len": 63,
+      "slots": [
+        421
+      ]
+    },
+    {
+      "en": "Blade x9 +STR",
+      "pt": "Lâmina x9 +STR",
+      "max_len": 63,
+      "slots": [
+        422
+      ]
+    },
+    {
+      "en": "Gun x3",
+      "pt": "Tiro x3",
+      "max_len": 63,
+      "slots": [
+        452
+      ]
+    },
+    {
+      "en": "Gun x6",
+      "pt": "Tiro x6",
+      "max_len": 63,
+      "slots": [
+        455
+      ]
+    },
+    {
+      "en": "Gun x8",
+      "pt": "Tiro x8",
+      "max_len": 63,
+      "slots": [
+        458
+      ]
+    },
+    {
+      "en": "Followup x5",
+      "pt": "Seguimento x5",
+      "max_len": 63,
+      "slots": [
+        470,
+        572
+      ]
+    },
+    {
+      "en": "Air Gun x6",
+      "pt": "Tiro Aéreo x6",
+      "max_len": 63,
+      "slots": [
+        476
+      ]
+    },
+    {
+      "en": "Air Followup x8",
+      "pt": "Seguimento Aéreo x8",
+      "max_len": 63,
+      "slots": [
+        482
+      ]
+    },
+    {
+      "en": "Gun x9",
+      "pt": "Tiro x9",
+      "max_len": 63,
+      "slots": [
+        488
+      ]
+    },
+    {
+      "en": "Gun x14",
+      "pt": "Tiro x14",
+      "max_len": 63,
+      "slots": [
+        491
+      ]
+    },
+    {
+      "en": "Gun x17",
+      "pt": "Tiro x17",
+      "max_len": 63,
+      "slots": [
+        494
+      ]
+    },
+    {
+      "en": "Gun x3 +STR",
+      "pt": "Tiro x3 +STR",
+      "max_len": 63,
+      "slots": [
+        497
+      ]
+    },
+    {
+      "en": "Gun x9 +STR",
+      "pt": "Tiro x9 +STR",
+      "max_len": 63,
+      "slots": [
+        500
+      ]
+    },
+    {
+      "en": "Gun x6 +STR",
+      "pt": "Tiro x6 +STR",
+      "max_len": 63,
+      "slots": [
+        503
+      ]
+    },
+    {
+      "en": "Gun x8 +STR",
+      "pt": "Tiro x8 +STR",
+      "max_len": 63,
+      "slots": [
+        506
+      ]
+    },
+    {
+      "en": "Gun x14 +STR",
+      "pt": "Tiro x14 +STR",
+      "max_len": 63,
+      "slots": [
+        509
+      ]
+    },
+    {
+      "en": "Gun x17 +STR",
+      "pt": "Tiro x17 +STR",
+      "max_len": 63,
+      "slots": [
+        512
+      ]
+    },
+    {
+      "en": "Followup x8",
+      "pt": "Seguimento x8",
+      "max_len": 63,
+      "slots": [
+        560
+      ]
+    },
+    {
+      "en": "Air Blunt x3",
+      "pt": "Impacto Aéreo x3",
+      "max_len": 63,
+      "slots": [
+        566
+      ]
+    },
+    {
+      "en": "Special Attack 1",
+      "pt": "Ataque Especial 1",
+      "max_len": 63,
+      "slots": [
+        648,
+        738,
+        828,
+        1098,
+        1158
+      ]
+    },
+    {
+      "en": "Smack Down!",
+      "pt": "Golpe Demolidor!",
+      "max_len": 63,
+      "slots": [
+        660
+      ]
+    },
+    {
+      "en": "Smash!",
+      "pt": "Esmagar!",
+      "max_len": 63,
+      "slots": [
+        666,
+        669
+      ]
+    },
+    {
+      "en": "Die, Scum!",
+      "pt": "Morra, Escória!",
+      "max_len": 63,
+      "slots": [
+        672
+      ]
+    },
+    {
+      "en": "Die, Weakling!",
+      "pt": "Morra, Fracote!",
+      "max_len": 63,
+      "slots": [
+        675
+      ]
+    },
+    {
+      "en": "Drinking Wolf",
+      "pt": "Lobo Sedento",
+      "max_len": 63,
+      "slots": [
+        678
+      ]
+    },
+    {
+      "en": "Cavat",
+      "pt": "Cavat",
+      "max_len": 63,
+      "slots": [
+        750
+      ]
+    },
+    {
+      "en": "Verba",
+      "pt": "Verba",
+      "max_len": 63,
+      "slots": [
+        756
+      ]
+    },
+    {
+      "en": "Stella Aurea",
+      "pt": "Stella Aurea",
+      "max_len": 63,
+      "slots": [
+        762
+      ]
+    },
+    {
+      "en": "The Creator 2 Followup/Golden Star",
+      "pt": "O Criador 2 Seg./Estrela Dourada",
+      "max_len": 63,
+      "slots": [
+        763
+      ]
+    },
+    {
+      "en": "Domus Aurea",
+      "pt": "Domus Aurea",
+      "max_len": 63,
+      "slots": [
+        765
+      ]
+    },
+    {
+      "en": "The Creator 2 Followup/Golden Palace",
+      "pt": "O Criador 2 Seg./Palácio Dourado",
+      "max_len": 63,
+      "slots": [
+        766
+      ]
+    },
+    {
+      "en": "Noli Me Tangere",
+      "pt": "Noli Me Tangere",
+      "max_len": 63,
+      "slots": [
+        768
+      ]
+    },
+    {
+      "en": "The Creator 2/Touch Me Not",
+      "pt": "O Criador 2/Não Me Toque",
+      "max_len": 63,
+      "slots": [
+        769
+      ]
+    },
+    {
+      "en": "Upheave",
+      "pt": "Abalo Sísmico",
+      "max_len": 63,
+      "slots": [
+        786,
+        1740,
+        1758,
+        1761
+      ]
+    },
+    {
+      "en": "Tidal Wave",
+      "pt": "Maremoto",
+      "max_len": 63,
+      "slots": [
+        792
+      ]
+    },
+    {
+      "en": "Blue Gazer",
+      "pt": "Olhar Azul",
+      "max_len": 63,
+      "slots": [
+        798
+      ]
+    },
+    {
+      "en": "Whirlwind",
+      "pt": "Redemoinho",
+      "max_len": 63,
+      "slots": [
+        840
+      ]
+    },
+    {
+      "en": "Tornado Frenzy",
+      "pt": "Frenesi Tornado",
+      "max_len": 63,
+      "slots": [
+        846
+      ]
+    },
+    {
+      "en": "Sonic Dive",
+      "pt": "Mergulho Sônico",
+      "max_len": 63,
+      "slots": [
+        852,
+        1908,
+        1926
+      ]
+    },
+    {
+      "en": "Mach Break",
+      "pt": "Quebra Mach",
+      "max_len": 63,
+      "slots": [
+        855
+      ]
+    },
+    {
+      "en": "Tempest Queen",
+      "pt": "Rainha da Tempestade",
+      "max_len": 63,
+      "slots": [
+        858
+      ]
+    },
+    {
+      "en": "Fist of Rage",
+      "pt": "Punho da Raiva",
+      "max_len": 63,
+      "slots": [
+        876
+      ]
+    },
+    {
+      "en": "Fist of Anger",
+      "pt": "Punho da Fúria",
+      "max_len": 63,
+      "slots": [
+        879
+      ]
+    },
+    {
+      "en": "Golden Earth-Strong Arm 1",
+      "pt": "Terra Dourada-Braço Forte 1",
+      "max_len": 63,
+      "slots": [
+        880
+      ]
+    },
+    {
+      "en": "Fist of Wrath",
+      "pt": "Punho da Ira",
+      "max_len": 63,
+      "slots": [
+        882
+      ]
+    },
+    {
+      "en": "Cataclysm",
+      "pt": "Cataclismo",
+      "max_len": 63,
+      "slots": [
+        888
+      ]
+    },
+    {
+      "en": "Hind Kick",
+      "pt": "Coice Traseiro",
+      "max_len": 63,
+      "slots": [
+        900
+      ]
+    },
+    {
+      "en": "Bloody Nose",
+      "pt": "Nariz Sangrento",
+      "max_len": 63,
+      "slots": [
+        906
+      ]
+    },
+    {
+      "en": "Crazed Charge",
+      "pt": "Investida Insana",
+      "max_len": 63,
+      "slots": [
+        912
+      ]
+    },
+    {
+      "en": "Crazed Leap",
+      "pt": "Salto Insano",
+      "max_len": 63,
+      "slots": [
+        915
+      ]
+    },
+    {
+      "en": "Gorge",
+      "pt": "Devorar",
+      "max_len": 63,
+      "slots": [
+        918
+      ]
+    },
+    {
+      "en": "Envenom",
+      "pt": "Envenenar",
+      "max_len": 63,
+      "slots": [
+        930
+      ]
+    },
+    {
+      "en": "Shoulder Ram",
+      "pt": "Ombrada",
+      "max_len": 63,
+      "slots": [
+        936
+      ]
+    },
+    {
+      "en": "Mad Press",
+      "pt": "Prensa Insana",
+      "max_len": 63,
+      "slots": [
+        942
+      ]
+    },
+    {
+      "en": "Mad Skewer",
+      "pt": "Espeto Insano",
+      "max_len": 63,
+      "slots": [
+        945
+      ]
+    },
+    {
+      "en": "Mad Shake",
+      "pt": "Abalo Insano",
+      "max_len": 63,
+      "slots": [
+        948
+      ]
+    },
+    {
+      "en": "Spinning Claws",
+      "pt": "Garras Giratórias",
+      "max_len": 63,
+      "slots": [
+        960
+      ]
+    },
+    {
+      "en": "Whirlwind Claws",
+      "pt": "Garras Redemoinho",
+      "max_len": 63,
+      "slots": [
+        963
+      ]
+    },
+    {
+      "en": "Demon Fangs",
+      "pt": "Presas Demoníacas",
+      "max_len": 63,
+      "slots": [
+        966
+      ]
+    },
+    {
+      "en": "Angel Fangs",
+      "pt": "Presas Angelicais",
+      "max_len": 63,
+      "slots": [
+        972
+      ]
+    },
+    {
+      "en": "Rabid Fangs",
+      "pt": "Presas Raivosas",
+      "max_len": 63,
+      "slots": [
+        975
+      ]
+    },
+    {
+      "en": "Phantom Fangs",
+      "pt": "Presas Fantasmas",
+      "max_len": 63,
+      "slots": [
+        978
+      ]
+    },
+    {
+      "en": "Double Hammer",
+      "pt": "Martelo Duplo",
+      "max_len": 63,
+      "slots": [
+        990
+      ]
+    },
+    {
+      "en": "Megaton Press",
+      "pt": "Prensa Megaton",
+      "max_len": 63,
+      "slots": [
+        996
+      ]
+    },
+    {
+      "en": "Double Impact",
+      "pt": "Impacto Duplo",
+      "max_len": 63,
+      "slots": [
+        1002
+      ]
+    },
+    {
+      "en": "Mighty Impact",
+      "pt": "Impacto Poderoso",
+      "max_len": 63,
+      "slots": [
+        1008,
+        2334,
+        2352
+      ]
+    },
+    {
+      "en": "Double Claw",
+      "pt": "Garra Dupla",
+      "max_len": 63,
+      "slots": [
+        1020,
+        1878
+      ]
+    },
+    {
+      "en": "Hell Claw",
+      "pt": "Garra Infernal",
+      "max_len": 63,
+      "slots": [
+        1026
+      ]
+    },
+    {
+      "en": "Hell Twist",
+      "pt": "Torção Infernal",
+      "max_len": 63,
+      "slots": [
+        1032
+      ]
+    },
+    {
+      "en": "Sky Burial",
+      "pt": "Sepultura Celeste",
+      "max_len": 63,
+      "slots": [
+        1035
+      ]
+    },
+    {
+      "en": "Air Raid",
+      "pt": "Ataque Aéreo",
+      "max_len": 63,
+      "slots": [
+        1038
+      ]
+    },
+    {
+      "en": "Queen's Scolding",
+      "pt": "Bronca da Rainha",
+      "max_len": 63,
+      "slots": [
+        1050
+      ]
+    },
+    {
+      "en": "Queen's Sport",
+      "pt": "Esporte da Rainha",
+      "max_len": 63,
+      "slots": [
+        1056
+      ]
+    },
+    {
+      "en": "Queen's Cooking",
+      "pt": "Culinária da Rainha",
+      "max_len": 63,
+      "slots": [
+        1062
+      ]
+    },
+    {
+      "en": "Queen's Meal",
+      "pt": "Refeição da Rainha",
+      "max_len": 63,
+      "slots": [
+        1065
+      ]
+    },
+    {
+      "en": "Queen's Allure",
+      "pt": "Encanto da Rainha",
+      "max_len": 63,
+      "slots": [
+        1068
+      ]
+    },
+    {
+      "en": "Double Smash",
+      "pt": "Esmagamento Duplo",
+      "max_len": 63,
+      "slots": [
+        1110
+      ]
+    },
+    {
+      "en": "Double Cannon",
+      "pt": "Canhão Duplo",
+      "max_len": 63,
+      "slots": [
+        1116
+      ]
+    },
+    {
+      "en": "Volcrush",
+      "pt": "Vulcão Esmagador",
+      "max_len": 63,
+      "slots": [
+        1122
+      ]
+    },
+    {
+      "en": "Volcannon",
+      "pt": "Vulcanhão",
+      "max_len": 63,
+      "slots": [
+        1125
+      ]
+    },
+    {
+      "en": "Volcano",
+      "pt": "Vulcão",
+      "max_len": 63,
+      "slots": [
+        1128
+      ]
+    },
+    {
+      "en": "Double Blow",
+      "pt": "Golpe Duplo",
+      "max_len": 63,
+      "slots": [
+        1170
+      ]
+    },
+    {
+      "en": "Jet Uppercut",
+      "pt": "Gancho a Jato",
+      "max_len": 63,
+      "slots": [
+        1176
+      ]
+    },
+    {
+      "en": "Boost Knuckle",
+      "pt": "Punho Propulsor",
+      "max_len": 63,
+      "slots": [
+        1182
+      ]
+    },
+    {
+      "en": "Feather Storm",
+      "pt": "Tempestade de Penas",
+      "max_len": 63,
+      "slots": [
+        1185
+      ]
+    },
+    {
+      "en": "Dark Abyss",
+      "pt": "Abismo Sombrio",
+      "max_len": 63,
+      "slots": [
+        1188
+      ]
+    },
+    {
+      "en": "Upper Slash",
+      "pt": "Corte Ascendente",
+      "max_len": 63,
+      "slots": [
+        1236,
+        1254,
+        1272
+      ]
+    },
+    {
+      "en": "Charging Thrust",
+      "pt": "Estocada Veloz",
+      "max_len": 63,
+      "slots": [
+        1242,
+        1260,
+        1278
+      ]
+    },
+    {
+      "en": "Wild Swing",
+      "pt": "Golpe Selvagem",
+      "max_len": 63,
+      "slots": [
+        1245,
+        1263,
+        1281
+      ]
+    },
+    {
+      "en": "Whirlwind Blade",
+      "pt": "Lâmina Redemoinho",
+      "max_len": 63,
+      "slots": [
+        1284,
+        1302
+      ]
+    },
+    {
+      "en": "Rising Dragon",
+      "pt": "Dragão Ascendente",
+      "max_len": 63,
+      "slots": [
+        1290,
+        1308
+      ]
+    },
+    {
+      "en": "Gale Blade",
+      "pt": "Lâmina Vendaval",
+      "max_len": 63,
+      "slots": [
+        1296,
+        1314
+      ]
+    },
+    {
+      "en": "Hammer Throw",
+      "pt": "Arremesso de Martelo",
+      "max_len": 63,
+      "slots": [
+        1332,
+        1350,
+        1368
+      ]
+    },
+    {
+      "en": "Salvation Committee Special Followup/Grd",
+      "pt": "Comitê de Salvação Esp. Seg./Solo",
+      "max_len": 63,
+      "slots": [
+        1333
+      ]
+    },
+    {
+      "en": "Air Rush",
+      "pt": "Investida Aérea",
+      "max_len": 63,
+      "slots": [
+        1335,
+        1353,
+        1371
+      ]
+    },
+    {
+      "en": "Salvation Committee Captain Followup/Grd",
+      "pt": "Capitão do Comitê de Salvação Seg./Solo",
+      "max_len": 63,
+      "slots": [
+        1351
+      ]
+    },
+    {
+      "en": "Salvation Committee Soldier Followup/Grd",
+      "pt": "Soldado do Comitê de Salvação Seg./Solo",
+      "max_len": 63,
+      "slots": [
+        1369
+      ]
+    },
+    {
+      "en": "Hammer Whirlwind",
+      "pt": "Martelo Redemoinho",
+      "max_len": 63,
+      "slots": [
+        1374
+      ]
+    },
+    {
+      "en": "Hammer Bash",
+      "pt": "Martelada",
+      "max_len": 63,
+      "slots": [
+        1380,
+        1398,
+        1416
+      ]
+    },
+    {
+      "en": "Piercing Flash",
+      "pt": "Clarão Perfurante",
+      "max_len": 63,
+      "slots": [
+        1386,
+        1404,
+        1422
+      ]
+    },
+    {
+      "en": "Feral Soldier (Strongest) Followup/Grd",
+      "pt": "Soldado Feral (Mais Forte) Seg./Solo",
+      "max_len": 63,
+      "slots": [
+        1387
+      ]
+    },
+    {
+      "en": "Wild Hammer",
+      "pt": "Martelo Selvagem",
+      "max_len": 63,
+      "slots": [
+        1392
+      ]
+    },
+    {
+      "en": "Combo Hammer",
+      "pt": "Martelo em Combo",
+      "max_len": 63,
+      "slots": [
+        1410
+      ]
+    },
+    {
+      "en": "Triple Poison",
+      "pt": "Veneno Triplo",
+      "max_len": 63,
+      "slots": [
+        1428
+      ]
+    },
+    {
+      "en": "Triple Stun",
+      "pt": "Atordoamento Triplo",
+      "max_len": 63,
+      "slots": [
+        1431
+      ]
+    },
+    {
+      "en": "Toad Kick",
+      "pt": "Chute de Sapo",
+      "max_len": 63,
+      "slots": [
+        1434,
+        1452,
+        1470
+      ]
+    },
+    {
+      "en": "Fin Attack",
+      "pt": "Ataque de Barbatana",
+      "max_len": 63,
+      "slots": [
+        1440,
+        1458,
+        1476
+      ]
+    },
+    {
+      "en": "Triple Tongue",
+      "pt": "Língua Tripla",
+      "max_len": 63,
+      "slots": [
+        1446
+      ]
+    },
+    {
+      "en": "Combo Lash",
+      "pt": "Chicotada em Combo",
+      "max_len": 63,
+      "slots": [
+        1464
+      ]
+    },
+    {
+      "en": "Double Tail",
+      "pt": "Cauda Dupla",
+      "max_len": 63,
+      "slots": [
+        1482
+      ]
+    },
+    {
+      "en": "Chaos Fang",
+      "pt": "Presa do Caos",
+      "max_len": 63,
+      "slots": [
+        1485
+      ]
+    },
+    {
+      "en": "Hell Fang",
+      "pt": "Presa Infernal",
+      "max_len": 63,
+      "slots": [
+        1488,
+        1851
+      ]
+    },
+    {
+      "en": "Stone Fang",
+      "pt": "Presa de Pedra",
+      "max_len": 63,
+      "slots": [
+        1491,
+        1521
+      ]
+    },
+    {
+      "en": "Hell Stamp",
+      "pt": "Pisoteio Infernal",
+      "max_len": 63,
+      "slots": [
+        1494
+      ]
+    },
+    {
+      "en": "Death Tail",
+      "pt": "Cauda Mortal",
+      "max_len": 63,
+      "slots": [
+        1518,
+        1599
+      ]
+    },
+    {
+      "en": "Death Fang",
+      "pt": "Presa Mortal",
+      "max_len": 63,
+      "slots": [
+        1524,
+        1854
+      ]
+    },
+    {
+      "en": "Venom Fang",
+      "pt": "Presa Venenosa",
+      "max_len": 63,
+      "slots": [
+        1527
+      ]
+    },
+    {
+      "en": "Death Stamp",
+      "pt": "Pisoteio Mortal",
+      "max_len": 63,
+      "slots": [
+        1530
+      ]
+    },
+    {
+      "en": "Hell Spin",
+      "pt": "Giro Infernal",
+      "max_len": 63,
+      "slots": [
+        1536
+      ]
+    },
+    {
+      "en": "Life Eater",
+      "pt": "Devorador de Vida",
+      "max_len": 63,
+      "slots": [
+        1542,
+        2058,
+        2076,
+        2094
+      ]
+    },
+    {
+      "en": "Stamp",
+      "pt": "Pisoteio",
+      "max_len": 63,
+      "slots": [
+        1545
+      ]
+    },
+    {
+      "en": "Hell Crush",
+      "pt": "Esmagamento Infernal",
+      "max_len": 63,
+      "slots": [
+        1548,
+        1602,
+        1620
+      ]
+    },
+    {
+      "en": "Octowhirl",
+      "pt": "Octovórtice",
+      "max_len": 63,
+      "slots": [
+        1554
+      ]
+    },
+    {
+      "en": "Octostamp",
+      "pt": "Octopisoteio",
+      "max_len": 63,
+      "slots": [
+        1560,
+        1578
+      ]
+    },
+    {
+      "en": "Poison Stamp",
+      "pt": "Pisoteio Venenoso",
+      "max_len": 63,
+      "slots": [
+        1563
+      ]
+    },
+    {
+      "en": "Octostrike",
+      "pt": "Octogolpe",
+      "max_len": 63,
+      "slots": [
+        1566
+      ]
+    },
+    {
+      "en": "Octospin",
+      "pt": "Octogiro",
+      "max_len": 63,
+      "slots": [
+        1572
+      ]
+    },
+    {
+      "en": "Tail Flurry",
+      "pt": "Rajada de Cauda",
+      "max_len": 63,
+      "slots": [
+        1590,
+        1608,
+        1626
+      ]
+    },
+    {
+      "en": "Poison Tail",
+      "pt": "Cauda Venenosa",
+      "max_len": 63,
+      "slots": [
+        1596
+      ]
+    },
+    {
+      "en": "Cross Scissors",
+      "pt": "Tesoura Cruzada",
+      "max_len": 63,
+      "slots": [
+        1614,
+        1632
+      ]
+    },
+    {
+      "en": "Sonic Flurry",
+      "pt": "Rajada Sônica",
+      "max_len": 63,
+      "slots": [
+        1644,
+        1662
+      ]
+    },
+    {
+      "en": "Spin Smash",
+      "pt": "Esmagamento Giratório",
+      "max_len": 63,
+      "slots": [
+        1650,
+        1668
+      ]
+    },
+    {
+      "en": "Tornado Spin",
+      "pt": "Giro Tornado",
+      "max_len": 63,
+      "slots": [
+        1656,
+        1674
+      ]
+    },
+    {
+      "en": "Gigaton Uppercut",
+      "pt": "Gancho Gigaton",
+      "max_len": 63,
+      "slots": [
+        1686
+      ]
+    },
+    {
+      "en": "Dash Tackle",
+      "pt": "Investida Veloz",
+      "max_len": 63,
+      "slots": [
+        1692,
+        1710,
+        1728
+      ]
+    },
+    {
+      "en": "Hardhead",
+      "pt": "Cabeça Dura",
+      "max_len": 63,
+      "slots": [
+        1695,
+        1713,
+        1731
+      ]
+    },
+    {
+      "en": "Megaton Uppercut",
+      "pt": "Gancho Megaton",
+      "max_len": 63,
+      "slots": [
+        1704
+      ]
+    },
+    {
+      "en": "Uppercut",
+      "pt": "Gancho",
+      "max_len": 63,
+      "slots": [
+        1722
+      ]
+    },
+    {
+      "en": "Tail Sweep",
+      "pt": "Rasteira de Cauda",
+      "max_len": 63,
+      "slots": [
+        1734,
+        1752
+      ]
+    },
+    {
+      "en": "Body Slam",
+      "pt": "Golpe Corporal",
+      "max_len": 63,
+      "slots": [
+        1746,
+        1764
+      ]
+    },
+    {
+      "en": "Horn Scissors",
+      "pt": "Tesoura de Chifre",
+      "max_len": 63,
+      "slots": [
+        1788
+      ]
+    },
+    {
+      "en": "Stone Horn",
+      "pt": "Chifre de Pedra",
+      "max_len": 63,
+      "slots": [
+        1791
+      ]
+    },
+    {
+      "en": "Great Horn",
+      "pt": "Grande Chifre",
+      "max_len": 63,
+      "slots": [
+        1794
+      ]
+    },
+    {
+      "en": "Horn Strike",
+      "pt": "Chifrada",
+      "max_len": 63,
+      "slots": [
+        1800
+      ]
+    },
+    {
+      "en": "Flurry Claw",
+      "pt": "Garra Veloz",
+      "max_len": 63,
+      "slots": [
+        1842,
+        1860
+      ]
+    },
+    {
+      "en": "Stun Claw",
+      "pt": "Garra Atordoante",
+      "max_len": 63,
+      "slots": [
+        1845
+      ]
+    },
+    {
+      "en": "Hell Strike",
+      "pt": "Golpe Infernal",
+      "max_len": 63,
+      "slots": [
+        1857,
+        1875,
+        1893
+      ]
+    },
+    {
+      "en": "Venom Claw",
+      "pt": "Garra Venenosa",
+      "max_len": 63,
+      "slots": [
+        1863
+      ]
+    },
+    {
+      "en": "Wild Fang",
+      "pt": "Presa Selvagem",
+      "max_len": 63,
+      "slots": [
+        1869,
+        1887
+      ]
+    },
+    {
+      "en": "Spin Attack",
+      "pt": "Ataque Giratório",
+      "max_len": 63,
+      "slots": [
+        1896,
+        1914,
+        1932
+      ]
+    },
+    {
+      "en": "Poison Needle",
+      "pt": "Agulha Venenosa",
+      "max_len": 63,
+      "slots": [
+        1902,
+        1920
+      ]
+    },
+    {
+      "en": "Needle",
+      "pt": "Agulha",
+      "max_len": 63,
+      "slots": [
+        1905
+      ]
+    },
+    {
+      "en": "Winged Insect (Strongest) Followup/Grd",
+      "pt": "Inseto Alado (Mais Forte) Seg./Solo",
+      "max_len": 63,
+      "slots": [
+        1909
+      ]
+    },
+    {
+      "en": "Stun Needle",
+      "pt": "Agulha Atordoante",
+      "max_len": 63,
+      "slots": [
+        1923
+      ]
+    },
+    {
+      "en": "Tail Attack",
+      "pt": "Ataque de Cauda",
+      "max_len": 63,
+      "slots": [
+        1938
+      ]
+    },
+    {
+      "en": "Rampaging Claw",
+      "pt": "Garra Furiosa",
+      "max_len": 63,
+      "slots": [
+        1950,
+        1968
+      ]
+    },
+    {
+      "en": "Spear Crush",
+      "pt": "Lança Esmagadora",
+      "max_len": 63,
+      "slots": [
+        1956,
+        1974
+      ]
+    },
+    {
+      "en": "Stun Spear",
+      "pt": "Lança Atordoante",
+      "max_len": 63,
+      "slots": [
+        1959
+      ]
+    },
+    {
+      "en": "Hell Dive",
+      "pt": "Mergulho Infernal",
+      "max_len": 63,
+      "slots": [
+        1962,
+        1980
+      ]
+    },
+    {
+      "en": "Sleep Spear",
+      "pt": "Lança do Sono",
+      "max_len": 63,
+      "slots": [
+        1971
+      ]
+    },
+    {
+      "en": "Chaos Spear",
+      "pt": "Lança do Caos",
+      "max_len": 63,
+      "slots": [
+        1977
+      ]
+    },
+    {
+      "en": "Binding Spear",
+      "pt": "Lança Aprisionadora",
+      "max_len": 63,
+      "slots": [
+        2004
+      ]
+    },
+    {
+      "en": "Drake Fang",
+      "pt": "Presa de Dragão",
+      "max_len": 63,
+      "slots": [
+        2010,
+        2028
+      ]
+    },
+    {
+      "en": "Spinning Tail",
+      "pt": "Cauda Giratória",
+      "max_len": 63,
+      "slots": [
+        2016,
+        2034
+      ]
+    },
+    {
+      "en": "Flying Dragon (Strongest) Followup/Grd",
+      "pt": "Dragão Voador (Mais Forte) Seg./Solo",
+      "max_len": 63,
+      "slots": [
+        2017
+      ]
+    },
+    {
+      "en": "Soul Attack",
+      "pt": "Ataque da Alma",
+      "max_len": 63,
+      "slots": [
+        2064,
+        2082,
+        2100
+      ]
+    },
+    {
+      "en": "Chaos Soul",
+      "pt": "Alma do Caos",
+      "max_len": 63,
+      "slots": [
+        2067
+      ]
+    },
+    {
+      "en": "Soul Crush",
+      "pt": "Esmagamento da Alma",
+      "max_len": 63,
+      "slots": [
+        2073,
+        2091,
+        2109
+      ]
+    },
+    {
+      "en": "Soul Stamp",
+      "pt": "Pisoteio da Alma",
+      "max_len": 63,
+      "slots": [
+        2085
+      ]
+    },
+    {
+      "en": "Hundred Jabs!",
+      "pt": "Cem Estocadas!",
+      "max_len": 63,
+      "slots": [
+        2112,
+        2130,
+        2148
+      ]
+    },
+    {
+      "en": "Demon Spear!",
+      "pt": "Lança Demoníaca!",
+      "max_len": 63,
+      "slots": [
+        2115
+      ]
+    },
+    {
+      "en": "One-Hit Crush!",
+      "pt": "Esmague Letal!",
+      "max_len": 63,
+      "slots": [
+        2118,
+        2136,
+        2154
+      ]
+    },
+    {
+      "en": "Spirit Crush!",
+      "pt": "Esmagar Espírito!",
+      "max_len": 63,
+      "slots": [
+        2121
+      ]
+    },
+    {
+      "en": "Suicide Jab!",
+      "pt": "Estocada Suicida!",
+      "max_len": 63,
+      "slots": [
+        2124,
+        2142,
+        2160
+      ]
+    },
+    {
+      "en": "Rabbit Soldier (Strongest) Followup/Grd",
+      "pt": "Soldado Coelho (Mais Forte) Seg./Solo",
+      "max_len": 63,
+      "slots": [
+        2125
+      ]
+    },
+    {
+      "en": "Poison Spear!",
+      "pt": "Lança Venenosa!",
+      "max_len": 63,
+      "slots": [
+        2133
+      ]
+    },
+    {
+      "en": "Skill Crush!",
+      "pt": "Esmagar Técnica!",
+      "max_len": 63,
+      "slots": [
+        2139
+      ]
+    },
+    {
+      "en": "War God Strike",
+      "pt": "Golpe do Deus da Guerra",
+      "max_len": 63,
+      "slots": [
+        2166
+      ]
+    },
+    {
+      "en": "War God Kick",
+      "pt": "Chute do Deus da Guerra",
+      "max_len": 63,
+      "slots": [
+        2172
+      ]
+    },
+    {
+      "en": "Flash Shot",
+      "pt": "Tiro Relâmpago",
+      "max_len": 63,
+      "slots": [
+        2175
+      ]
+    },
+    {
+      "en": "War God Shot",
+      "pt": "Tiro do Deus da Guerra",
+      "max_len": 63,
+      "slots": [
+        2178
+      ]
+    },
+    {
+      "en": "Ursa Minor Hero (Strongest) Followup/Grd",
+      "pt": "Herói Ursa Menor (Mais Forte) Seg./Solo",
+      "max_len": 63,
+      "slots": [
+        2179
+      ]
+    },
+    {
+      "en": "Reaper Shot",
+      "pt": "Tiro do Ceifador",
+      "max_len": 63,
+      "slots": [
+        2181
+      ]
+    },
+    {
+      "en": "Tornado Fist",
+      "pt": "Punho Tornado",
+      "max_len": 63,
+      "slots": [
+        2184,
+        2202
+      ]
+    },
+    {
+      "en": "Super Shot",
+      "pt": "Supertiro",
+      "max_len": 63,
+      "slots": [
+        2196,
+        2214
+      ]
+    },
+    {
+      "en": "Ursa Minor Hero (Regular) Followup/Grd",
+      "pt": "Herói Ursa Menor (Comum) Seg./Solo",
+      "max_len": 63,
+      "slots": [
+        2197
+      ]
+    },
+    {
+      "en": "Full Burst",
+      "pt": "Rajada Total",
+      "max_len": 63,
+      "slots": [
+        2220,
+        2238,
+        2256
+      ]
+    },
+    {
+      "en": "Drill Arm",
+      "pt": "Braço Broca",
+      "max_len": 63,
+      "slots": [
+        2226,
+        2244
+      ]
+    },
+    {
+      "en": "Hell Drill",
+      "pt": "Broca Infernal",
+      "max_len": 63,
+      "slots": [
+        2229
+      ]
+    },
+    {
+      "en": "Drill",
+      "pt": "Broca",
+      "max_len": 63,
+      "slots": [
+        2232
+      ]
+    },
+    {
+      "en": "Air Crush",
+      "pt": "Esmagamento Aéreo",
+      "max_len": 63,
+      "slots": [
+        2235,
+        2253,
+        2271
+      ]
+    },
+    {
+      "en": "Stun Drill",
+      "pt": "Broca Atordoante",
+      "max_len": 63,
+      "slots": [
+        2247
+      ]
+    },
+    {
+      "en": "Venom Drill",
+      "pt": "Broca Venenosa",
+      "max_len": 63,
+      "slots": [
+        2250
+      ]
+    },
+    {
+      "en": "Dive Arm",
+      "pt": "Braço Mergulho",
+      "max_len": 63,
+      "slots": [
+        2262
+      ]
+    },
+    {
+      "en": "Shadelimb Tremor",
+      "pt": "Tremor de Galho Sombrio",
+      "max_len": 63,
+      "slots": [
+        2274
+      ]
+    },
+    {
+      "en": "Shadelimb Rebuke",
+      "pt": "Repreensão Sombria",
+      "max_len": 63,
+      "slots": [
+        2280
+      ]
+    },
+    {
+      "en": "Stonewood Curse",
+      "pt": "Maldição da Madeira Pétrea",
+      "max_len": 63,
+      "slots": [
+        2283
+      ]
+    },
+    {
+      "en": "Shadelimb Wrath",
+      "pt": "Ira de Galho Sombrio",
+      "max_len": 63,
+      "slots": [
+        2286
+      ]
+    },
+    {
+      "en": "Vileweed Tremor",
+      "pt": "Tremor de Erva Vil",
+      "max_len": 63,
+      "slots": [
+        2292
+      ]
+    },
+    {
+      "en": "Stoneweed",
+      "pt": "Erva Pétrea",
+      "max_len": 63,
+      "slots": [
+        2295
+      ]
+    },
+    {
+      "en": "Vileweed Rebuke",
+      "pt": "Repreensão de Erva Vil",
+      "max_len": 63,
+      "slots": [
+        2298
+      ]
+    },
+    {
+      "en": "Venomweed",
+      "pt": "Erva Venenosa",
+      "max_len": 63,
+      "slots": [
+        2301
+      ]
+    },
+    {
+      "en": "Vileweed Wrath",
+      "pt": "Ira de Erva Vil",
+      "max_len": 63,
+      "slots": [
+        2304
+      ]
+    },
+    {
+      "en": "Sapling Tremor",
+      "pt": "Tremor de Broto",
+      "max_len": 63,
+      "slots": [
+        2310
+      ]
+    },
+    {
+      "en": "Sapling Rebuke",
+      "pt": "Repreensão de Broto",
+      "max_len": 63,
+      "slots": [
+        2316
+      ]
+    },
+    {
+      "en": "Sapling Wrath",
+      "pt": "Ira de Broto",
+      "max_len": 63,
+      "slots": [
+        2322
+      ]
+    },
+    {
+      "en": "Power Spin",
+      "pt": "Giro Poderoso",
+      "max_len": 63,
+      "slots": [
+        2328,
+        2346
+      ]
+    },
+    {
+      "en": "Stun Hit",
+      "pt": "Golpe Atordoante",
+      "max_len": 63,
+      "slots": [
+        2349
+      ]
+    },
+    {
+      "en": "Venom Strike",
+      "pt": "Golpe Venenoso",
+      "max_len": 63,
+      "slots": [
+        2355
+      ]
+    },
+    {
+      "en": "Heal HP & Stun",
+      "pt": "Cura HP e Atordoar",
+      "max_len": 63,
+      "slots": [
+        2384
+      ]
+    },
+    {
+      "en": "Heal HP & Venom",
+      "pt": "Cura HP e Veneno",
+      "max_len": 63,
+      "slots": [
+        2387
+      ]
+    },
+    {
+      "en": "Heal HP & Debuff",
+      "pt": "Cura HP e Penalid.",
+      "max_len": 63,
+      "slots": [
+        2390,
+        2402,
+        2411,
+        2423,
+        2426,
+        2429
+      ]
+    },
+    {
+      "en": "Heal Minor HP",
+      "pt": "Cura Pouco HP",
+      "max_len": 63,
+      "slots": [
+        2393,
+        2396,
+        2399,
+        2414
+      ]
+    },
+    {
+      "en": "Revive & Heal HP",
+      "pt": "Revive e Cura HP",
+      "max_len": 63,
+      "slots": [
+        2405,
+        2408
+      ]
+    },
+    {
+      "en": "Heal HP",
+      "pt": "Cura HP",
+      "max_len": 63,
+      "slots": [
+        2417
+      ]
+    },
+    {
+      "en": "Heal Major HP",
+      "pt": "Cura Muito HP",
+      "max_len": 63,
+      "slots": [
+        2420
+      ]
+    },
+    {
+      "en": "Regen HP",
+      "pt": "Regen. HP",
+      "max_len": 63,
+      "slots": [
+        2432,
+        2456,
+        2471
+      ]
+    },
+    {
+      "en": "Buff User ATK",
+      "pt": "Aumenta ATK Próprio",
+      "max_len": 63,
+      "slots": [
+        2435
+      ]
+    },
+    {
+      "en": "Buff User AGI",
+      "pt": "Aumenta AGI Própria",
+      "max_len": 63,
+      "slots": [
+        2438
+      ]
+    },
+    {
+      "en": "Buff AGI",
+      "pt": "Aumenta AGI",
+      "max_len": 63,
+      "slots": [
+        2441,
+        2468,
+        2861
+      ]
+    },
+    {
+      "en": "Buff ATK",
+      "pt": "Aumenta ATK",
+      "max_len": 63,
+      "slots": [
+        2444,
+        2450,
+        2462
+      ]
+    },
+    {
+      "en": "Buff DEF",
+      "pt": "Aumenta DEF",
+      "max_len": 63,
+      "slots": [
+        2447,
+        2465
+      ]
+    },
+    {
+      "en": "Buff Stats",
+      "pt": "Aumenta Atributos",
+      "max_len": 63,
+      "slots": [
+        2453,
+        2459
+      ]
+    },
+    {
+      "en": "Cure All Debuffs",
+      "pt": "Cura Penalidades",
+      "max_len": 63,
+      "slots": [
+        2474
+      ]
+    },
+    {
+      "en": "Doom Ward",
+      "pt": "Proteção Ruína",
+      "max_len": 63,
+      "slots": [
+        2477
+      ]
+    },
+    {
+      "en": "Debuff Ward",
+      "pt": "Prot. Penalidades",
+      "max_len": 63,
+      "slots": [
+        2480,
+        2504
+      ]
+    },
+    {
+      "en": "Elemental Ward",
+      "pt": "Prot. Elemental",
+      "max_len": 63,
+      "slots": [
+        2483
+      ]
+    },
+    {
+      "en": "Physical Ward",
+      "pt": "Proteção Física",
+      "max_len": 63,
+      "slots": [
+        2486,
+        2501
+      ]
+    },
+    {
+      "en": "Fire Ward",
+      "pt": "Proteção Fogo",
+      "max_len": 63,
+      "slots": [
+        2489
+      ]
+    },
+    {
+      "en": "Water Ward",
+      "pt": "Proteção Água",
+      "max_len": 63,
+      "slots": [
+        2492
+      ]
+    },
+    {
+      "en": "Attack Ward",
+      "pt": "Proteção Ataques",
+      "max_len": 63,
+      "slots": [
+        2507
+      ]
+    },
+    {
+      "en": "Buff ATK/Morale",
+      "pt": "Aumenta ATK/Moral",
+      "max_len": 63,
+      "slots": [
+        2510
+      ]
+    },
+    {
+      "en": "Haste",
+      "pt": "Pressa",
+      "max_len": 63,
+      "slots": [
+        2513
+      ]
+    },
+    {
+      "en": "Buff AGI/Morale",
+      "pt": "Aumenta AGI/Moral",
+      "max_len": 63,
+      "slots": [
+        2516
+      ]
+    },
+    {
+      "en": "Buff Morale",
+      "pt": "Aumenta Moral",
+      "max_len": 63,
+      "slots": [
+        2519,
+        2543,
+        2546,
+        2549
+      ]
+    },
+    {
+      "en": "Evade Attacks",
+      "pt": "Esquivar Ataques",
+      "max_len": 63,
+      "slots": [
+        2528
+      ]
+    },
+    {
+      "en": "Stealth",
+      "pt": "Furtividade",
+      "max_len": 63,
+      "slots": [
+        2531,
+        2534
+      ]
+    },
+    {
+      "en": "Raise party's morale.",
+      "pt": "Aumenta a moral do grupo.",
+      "max_len": 63,
+      "slots": [
+        2548
+      ]
+    },
+    {
+      "en": "Ray I",
+      "pt": "Raio I",
+      "max_len": 63,
+      "slots": [
+        2574
+      ]
+    },
+    {
+      "en": "Deal non-elemental damage to one target.",
+      "pt": "Causa dano neutro a um alvo.",
+      "max_len": 63,
+      "slots": [
+        2575,
+        2578,
+        2581
+      ]
+    },
+    {
+      "en": "Fixed Damage",
+      "pt": "Dano Fixo",
+      "max_len": 63,
+      "slots": [
+        2576,
+        2579,
+        2582,
+        2585,
+        2588,
+        2591,
+        2888,
+        2939
+      ]
+    },
+    {
+      "en": "Ray II",
+      "pt": "Raio II",
+      "max_len": 63,
+      "slots": [
+        2577
+      ]
+    },
+    {
+      "en": "Ray III",
+      "pt": "Raio III",
+      "max_len": 63,
+      "slots": [
+        2580
+      ]
+    },
+    {
+      "en": "Cannon I",
+      "pt": "Canhão I",
+      "max_len": 63,
+      "slots": [
+        2583
+      ]
+    },
+    {
+      "en": "Deal non-elemental damage to group.",
+      "pt": "Causa dano neutro a um grupo.",
+      "max_len": 63,
+      "slots": [
+        2584,
+        2587,
+        2590
+      ]
+    },
+    {
+      "en": "Cannon II",
+      "pt": "Canhão II",
+      "max_len": 63,
+      "slots": [
+        2586
+      ]
+    },
+    {
+      "en": "Cannon III",
+      "pt": "Canhão III",
+      "max_len": 63,
+      "slots": [
+        2589
+      ]
+    },
+    {
+      "en": "Water I",
+      "pt": "Água I",
+      "max_len": 63,
+      "slots": [
+        2592
+      ]
+    },
+    {
+      "en": "Deal water damage to one target.",
+      "pt": "Causa dano de Água a um alvo.",
+      "max_len": 63,
+      "slots": [
+        2593,
+        2596,
+        2599,
+        2611,
+        2614,
+        2617
+      ]
+    },
+    {
+      "en": "Water Damage",
+      "pt": "Dano de Água",
+      "max_len": 63,
+      "slots": [
+        2594,
+        2597,
+        2600,
+        2603,
+        2606,
+        2609,
+        2738
+      ]
+    },
+    {
+      "en": "Water II",
+      "pt": "Água II",
+      "max_len": 63,
+      "slots": [
+        2595
+      ]
+    },
+    {
+      "en": "Water III",
+      "pt": "Água III",
+      "max_len": 63,
+      "slots": [
+        2598
+      ]
+    },
+    {
+      "en": "Flood I",
+      "pt": "Dilúvio I",
+      "max_len": 63,
+      "slots": [
+        2601
+      ]
+    },
+    {
+      "en": "Deal water damage to group.",
+      "pt": "Causa dano de Água a um grupo.",
+      "max_len": 63,
+      "slots": [
+        2602,
+        2605,
+        2608,
+        2620,
+        2623,
+        2626
+      ]
+    },
+    {
+      "en": "Flood II",
+      "pt": "Dilúvio II",
+      "max_len": 63,
+      "slots": [
+        2604
+      ]
+    },
+    {
+      "en": "Flood III",
+      "pt": "Dilúvio III",
+      "max_len": 63,
+      "slots": [
+        2607
+      ]
+    },
+    {
+      "en": "Ice I",
+      "pt": "Gelo I",
+      "max_len": 63,
+      "slots": [
+        2610
+      ]
+    },
+    {
+      "en": "Water & Stun",
+      "pt": "Água e Atordoar",
+      "max_len": 63,
+      "slots": [
+        2612,
+        2615,
+        2618
+      ]
+    },
+    {
+      "en": "Ice II",
+      "pt": "Gelo II",
+      "max_len": 63,
+      "slots": [
+        2613
+      ]
+    },
+    {
+      "en": "Ice III",
+      "pt": "Gelo III",
+      "max_len": 63,
+      "slots": [
+        2616
+      ]
+    },
+    {
+      "en": "Freeze I",
+      "pt": "Congelar I",
+      "max_len": 63,
+      "slots": [
+        2619
+      ]
+    },
+    {
+      "en": "Water & Sleep",
+      "pt": "Água e Sono",
+      "max_len": 63,
+      "slots": [
+        2621,
+        2624,
+        2627,
+        2780
+      ]
+    },
+    {
+      "en": "Freeze II",
+      "pt": "Congelar II",
+      "max_len": 63,
+      "slots": [
+        2622
+      ]
+    },
+    {
+      "en": "Freeze III",
+      "pt": "Congelar III",
+      "max_len": 63,
+      "slots": [
+        2625
+      ]
+    },
+    {
+      "en": "Fire I",
+      "pt": "Fogo I",
+      "max_len": 63,
+      "slots": [
+        2628
+      ]
+    },
+    {
+      "en": "Deal fire damage to one target.",
+      "pt": "Causa dano de Fogo a um alvo.",
+      "max_len": 63,
+      "slots": [
+        2629,
+        2632,
+        2635,
+        2647,
+        2650,
+        2653
+      ]
+    },
+    {
+      "en": "Fire Damage",
+      "pt": "Dano de Fogo",
+      "max_len": 63,
+      "slots": [
+        2630,
+        2633,
+        2636,
+        2639,
+        2642,
+        2645,
+        2741,
+        2765
+      ]
+    },
+    {
+      "en": "Fire II",
+      "pt": "Fogo II",
+      "max_len": 63,
+      "slots": [
+        2631
+      ]
+    },
+    {
+      "en": "Fire III",
+      "pt": "Fogo III",
+      "max_len": 63,
+      "slots": [
+        2634
+      ]
+    },
+    {
+      "en": "Flame I",
+      "pt": "Chama I",
+      "max_len": 63,
+      "slots": [
+        2637
+      ]
+    },
+    {
+      "en": "Deal fire damage to group.",
+      "pt": "Causa dano de Fogo a um grupo.",
+      "max_len": 63,
+      "slots": [
+        2638,
+        2641,
+        2644,
+        2656,
+        2659,
+        2662
+      ]
+    },
+    {
+      "en": "Flame II",
+      "pt": "Chama II",
+      "max_len": 63,
+      "slots": [
+        2640
+      ]
+    },
+    {
+      "en": "Flame III",
+      "pt": "Chama III",
+      "max_len": 63,
+      "slots": [
+        2643
+      ]
+    },
+    {
+      "en": "Light I",
+      "pt": "Luz I",
+      "max_len": 63,
+      "slots": [
+        2646
+      ]
+    },
+    {
+      "en": "Fire & Drain",
+      "pt": "Fogo e Drenar",
+      "max_len": 63,
+      "slots": [
+        2648,
+        2651,
+        2654,
+        2771,
+        2918
+      ]
+    },
+    {
+      "en": "Light II",
+      "pt": "Luz II",
+      "max_len": 63,
+      "slots": [
+        2649
+      ]
+    },
+    {
+      "en": "Light III",
+      "pt": "Luz III",
+      "max_len": 63,
+      "slots": [
+        2652
+      ]
+    },
+    {
+      "en": "Dazzle I",
+      "pt": "Ofuscar I",
+      "max_len": 63,
+      "slots": [
+        2655
+      ]
+    },
+    {
+      "en": "Fire & Bind",
+      "pt": "Fogo e Prisão",
+      "max_len": 63,
+      "slots": [
+        2657,
+        2660,
+        2663,
+        2762
+      ]
+    },
+    {
+      "en": "Dazzle II",
+      "pt": "Ofuscar II",
+      "max_len": 63,
+      "slots": [
+        2658
+      ]
+    },
+    {
+      "en": "Dazzle III",
+      "pt": "Ofuscar III",
+      "max_len": 63,
+      "slots": [
+        2661
+      ]
+    },
+    {
+      "en": "Clay I",
+      "pt": "Argila I",
+      "max_len": 63,
+      "slots": [
+        2664
+      ]
+    },
+    {
+      "en": "Deal earth damage to one target.",
+      "pt": "Causa dano de Terra a um alvo.",
+      "max_len": 63,
+      "slots": [
+        2665,
+        2668,
+        2671,
+        2683,
+        2686,
+        2689
+      ]
+    },
+    {
+      "en": "Earth Damage",
+      "pt": "Dano de Terra",
+      "max_len": 63,
+      "slots": [
+        2666,
+        2669,
+        2672,
+        2675,
+        2678,
+        2681
+      ]
+    },
+    {
+      "en": "Clay II",
+      "pt": "Argila II",
+      "max_len": 63,
+      "slots": [
+        2667
+      ]
+    },
+    {
+      "en": "Clay III",
+      "pt": "Argila III",
+      "max_len": 63,
+      "slots": [
+        2670
+      ]
+    },
+    {
+      "en": "Rock I",
+      "pt": "Rocha I",
+      "max_len": 63,
+      "slots": [
+        2673
+      ]
+    },
+    {
+      "en": "Deal earth damage to group.",
+      "pt": "Causa dano de Terra a um grupo.",
+      "max_len": 63,
+      "slots": [
+        2674,
+        2677,
+        2680,
+        2692,
+        2695,
+        2698
+      ]
+    },
+    {
+      "en": "Rock II",
+      "pt": "Rocha II",
+      "max_len": 63,
+      "slots": [
+        2676
+      ]
+    },
+    {
+      "en": "Rock III",
+      "pt": "Rocha III",
+      "max_len": 63,
+      "slots": [
+        2679
+      ]
+    },
+    {
+      "en": "Shadow I",
+      "pt": "Sombra I",
+      "max_len": 63,
+      "slots": [
+        2682
+      ]
+    },
+    {
+      "en": "Earth & Leech",
+      "pt": "Terra e Suga-SP",
+      "max_len": 63,
+      "slots": [
+        2684,
+        2687,
+        2690,
+        2795
+      ]
+    },
+    {
+      "en": "Shadow II",
+      "pt": "Sombra II",
+      "max_len": 63,
+      "slots": [
+        2685
+      ]
+    },
+    {
+      "en": "Shadow III",
+      "pt": "Sombra III",
+      "max_len": 63,
+      "slots": [
+        2688
+      ]
+    },
+    {
+      "en": "Darkness I",
+      "pt": "Trevas I",
+      "max_len": 63,
+      "slots": [
+        2691
+      ]
+    },
+    {
+      "en": "Earth & Shave",
+      "pt": "Terra e Dreno",
+      "max_len": 63,
+      "slots": [
+        2693,
+        2696,
+        2699
+      ]
+    },
+    {
+      "en": "Darkness II",
+      "pt": "Trevas II",
+      "max_len": 63,
+      "slots": [
+        2694
+      ]
+    },
+    {
+      "en": "Darkness III",
+      "pt": "Trevas III",
+      "max_len": 63,
+      "slots": [
+        2697
+      ]
+    },
+    {
+      "en": "Wind I",
+      "pt": "Vento I",
+      "max_len": 63,
+      "slots": [
+        2700
+      ]
+    },
+    {
+      "en": "Deal air damage to one target.",
+      "pt": "Causa dano de Ar a um alvo.",
+      "max_len": 63,
+      "slots": [
+        2701,
+        2704,
+        2707,
+        2719,
+        2722,
+        2725
+      ]
+    },
+    {
+      "en": "Air Damage",
+      "pt": "Dano de Ar",
+      "max_len": 63,
+      "slots": [
+        2702,
+        2705,
+        2708,
+        2711,
+        2714,
+        2717,
+        2807,
+        2822
+      ]
+    },
+    {
+      "en": "Wind II",
+      "pt": "Vento II",
+      "max_len": 63,
+      "slots": [
+        2703
+      ]
+    },
+    {
+      "en": "Wind III",
+      "pt": "Vento III",
+      "max_len": 63,
+      "slots": [
+        2706
+      ]
+    },
+    {
+      "en": "Storm I",
+      "pt": "Tempestade I",
+      "max_len": 63,
+      "slots": [
+        2709
+      ]
+    },
+    {
+      "en": "Deal air damage to group.",
+      "pt": "Causa dano de Ar a um grupo.",
+      "max_len": 63,
+      "slots": [
+        2710,
+        2713,
+        2716,
+        2728,
+        2731,
+        2734
+      ]
+    },
+    {
+      "en": "Storm II",
+      "pt": "Tempestade II",
+      "max_len": 63,
+      "slots": [
+        2712
+      ]
+    },
+    {
+      "en": "Storm III",
+      "pt": "Tempestade III",
+      "max_len": 63,
+      "slots": [
+        2715
+      ]
+    },
+    {
+      "en": "Spark I",
+      "pt": "Faísca I",
+      "max_len": 63,
+      "slots": [
+        2718
+      ]
+    },
+    {
+      "en": "Air & KO",
+      "pt": "Ar e KO",
+      "max_len": 63,
+      "slots": [
+        2720,
+        2723,
+        2726,
+        2777,
+        2846
+      ]
+    },
+    {
+      "en": "Spark II",
+      "pt": "Faísca II",
+      "max_len": 63,
+      "slots": [
+        2721
+      ]
+    },
+    {
+      "en": "Spark III",
+      "pt": "Faísca III",
+      "max_len": 63,
+      "slots": [
+        2724
+      ]
+    },
+    {
+      "en": "Thunder I",
+      "pt": "Trovão I",
+      "max_len": 63,
+      "slots": [
+        2727
+      ]
+    },
+    {
+      "en": "Air & Stun",
+      "pt": "Ar e Atordoar",
+      "max_len": 63,
+      "slots": [
+        2729,
+        2732,
+        2735,
+        2798,
+        2858
+      ]
+    },
+    {
+      "en": "Thunder II",
+      "pt": "Trovão II",
+      "max_len": 63,
+      "slots": [
+        2730
+      ]
+    },
+    {
+      "en": "Thunder III",
+      "pt": "Trovão III",
+      "max_len": 63,
+      "slots": [
+        2733
+      ]
+    },
+    {
+      "en": "Ice Breath",
+      "pt": "Sopro Gélido",
+      "max_len": 63,
+      "slots": [
+        2736
+      ]
+    },
+    {
+      "en": "Deal water damage.",
+      "pt": "Causa dano de Água.",
+      "max_len": 63,
+      "slots": [
+        2737
+      ]
+    },
+    {
+      "en": "Fire Breath",
+      "pt": "Sopro Flamejante",
+      "max_len": 63,
+      "slots": [
+        2739
+      ]
+    },
+    {
+      "en": "Deal fire damage.",
+      "pt": "Causa dano de Fogo.",
+      "max_len": 63,
+      "slots": [
+        2740
+      ]
+    },
+    {
+      "en": "Stone Breath",
+      "pt": "Sopro Pétreo",
+      "max_len": 63,
+      "slots": [
+        2742
+      ]
+    },
+    {
+      "en": "Deal earth damage.",
+      "pt": "Causa dano de Terra.",
+      "max_len": 63,
+      "slots": [
+        2743
+      ]
+    },
+    {
+      "en": "Earth & Stone",
+      "pt": "Terra e Pedra",
+      "max_len": 63,
+      "slots": [
+        2744,
+        2921
+      ]
+    },
+    {
+      "en": "Poison Breath",
+      "pt": "Sopro Venenoso",
+      "max_len": 63,
+      "slots": [
+        2745
+      ]
+    },
+    {
+      "en": "Deal air damage.",
+      "pt": "Causa dano de Ar.",
+      "max_len": 63,
+      "slots": [
+        2746
+      ]
+    },
+    {
+      "en": "Air & Venom",
+      "pt": "Ar e Veneno",
+      "max_len": 63,
+      "slots": [
+        2747
+      ]
+    },
+    {
+      "en": "Venom",
+      "pt": "Veneno",
+      "max_len": 63,
+      "slots": [
+        2750,
+        2954
+      ]
+    },
+    {
+      "en": "Stun",
+      "pt": "Atordoar",
+      "max_len": 63,
+      "slots": [
+        2753,
+        2957
+      ]
+    },
+    {
+      "en": "Sleep",
+      "pt": "Sono",
+      "max_len": 63,
+      "slots": [
+        2756,
+        2960
+      ]
+    },
+    {
+      "en": "Fuse",
+      "pt": "Fusão",
+      "max_len": 63,
+      "slots": [
+        2759
+      ]
+    },
+    {
+      "en": "Damage & Doom",
+      "pt": "Dano e Ruína",
+      "max_len": 63,
+      "slots": [
+        2768,
+        2819,
+        2867,
+        2900,
+        2930,
+        2936
+      ]
+    },
+    {
+      "en": "Fire & Addle",
+      "pt": "Fogo e Confusão",
+      "max_len": 63,
+      "slots": [
+        2774
+      ]
+    },
+    {
+      "en": "Area Damage",
+      "pt": "Dano em Área",
+      "max_len": 63,
+      "slots": [
+        2783
+      ]
+    },
+    {
+      "en": "Earth & Crit",
+      "pt": "Terra e Crítico",
+      "max_len": 63,
+      "slots": [
+        2786
+      ]
+    },
+    {
+      "en": "Earth & Bind",
+      "pt": "Terra e Prisão",
+      "max_len": 63,
+      "slots": [
+        2789
+      ]
+    },
+    {
+      "en": "Earth & Doom",
+      "pt": "Terra e Ruína",
+      "max_len": 63,
+      "slots": [
+        2792
+      ]
+    },
+    {
+      "en": "Air & Addle",
+      "pt": "Ar e Confusão",
+      "max_len": 63,
+      "slots": [
+        2801,
+        2963
+      ]
+    },
+    {
+      "en": "Air & Purge",
+      "pt": "Ar e Expurgar",
+      "max_len": 63,
+      "slots": [
+        2804
+      ]
+    },
+    {
+      "en": "Water & Addle",
+      "pt": "Água e Confusão",
+      "max_len": 63,
+      "slots": [
+        2810,
+        2915
+      ]
+    },
+    {
+      "en": "Fire & Stun",
+      "pt": "Fogo e Atordoar",
+      "max_len": 63,
+      "slots": [
+        2813
+      ]
+    },
+    {
+      "en": "Damage & Leech",
+      "pt": "Dano e Suga-SP",
+      "max_len": 63,
+      "slots": [
+        2816
+      ]
+    },
+    {
+      "en": "Water & Bash",
+      "pt": "Água e Pancada",
+      "max_len": 63,
+      "slots": [
+        2825
+      ]
+    },
+    {
+      "en": "Fire & KO",
+      "pt": "Fogo e KO",
+      "max_len": 63,
+      "slots": [
+        2828,
+        2837
+      ]
+    },
+    {
+      "en": "Damage & Bash",
+      "pt": "Dano e Pancada",
+      "max_len": 63,
+      "slots": [
+        2831,
+        2948
+      ]
+    },
+    {
+      "en": "Scavenge",
+      "pt": "Catar",
+      "max_len": 63,
+      "slots": [
+        2832
+      ]
+    },
+    {
+      "en": "Restore user's HP at risk of debuff.",
+      "pt": "Restaura o próprio HP com risco de penalidade.",
+      "max_len": 63,
+      "slots": [
+        2833
+      ]
+    },
+    {
+      "en": "Debuff & Heal HP",
+      "pt": "Penalid. e Cura HP",
+      "max_len": 63,
+      "slots": [
+        2834
+      ]
+    },
+    {
+      "en": "Angry Snort",
+      "pt": "Bufada Furiosa",
+      "max_len": 63,
+      "slots": [
+        2835
+      ]
+    },
+    {
+      "en": "Fiery breath that knocks out targets.",
+      "pt": "Sopro ígneo que nocauteia os alvos.",
+      "max_len": 63,
+      "slots": [
+        2836
+      ]
+    },
+    {
+      "en": "Frothing Bile",
+      "pt": "Bile Espumante",
+      "max_len": 63,
+      "slots": [
+        2838
+      ]
+    },
+    {
+      "en": "A foul liquid that digests the target.",
+      "pt": "Líquido fétido que corrói o alvo.",
+      "max_len": 63,
+      "slots": [
+        2839
+      ]
+    },
+    {
+      "en": "Water & Doom",
+      "pt": "Água e Ruína",
+      "max_len": 63,
+      "slots": [
+        2840
+      ]
+    },
+    {
+      "en": "Sleep Gas",
+      "pt": "Gás Sonífero",
+      "max_len": 63,
+      "slots": [
+        2841
+      ]
+    },
+    {
+      "en": "Blankets the battlefield in sleep.",
+      "pt": "Cobre o campo de batalha com sono.",
+      "max_len": 63,
+      "slots": [
+        2842
+      ]
+    },
+    {
+      "en": "Air & Sleep",
+      "pt": "Ar e Sono",
+      "max_len": 63,
+      "slots": [
+        2843,
+        2933
+      ]
+    },
+    {
+      "en": "Bad Breath",
+      "pt": "Mau Hálito",
+      "max_len": 63,
+      "slots": [
+        2844
+      ]
+    },
+    {
+      "en": "Noxious breath that knocks out targets.",
+      "pt": "Sopro nocivo que nocauteia os alvos.",
+      "max_len": 63,
+      "slots": [
+        2845
+      ]
+    },
+    {
+      "en": "Vile Fluid",
+      "pt": "Fluido Vil",
+      "max_len": 63,
+      "slots": [
+        2847
+      ]
+    },
+    {
+      "en": "A toxic liquid that envenoms the target.",
+      "pt": "Líquido tóxico que envenena o alvo.",
+      "max_len": 63,
+      "slots": [
+        2848
+      ]
+    },
+    {
+      "en": "Water & Venom",
+      "pt": "Água e Veneno",
+      "max_len": 63,
+      "slots": [
+        2849
+      ]
+    },
+    {
+      "en": "Shadow Step",
+      "pt": "Passo Sombrio",
+      "max_len": 63,
+      "slots": [
+        2850
+      ]
+    },
+    {
+      "en": "Creates a mirror image of the user.",
+      "pt": "Cria uma imagem espelhada do usuário.",
+      "max_len": 63,
+      "slots": [
+        2851
+      ]
+    },
+    {
+      "en": "Mirror Image",
+      "pt": "Imagem Espelhada",
+      "max_len": 63,
+      "slots": [
+        2852
+      ]
+    },
+    {
+      "en": "Vicious Howl",
+      "pt": "Uivo Feroz",
+      "max_len": 63,
+      "slots": [
+        2853
+      ]
+    },
+    {
+      "en": "Temporarily increases ATK and AGI.",
+      "pt": "Aumenta ATK e AGI temporariamente.",
+      "max_len": 63,
+      "slots": [
+        2854
+      ]
+    },
+    {
+      "en": "Buff ATK & AGI",
+      "pt": "Aumenta ATK e AGI",
+      "max_len": 63,
+      "slots": [
+        2855
+      ]
+    },
+    {
+      "en": "Voice of Chains",
+      "pt": "Voz das Correntes",
+      "max_len": 63,
+      "slots": [
+        2856
+      ]
+    },
+    {
+      "en": "A war cry that stuns targets.",
+      "pt": "Um grito de guerra que atordoa os alvos.",
+      "max_len": 63,
+      "slots": [
+        2857
+      ]
+    },
+    {
+      "en": "Double Speed",
+      "pt": "Velocidade Dupla",
+      "max_len": 63,
+      "slots": [
+        2859
+      ]
+    },
+    {
+      "en": "Temporarily increases AGI.",
+      "pt": "Aumenta AGI temporariamente.",
+      "max_len": 63,
+      "slots": [
+        2860
+      ]
+    },
+    {
+      "en": "Godspeed",
+      "pt": "Velocidade Divina",
+      "max_len": 63,
+      "slots": [
+        2862
+      ]
+    },
+    {
+      "en": "Temporarily increases BP by 1.",
+      "pt": "Aumenta o BP em 1 temporariamente.",
+      "max_len": 63,
+      "slots": [
+        2863
+      ]
+    },
+    {
+      "en": "BP+ 1",
+      "pt": "BP +1",
+      "max_len": 63,
+      "slots": [
+        2864
+      ]
+    },
+    {
+      "en": "Feather Shot",
+      "pt": "Disparo de Penas",
+      "max_len": 63,
+      "slots": [
+        2865
+      ]
+    },
+    {
+      "en": "A feathered shot that dooms the target.",
+      "pt": "Disparo de penas que causa Ruína no alvo.",
+      "max_len": 63,
+      "slots": [
+        2866
+      ]
+    },
+    {
+      "en": "Grand Guise",
+      "pt": "Postura Magna",
+      "max_len": 63,
+      "slots": [
+        2868
+      ]
+    },
+    {
+      "en": "Increases DEF and regenerates HP.",
+      "pt": "Aumenta DEF e regenera HP.",
+      "max_len": 63,
+      "slots": [
+        2869
+      ]
+    },
+    {
+      "en": "Regen & Buff DEF",
+      "pt": "Regen. e Mais DEF",
+      "max_len": 63,
+      "slots": [
+        2870
+      ]
+    },
+    {
+      "en": "Swift Guise",
+      "pt": "Postura Veloz",
+      "max_len": 63,
+      "slots": [
+        2871
+      ]
+    },
+    {
+      "en": "Increases ATK and raises BP by 1.",
+      "pt": "Aumenta ATK e eleva BP em 1.",
+      "max_len": 63,
+      "slots": [
+        2872
+      ]
+    },
+    {
+      "en": "Buff ATK & BP +1",
+      "pt": "Aum. ATK e BP +1",
+      "max_len": 63,
+      "slots": [
+        2873
+      ]
+    },
+    {
+      "en": "Divine Guise",
+      "pt": "Postura Divina",
+      "max_len": 63,
+      "slots": [
+        2874
+      ]
+    },
+    {
+      "en": "Temporarily inverts ATK and DEF.",
+      "pt": "Inverte ATK e DEF temporariamente.",
+      "max_len": 63,
+      "slots": [
+        2875
+      ]
+    },
+    {
+      "en": "Invert ATK/DEF",
+      "pt": "Inverter ATK/DEF",
+      "max_len": 63,
+      "slots": [
+        2876
+      ]
+    },
+    {
+      "en": "Demon Stench",
+      "pt": "Fedor Demoníaco",
+      "max_len": 63,
+      "slots": [
+        2877
+      ]
+    },
+    {
+      "en": "Noxious gas that saps the enemy's HP.",
+      "pt": "Gás nocivo que suga o HP do inimigo.",
+      "max_len": 63,
+      "slots": [
+        2878
+      ]
+    },
+    {
+      "en": "Damage & Shave",
+      "pt": "Dano e Dreno",
+      "max_len": 63,
+      "slots": [
+        2879,
+        2903
+      ]
+    },
+    {
+      "en": "Temptation",
+      "pt": "Tentação",
+      "max_len": 63,
+      "slots": [
+        2880
+      ]
+    },
+    {
+      "en": "Potent attack which addles the enemy.",
+      "pt": "Ataque potente que causa Confusão no inimigo.",
+      "max_len": 63,
+      "slots": [
+        2881
+      ]
+    },
+    {
+      "en": "Damage & Addle",
+      "pt": "Dano e Confusão",
+      "max_len": 63,
+      "slots": [
+        2882
+      ]
+    },
+    {
+      "en": "Blood Letting",
+      "pt": "Sangria",
+      "max_len": 63,
+      "slots": [
+        2883
+      ]
+    },
+    {
+      "en": "A pale red wave that drains HP.",
+      "pt": "Uma onda rubra que drena HP.",
+      "max_len": 63,
+      "slots": [
+        2884
+      ]
+    },
+    {
+      "en": "Damage & Drain",
+      "pt": "Dano e Drenar",
+      "max_len": 63,
+      "slots": [
+        2885,
+        2951
+      ]
+    },
+    {
+      "en": "Divine Arsenal",
+      "pt": "Arsenal Divino",
+      "max_len": 63,
+      "slots": [
+        2886
+      ]
+    },
+    {
+      "en": "Damages the enemy with a powerful beam.",
+      "pt": "Fere o inimigo com um feixe poderoso.",
+      "max_len": 63,
+      "slots": [
+        2887
+      ]
+    },
+    {
+      "en": "Azure Sea",
+      "pt": "Mar Cerúleo",
+      "max_len": 63,
+      "slots": [
+        2889,
+        3804,
+        3882,
+        3886
+      ]
+    },
+    {
+      "en": "Cleanse targets of all debuffs.",
+      "pt": "Remove todas as penalidades dos alvos.",
+      "max_len": 63,
+      "slots": [
+        2890,
+        2908,
+        2941
+      ]
+    },
+    {
+      "en": "Water & Purge",
+      "pt": "Água e Expurgar",
+      "max_len": 63,
+      "slots": [
+        2891,
+        2909
+      ]
+    },
+    {
+      "en": "Golden Earth",
+      "pt": "Terra Dourada",
+      "max_len": 63,
+      "slots": [
+        2892,
+        3816,
+        3818,
+        3820,
+        3822,
+        3824,
+        3826,
+        3828,
+        3830,
+        3832
+      ]
+    },
+    {
+      "en": "Rain boulders on the enemy.",
+      "pt": "Faz chover rochas sobre o inimigo.",
+      "max_len": 63,
+      "slots": [
+        2893,
+        2923
+      ]
+    },
+    {
+      "en": "Earth & Bash",
+      "pt": "Terra e Pancada",
+      "max_len": 63,
+      "slots": [
+        2894,
+        2924
+      ]
+    },
+    {
+      "en": "Jade Zephyr",
+      "pt": "Zéfiro de Jade",
+      "max_len": 63,
+      "slots": [
+        2895,
+        3812
+      ]
+    },
+    {
+      "en": "Inflicts targets with debuffs.",
+      "pt": "Aplica penalidades nos alvos.",
+      "max_len": 63,
+      "slots": [
+        2896,
+        2902
+      ]
+    },
+    {
+      "en": "Air & Fuse",
+      "pt": "Ar e Fusão",
+      "max_len": 63,
+      "slots": [
+        2897,
+        2927
+      ]
+    },
+    {
+      "en": "Evil Eye",
+      "pt": "Mau-Olhado",
+      "max_len": 63,
+      "slots": [
+        2898
+      ]
+    },
+    {
+      "en": "An evil gaze that dooms the target.",
+      "pt": "Um olhar maligno que condena o alvo à Ruína.",
+      "max_len": 63,
+      "slots": [
+        2899
+      ]
+    },
+    {
+      "en": "Nightmare",
+      "pt": "Pesadelo",
+      "max_len": 63,
+      "slots": [
+        2901
+      ]
+    },
+    {
+      "en": "Dark Memories",
+      "pt": "Memórias Sombrias",
+      "max_len": 63,
+      "slots": [
+        2904
+      ]
+    },
+    {
+      "en": "Harms targets with their past misdeeds.",
+      "pt": "Fere os alvos com seus erros passados.",
+      "max_len": 63,
+      "slots": [
+        2905
+      ]
+    },
+    {
+      "en": "Damage & Fuse",
+      "pt": "Dano e Fusão",
+      "max_len": 63,
+      "slots": [
+        2906
+      ]
+    },
+    {
+      "en": "Purifying Rain",
+      "pt": "Chuva Purificadora",
+      "max_len": 63,
+      "slots": [
+        2907
+      ]
+    },
+    {
+      "en": "Bolt of Judgment",
+      "pt": "Raio do Julgamento",
+      "max_len": 63,
+      "slots": [
+        2910
+      ]
+    },
+    {
+      "en": "Dooms the target with a bolt from above.",
+      "pt": "Condena o alvo à Ruína com um raio celestial.",
+      "max_len": 63,
+      "slots": [
+        2911
+      ]
+    },
+    {
+      "en": "Air & Doom",
+      "pt": "Ar e Ruína",
+      "max_len": 63,
+      "slots": [
+        2912
+      ]
+    },
+    {
+      "en": "Tempest",
+      "pt": "Tempestade",
+      "max_len": 63,
+      "slots": [
+        2913
+      ]
+    },
+    {
+      "en": "Damages targets with a fierce storm.",
+      "pt": "Fere os alvos com uma tempestade feroz.",
+      "max_len": 63,
+      "slots": [
+        2914
+      ]
+    },
+    {
+      "en": "Burnt Offerings",
+      "pt": "Oferendas Queimadas",
+      "max_len": 63,
+      "slots": [
+        2916
+      ]
+    },
+    {
+      "en": "Burns targets and steals their HP.",
+      "pt": "Queima os alvos e rouba seu HP.",
+      "max_len": 63,
+      "slots": [
+        2917
+      ]
+    },
+    {
+      "en": "Dust to Dust",
+      "pt": "Pó ao Pó",
+      "max_len": 63,
+      "slots": [
+        2919
+      ]
+    },
+    {
+      "en": "Turns the target to stone.",
+      "pt": "Transforma o alvo em pedra.",
+      "max_len": 63,
+      "slots": [
+        2920
+      ]
+    },
+    {
+      "en": "Gaia's Wrath",
+      "pt": "Ira de Gaia",
+      "max_len": 63,
+      "slots": [
+        2922
+      ]
+    },
+    {
+      "en": "Ill Wind",
+      "pt": "Vento Mau",
+      "max_len": 63,
+      "slots": [
+        2925
+      ]
+    },
+    {
+      "en": "Afflict the enemy with debuffs.",
+      "pt": "Aflige o inimigo com penalidades.",
+      "max_len": 63,
+      "slots": [
+        2926
+      ]
+    },
+    {
+      "en": "Netherworld",
+      "pt": "Submundo",
+      "max_len": 63,
+      "slots": [
+        2928
+      ]
+    },
+    {
+      "en": "Cast target into the rift.",
+      "pt": "Lança o alvo na fenda dimensional.",
+      "max_len": 63,
+      "slots": [
+        2929
+      ]
+    },
+    {
+      "en": "Lulling Zephyr",
+      "pt": "Zéfiro Sereno",
+      "max_len": 63,
+      "slots": [
+        2931
+      ]
+    },
+    {
+      "en": "A gentle breeze that brings sleep.",
+      "pt": "Uma brisa suave que traz o sono.",
+      "max_len": 63,
+      "slots": [
+        2932
+      ]
+    },
+    {
+      "en": "Fortuna",
+      "pt": "Fortuna",
+      "max_len": 63,
+      "slots": [
+        2934
+      ]
+    },
+    {
+      "en": "Incapacitates the target.",
+      "pt": "Incapacita o alvo.",
+      "max_len": 63,
+      "slots": [
+        2935
+      ]
+    },
+    {
+      "en": "Destruction",
+      "pt": "Destruição",
+      "max_len": 63,
+      "slots": [
+        2937
+      ]
+    },
+    {
+      "en": "Deals damage to the targets.",
+      "pt": "Causa dano aos alvos.",
+      "max_len": 63,
+      "slots": [
+        2938
+      ]
+    },
+    {
+      "en": "Amittimus",
+      "pt": "Amittimus",
+      "max_len": 63,
+      "slots": [
+        2940
+      ]
+    },
+    {
+      "en": "Damage & Purge",
+      "pt": "Dano e Expurgar",
+      "max_len": 63,
+      "slots": [
+        2942
+      ]
+    },
+    {
+      "en": "Exempla",
+      "pt": "Exempla",
+      "max_len": 63,
+      "slots": [
+        2943
+      ]
+    },
+    {
+      "en": "Temporarily increases BP by 2.",
+      "pt": "Aumenta o BP em 2 temporariamente.",
+      "max_len": 63,
+      "slots": [
+        2944
+      ]
+    },
+    {
+      "en": "Deponere",
+      "pt": "Deponere",
+      "max_len": 63,
+      "slots": [
+        2946
+      ]
+    },
+    {
+      "en": "Damage targets and delay their actions.",
+      "pt": "Causa dano e atrasa as ações dos alvos.",
+      "max_len": 63,
+      "slots": [
+        2947
+      ]
+    },
+    {
+      "en": "Colligite",
+      "pt": "Colligite",
+      "max_len": 63,
+      "slots": [
+        2949
+      ]
+    },
+    {
+      "en": "Damage targets and steal their HP.",
+      "pt": "Causa dano e rouba o HP dos alvos.",
+      "max_len": 63,
+      "slots": [
+        2950
+      ]
+    },
+    {
+      "en": "Poison Vial",
+      "pt": "Frasco de Veneno",
+      "max_len": 63,
+      "slots": [
+        2952
+      ]
+    },
+    {
+      "en": "A fluid that envenoms the target.",
+      "pt": "Um fluido que envenena o alvo.",
+      "max_len": 63,
+      "slots": [
+        2953
+      ]
+    },
+    {
+      "en": "Crippling Vial",
+      "pt": "Frasco Paralisante",
+      "max_len": 63,
+      "slots": [
+        2955
+      ]
+    },
+    {
+      "en": "A fluid that stuns the target.",
+      "pt": "Um fluido que atordoa o alvo.",
+      "max_len": 63,
+      "slots": [
+        2956
+      ]
+    },
+    {
+      "en": "Slumber Vial",
+      "pt": "Frasco do Sono",
+      "max_len": 63,
+      "slots": [
+        2958
+      ]
+    },
+    {
+      "en": "A fluid that puts the target to sleep.",
+      "pt": "Um fluido que faz o alvo dormir.",
+      "max_len": 63,
+      "slots": [
+        2959
+      ]
+    },
+    {
+      "en": "Phantom Wave",
+      "pt": "Onda Fantasma",
+      "max_len": 63,
+      "slots": [
+        2961
+      ]
+    },
+    {
+      "en": "A horrible noise that addles targets.",
+      "pt": "Um ruído horrível que confunde os alvos.",
+      "max_len": 63,
+      "slots": [
+        2962
+      ]
+    },
+    {
+      "en": "Negative Aura",
+      "pt": "Aura Negativa",
+      "max_len": 63,
+      "slots": [
+        2964
+      ]
+    },
+    {
+      "en": "Lowers the morale of all targets.",
+      "pt": "Reduz a moral de todos os alvos.",
+      "max_len": 63,
+      "slots": [
+        2965
+      ]
+    },
+    {
+      "en": "Lower Morale",
+      "pt": "Reduzir Moral",
+      "max_len": 63,
+      "slots": [
+        2966
+      ]
+    },
+    {
+      "en": "None",
+      "pt": "Nenhum",
+      "max_len": 63,
+      "slots": [
+        2982,
+        2983,
+        3732
+      ]
+    },
+    {
+      "en": "Combo 1",
+      "pt": "Combo 1",
+      "max_len": 63,
+      "slots": [
+        2984
+      ]
+    },
+    {
+      "en": "Increases accuracy of next attack by 10%.",
+      "pt": "Aumenta a precisão do próximo ataque em 10%.",
+      "max_len": 63,
+      "slots": [
+        2985
+      ]
+    },
+    {
+      "en": "Combo 2",
+      "pt": "Combo 2",
+      "max_len": 63,
+      "slots": [
+        2986
+      ]
+    },
+    {
+      "en": "Increases accuracy of next attack by 20%.",
+      "pt": "Aumenta a precisão do próximo ataque em 20%.",
+      "max_len": 63,
+      "slots": [
+        2987
+      ]
+    },
+    {
+      "en": "Combo 3",
+      "pt": "Combo 3",
+      "max_len": 63,
+      "slots": [
+        2988
+      ]
+    },
+    {
+      "en": "Increases accuracy of next attack by 30%.",
+      "pt": "Aumenta a precisão do próximo ataque em 30%.",
+      "max_len": 63,
+      "slots": [
+        2989
+      ]
+    },
+    {
+      "en": "Combo 4",
+      "pt": "Combo 4",
+      "max_len": 63,
+      "slots": [
+        2990
+      ]
+    },
+    {
+      "en": "Increases accuracy of next attack by 50%.",
+      "pt": "Aumenta a precisão do próximo ataque em 50%.",
+      "max_len": 63,
+      "slots": [
+        2991
+      ]
+    },
+    {
+      "en": "Chain",
+      "pt": "Encadear",
+      "max_len": 63,
+      "slots": [
+        2992
+      ]
+    },
+    {
+      "en": "Freely chain together attacks.",
+      "pt": "Encadeia ataques livremente.",
+      "max_len": 63,
+      "slots": [
+        2993
+      ]
+    },
+    {
+      "en": "Toss 1",
+      "pt": "Arremesso 1",
+      "max_len": 63,
+      "slots": [
+        2994
+      ]
+    },
+    {
+      "en": "6% chance to Toss target.",
+      "pt": "6% de chance de Arremessar o alvo.",
+      "max_len": 63,
+      "slots": [
+        2995
+      ]
+    },
+    {
+      "en": "Toss 2",
+      "pt": "Arremesso 2",
+      "max_len": 63,
+      "slots": [
+        2996
+      ]
+    },
+    {
+      "en": "13% chance to Toss target.",
+      "pt": "13% de chance de Arremessar o alvo.",
+      "max_len": 63,
+      "slots": [
+        2997
+      ]
+    },
+    {
+      "en": "Toss 3",
+      "pt": "Arremesso 3",
+      "max_len": 63,
+      "slots": [
+        2998
+      ]
+    },
+    {
+      "en": "25% chance to Toss target.",
+      "pt": "25% de chance de Arremessar o alvo.",
+      "max_len": 63,
+      "slots": [
+        2999
+      ]
+    },
+    {
+      "en": "Toss 4",
+      "pt": "Arremesso 4",
+      "max_len": 63,
+      "slots": [
+        3000
+      ]
+    },
+    {
+      "en": "50% chance to Toss target.",
+      "pt": "50% de chance de Arremessar o alvo.",
+      "max_len": 63,
+      "slots": [
+        3001
+      ]
+    },
+    {
+      "en": "Toss 5",
+      "pt": "Arremesso 5",
+      "max_len": 63,
+      "slots": [
+        3002
+      ]
+    },
+    {
+      "en": "100% chance to Toss target.",
+      "pt": "100% de chance de Arremessar o alvo.",
+      "max_len": 63,
+      "slots": [
+        3003
+      ]
+    },
+    {
+      "en": "KO 1",
+      "pt": "KO 1",
+      "max_len": 63,
+      "slots": [
+        3004
+      ]
+    },
+    {
+      "en": "6% chance to KO target.",
+      "pt": "6% de chance de nocautear o alvo.",
+      "max_len": 63,
+      "slots": [
+        3005
+      ]
+    },
+    {
+      "en": "KO 2",
+      "pt": "KO 2",
+      "max_len": 63,
+      "slots": [
+        3006
+      ]
+    },
+    {
+      "en": "13% chance to KO target.",
+      "pt": "13% de chance de nocautear o alvo.",
+      "max_len": 63,
+      "slots": [
+        3007
+      ]
+    },
+    {
+      "en": "KO 3",
+      "pt": "KO 3",
+      "max_len": 63,
+      "slots": [
+        3008
+      ]
+    },
+    {
+      "en": "25% chance to KO target.",
+      "pt": "25% de chance de nocautear o alvo.",
+      "max_len": 63,
+      "slots": [
+        3009
+      ]
+    },
+    {
+      "en": "KO 4",
+      "pt": "KO 4",
+      "max_len": 63,
+      "slots": [
+        3010
+      ]
+    },
+    {
+      "en": "50% chance to KO target.",
+      "pt": "50% de chance de nocautear o alvo.",
+      "max_len": 63,
+      "slots": [
+        3011
+      ]
+    },
+    {
+      "en": "KO 5",
+      "pt": "KO 5",
+      "max_len": 63,
+      "slots": [
+        3012
+      ]
+    },
+    {
+      "en": "100% chance to KO target.",
+      "pt": "100% de chance de nocautear o alvo.",
+      "max_len": 63,
+      "slots": [
+        3013
+      ]
+    },
+    {
+      "en": "Bash 1",
+      "pt": "Pancada 1",
+      "max_len": 63,
+      "slots": [
+        3014
+      ]
+    },
+    {
+      "en": "25% chance to add 20 to target's wait time.",
+      "pt": "25% de chance de somar 20 à espera do alvo.",
+      "max_len": 63,
+      "slots": [
+        3015
+      ]
+    },
+    {
+      "en": "Bash 2",
+      "pt": "Pancada 2",
+      "max_len": 63,
+      "slots": [
+        3016
+      ]
+    },
+    {
+      "en": "25% chance to add 40 to target's wait time.",
+      "pt": "25% de chance de somar 40 à espera do alvo.",
+      "max_len": 63,
+      "slots": [
+        3017
+      ]
+    },
+    {
+      "en": "Bash 3",
+      "pt": "Pancada 3",
+      "max_len": 63,
+      "slots": [
+        3018
+      ]
+    },
+    {
+      "en": "50% chance to add 40 to target's wait time.",
+      "pt": "50% de chance de somar 40 à espera do alvo.",
+      "max_len": 63,
+      "slots": [
+        3019
+      ]
+    },
+    {
+      "en": "Bash 4",
+      "pt": "Pancada 4",
+      "max_len": 63,
+      "slots": [
+        3020
+      ]
+    },
+    {
+      "en": "50% chance to add 60 to target's wait time.",
+      "pt": "50% de chance de somar 60 à espera do alvo.",
+      "max_len": 63,
+      "slots": [
+        3021
+      ]
+    },
+    {
+      "en": "Bash 5",
+      "pt": "Pancada 5",
+      "max_len": 63,
+      "slots": [
+        3022
+      ]
+    },
+    {
+      "en": "100% chance to add 60 to target's wait time.",
+      "pt": "100% de chance de somar 60 à espera do alvo.",
+      "max_len": 63,
+      "slots": [
+        3023
+      ]
+    },
+    {
+      "en": "Lance 1",
+      "pt": "Perfurar 1",
+      "max_len": 63,
+      "slots": [
+        3024
+      ]
+    },
+    {
+      "en": "6% chance to Lance target.",
+      "pt": "6% de chance de Perfurar o alvo.",
+      "max_len": 63,
+      "slots": [
+        3025
+      ]
+    },
+    {
+      "en": "Lance 2",
+      "pt": "Perfurar 2",
+      "max_len": 63,
+      "slots": [
+        3026
+      ]
+    },
+    {
+      "en": "13% chance to Lance target.",
+      "pt": "13% de chance de Perfurar o alvo.",
+      "max_len": 63,
+      "slots": [
+        3027
+      ]
+    },
+    {
+      "en": "Lance 3",
+      "pt": "Perfurar 3",
+      "max_len": 63,
+      "slots": [
+        3028
+      ]
+    },
+    {
+      "en": "25% chance to Lance target.",
+      "pt": "25% de chance de Perfurar o alvo.",
+      "max_len": 63,
+      "slots": [
+        3029
+      ]
+    },
+    {
+      "en": "Lance 4",
+      "pt": "Perfurar 4",
+      "max_len": 63,
+      "slots": [
+        3030
+      ]
+    },
+    {
+      "en": "50% chance to Lance target.",
+      "pt": "50% de chance de Perfurar o alvo.",
+      "max_len": 63,
+      "slots": [
+        3031
+      ]
+    },
+    {
+      "en": "Lance 5",
+      "pt": "Perfurar 5",
+      "max_len": 63,
+      "slots": [
+        3032
+      ]
+    },
+    {
+      "en": "100% chance to Lance target.",
+      "pt": "100% de chance de Perfurar o alvo.",
+      "max_len": 63,
+      "slots": [
+        3033
+      ]
+    },
+    {
+      "en": "Crit 1",
+      "pt": "Crítico 1",
+      "max_len": 63,
+      "slots": [
+        3034
+      ]
+    },
+    {
+      "en": "Increases chance of critical hit by 5%.",
+      "pt": "Aumenta a chance de crítico em 5%.",
+      "max_len": 63,
+      "slots": [
+        3035
+      ]
+    },
+    {
+      "en": "Crit 2",
+      "pt": "Crítico 2",
+      "max_len": 63,
+      "slots": [
+        3036
+      ]
+    },
+    {
+      "en": "Increases chance of critical hit by 10%.",
+      "pt": "Aumenta a chance de crítico em 10%.",
+      "max_len": 63,
+      "slots": [
+        3037
+      ]
+    },
+    {
+      "en": "Crit 3",
+      "pt": "Crítico 3",
+      "max_len": 63,
+      "slots": [
+        3038
+      ]
+    },
+    {
+      "en": "Increases chance of critical hit by 30%.",
+      "pt": "Aumenta a chance de crítico em 30%.",
+      "max_len": 63,
+      "slots": [
+        3039
+      ]
+    },
+    {
+      "en": "Crit 4",
+      "pt": "Crítico 4",
+      "max_len": 63,
+      "slots": [
+        3040
+      ]
+    },
+    {
+      "en": "Increases chance of critical hit by 60%.",
+      "pt": "Aumenta a chance de crítico em 60%.",
+      "max_len": 63,
+      "slots": [
+        3041
+      ]
+    },
+    {
+      "en": "Crit 5",
+      "pt": "Crítico 5",
+      "max_len": 63,
+      "slots": [
+        3042
+      ]
+    },
+    {
+      "en": "Increases chance of critical hit by 120%.",
+      "pt": "Aumenta a chance de crítico em 120%.",
+      "max_len": 63,
+      "slots": [
+        3043
+      ]
+    },
+    {
+      "en": "Venom 1",
+      "pt": "Veneno 1",
+      "max_len": 63,
+      "slots": [
+        3044
+      ]
+    },
+    {
+      "en": "6% chance to Venom target.",
+      "pt": "6% de chance de causar Veneno no alvo.",
+      "max_len": 63,
+      "slots": [
+        3045
+      ]
+    },
+    {
+      "en": "Venom 2",
+      "pt": "Veneno 2",
+      "max_len": 63,
+      "slots": [
+        3046
+      ]
+    },
+    {
+      "en": "13% chance to Venom target.",
+      "pt": "13% de chance de causar Veneno no alvo.",
+      "max_len": 63,
+      "slots": [
+        3047
+      ]
+    },
+    {
+      "en": "Venom 3",
+      "pt": "Veneno 3",
+      "max_len": 63,
+      "slots": [
+        3048
+      ]
+    },
+    {
+      "en": "25% chance to Venom target.",
+      "pt": "25% de chance de causar Veneno no alvo.",
+      "max_len": 63,
+      "slots": [
+        3049
+      ]
+    },
+    {
+      "en": "Venom 4",
+      "pt": "Veneno 4",
+      "max_len": 63,
+      "slots": [
+        3050
+      ]
+    },
+    {
+      "en": "50% chance to Venom target.",
+      "pt": "50% de chance de causar Veneno no alvo.",
+      "max_len": 63,
+      "slots": [
+        3051
+      ]
+    },
+    {
+      "en": "Venom 5",
+      "pt": "Veneno 5",
+      "max_len": 63,
+      "slots": [
+        3052
+      ]
+    },
+    {
+      "en": "100% chance to Venom target.",
+      "pt": "100% de chance de causar Veneno no alvo.",
+      "max_len": 63,
+      "slots": [
+        3053
+      ]
+    },
+    {
+      "en": "Sleep 1",
+      "pt": "Sono 1",
+      "max_len": 63,
+      "slots": [
+        3054
+      ]
+    },
+    {
+      "en": "6% chance to Sleep target.",
+      "pt": "6% de chance de causar Sono no alvo.",
+      "max_len": 63,
+      "slots": [
+        3055
+      ]
+    },
+    {
+      "en": "Sleep 2",
+      "pt": "Sono 2",
+      "max_len": 63,
+      "slots": [
+        3056
+      ]
+    },
+    {
+      "en": "13% chance to Sleep target.",
+      "pt": "13% de chance de causar Sono no alvo.",
+      "max_len": 63,
+      "slots": [
+        3057
+      ]
+    },
+    {
+      "en": "Sleep 3",
+      "pt": "Sono 3",
+      "max_len": 63,
+      "slots": [
+        3058
+      ]
+    },
+    {
+      "en": "25% chance to Sleep target.",
+      "pt": "25% de chance de causar Sono no alvo.",
+      "max_len": 63,
+      "slots": [
+        3059
+      ]
+    },
+    {
+      "en": "Sleep 4",
+      "pt": "Sono 4",
+      "max_len": 63,
+      "slots": [
+        3060
+      ]
+    },
+    {
+      "en": "50% chance to Sleep target.",
+      "pt": "50% de chance de causar Sono no alvo.",
+      "max_len": 63,
+      "slots": [
+        3061
+      ]
+    },
+    {
+      "en": "Sleep 5",
+      "pt": "Sono 5",
+      "max_len": 63,
+      "slots": [
+        3062
+      ]
+    },
+    {
+      "en": "100% chance to Sleep target.",
+      "pt": "100% de chance de causar Sono no alvo.",
+      "max_len": 63,
+      "slots": [
+        3063
+      ]
+    },
+    {
+      "en": "Stun 1",
+      "pt": "Atordoar 1",
+      "max_len": 63,
+      "slots": [
+        3064
+      ]
+    },
+    {
+      "en": "6% chance to Stun target.",
+      "pt": "6% de chance de Atordoar o alvo.",
+      "max_len": 63,
+      "slots": [
+        3065
+      ]
+    },
+    {
+      "en": "Stun 2",
+      "pt": "Atordoar 2",
+      "max_len": 63,
+      "slots": [
+        3066
+      ]
+    },
+    {
+      "en": "13% chance to Stun target.",
+      "pt": "13% de chance de Atordoar o alvo.",
+      "max_len": 63,
+      "slots": [
+        3067
+      ]
+    },
+    {
+      "en": "Stun 3",
+      "pt": "Atordoar 3",
+      "max_len": 63,
+      "slots": [
+        3068
+      ]
+    },
+    {
+      "en": "25% chance to Stun target.",
+      "pt": "25% de chance de Atordoar o alvo.",
+      "max_len": 63,
+      "slots": [
+        3069
+      ]
+    },
+    {
+      "en": "Stun 4",
+      "pt": "Atordoar 4",
+      "max_len": 63,
+      "slots": [
+        3070
+      ]
+    },
+    {
+      "en": "50% chance to Stun target.",
+      "pt": "50% de chance de Atordoar o alvo.",
+      "max_len": 63,
+      "slots": [
+        3071
+      ]
+    },
+    {
+      "en": "Stun 5",
+      "pt": "Atordoar 5",
+      "max_len": 63,
+      "slots": [
+        3072
+      ]
+    },
+    {
+      "en": "100% chance to Stun target.",
+      "pt": "100% de chance de Atordoar o alvo.",
+      "max_len": 63,
+      "slots": [
+        3073
+      ]
+    },
+    {
+      "en": "Addle 1",
+      "pt": "Confusão 1",
+      "max_len": 63,
+      "slots": [
+        3074
+      ]
+    },
+    {
+      "en": "6% chance to Addle target.",
+      "pt": "6% de chance de causar Confusão no alvo.",
+      "max_len": 63,
+      "slots": [
+        3075
+      ]
+    },
+    {
+      "en": "Addle 2",
+      "pt": "Confusão 2",
+      "max_len": 63,
+      "slots": [
+        3076
+      ]
+    },
+    {
+      "en": "13% chance to Addle target.",
+      "pt": "13% de chance de causar Confusão no alvo.",
+      "max_len": 63,
+      "slots": [
+        3077
+      ]
+    },
+    {
+      "en": "Addle 3",
+      "pt": "Confusão 3",
+      "max_len": 63,
+      "slots": [
+        3078
+      ]
+    },
+    {
+      "en": "25% chance to Addle target.",
+      "pt": "25% de chance de causar Confusão no alvo.",
+      "max_len": 63,
+      "slots": [
+        3079
+      ]
+    },
+    {
+      "en": "Addle 4",
+      "pt": "Confusão 4",
+      "max_len": 63,
+      "slots": [
+        3080
+      ]
+    },
+    {
+      "en": "50% chance to Addle target.",
+      "pt": "50% de chance de causar Confusão no alvo.",
+      "max_len": 63,
+      "slots": [
+        3081
+      ]
+    },
+    {
+      "en": "Addle 5",
+      "pt": "Confusão 5",
+      "max_len": 63,
+      "slots": [
+        3082
+      ]
+    },
+    {
+      "en": "100% chance to Addle target.",
+      "pt": "100% de chance de causar Confusão no alvo.",
+      "max_len": 63,
+      "slots": [
+        3083
+      ]
+    },
+    {
+      "en": "Bind 1",
+      "pt": "Prisão 1",
+      "max_len": 63,
+      "slots": [
+        3084
+      ]
+    },
+    {
+      "en": "6% chance to Bind target.",
+      "pt": "6% de chance de causar Prisão no alvo.",
+      "max_len": 63,
+      "slots": [
+        3085
+      ]
+    },
+    {
+      "en": "Bind 2",
+      "pt": "Prisão 2",
+      "max_len": 63,
+      "slots": [
+        3086
+      ]
+    },
+    {
+      "en": "13% chance to Bind target.",
+      "pt": "13% de chance de causar Prisão no alvo.",
+      "max_len": 63,
+      "slots": [
+        3087
+      ]
+    },
+    {
+      "en": "Bind 3",
+      "pt": "Prisão 3",
+      "max_len": 63,
+      "slots": [
+        3088
+      ]
+    },
+    {
+      "en": "25% chance to Bind target.",
+      "pt": "25% de chance de causar Prisão no alvo.",
+      "max_len": 63,
+      "slots": [
+        3089
+      ]
+    },
+    {
+      "en": "Bind 4",
+      "pt": "Prisão 4",
+      "max_len": 63,
+      "slots": [
+        3090
+      ]
+    },
+    {
+      "en": "50% chance to Bind target.",
+      "pt": "50% de chance de causar Prisão no alvo.",
+      "max_len": 63,
+      "slots": [
+        3091
+      ]
+    },
+    {
+      "en": "Bind 5",
+      "pt": "Prisão 5",
+      "max_len": 63,
+      "slots": [
+        3092
+      ]
+    },
+    {
+      "en": "100% chance to Bind target.",
+      "pt": "100% de chance de causar Prisão no alvo.",
+      "max_len": 63,
+      "slots": [
+        3093
+      ]
+    },
+    {
+      "en": "Stone 1",
+      "pt": "Pedra 1",
+      "max_len": 63,
+      "slots": [
+        3094
+      ]
+    },
+    {
+      "en": "3% chance to Stone target.",
+      "pt": "3% de chance de causar Pedra no alvo.",
+      "max_len": 63,
+      "slots": [
+        3095
+      ]
+    },
+    {
+      "en": "Stone 2",
+      "pt": "Pedra 2",
+      "max_len": 63,
+      "slots": [
+        3096
+      ]
+    },
+    {
+      "en": "6% chance to Stone target.",
+      "pt": "6% de chance de causar Pedra no alvo.",
+      "max_len": 63,
+      "slots": [
+        3097
+      ]
+    },
+    {
+      "en": "Stone 3",
+      "pt": "Pedra 3",
+      "max_len": 63,
+      "slots": [
+        3098
+      ]
+    },
+    {
+      "en": "13% chance to Stone target.",
+      "pt": "13% de chance de causar Pedra no alvo.",
+      "max_len": 63,
+      "slots": [
+        3099
+      ]
+    },
+    {
+      "en": "Stone 4",
+      "pt": "Pedra 4",
+      "max_len": 63,
+      "slots": [
+        3100
+      ]
+    },
+    {
+      "en": "25% chance to Stone target.",
+      "pt": "25% de chance de causar Pedra no alvo.",
+      "max_len": 63,
+      "slots": [
+        3101
+      ]
+    },
+    {
+      "en": "Stone 5",
+      "pt": "Pedra 5",
+      "max_len": 63,
+      "slots": [
+        3102
+      ]
+    },
+    {
+      "en": "100% chance to Stone target.",
+      "pt": "100% de chance de causar Pedra no alvo.",
+      "max_len": 63,
+      "slots": [
+        3103
+      ]
+    },
+    {
+      "en": "Doom 1",
+      "pt": "Ruína 1",
+      "max_len": 63,
+      "slots": [
+        3104
+      ]
+    },
+    {
+      "en": "3% chance to Doom target.",
+      "pt": "3% de chance de causar Ruína no alvo.",
+      "max_len": 63,
+      "slots": [
+        3105
+      ]
+    },
+    {
+      "en": "Doom 2",
+      "pt": "Ruína 2",
+      "max_len": 63,
+      "slots": [
+        3106
+      ]
+    },
+    {
+      "en": "6% chance to Doom target.",
+      "pt": "6% de chance de causar Ruína no alvo.",
+      "max_len": 63,
+      "slots": [
+        3107
+      ]
+    },
+    {
+      "en": "Doom 3",
+      "pt": "Ruína 3",
+      "max_len": 63,
+      "slots": [
+        3108
+      ]
+    },
+    {
+      "en": "13% chance to Doom target.",
+      "pt": "13% de chance de causar Ruína no alvo.",
+      "max_len": 63,
+      "slots": [
+        3109
+      ]
+    },
+    {
+      "en": "Doom 4",
+      "pt": "Ruína 4",
+      "max_len": 63,
+      "slots": [
+        3110
+      ]
+    },
+    {
+      "en": "25% chance to Doom target.",
+      "pt": "25% de chance de causar Ruína no alvo.",
+      "max_len": 63,
+      "slots": [
+        3111
+      ]
+    },
+    {
+      "en": "Doom 5",
+      "pt": "Ruína 5",
+      "max_len": 63,
+      "slots": [
+        3112
+      ]
+    },
+    {
+      "en": "100% chance to Doom target.",
+      "pt": "100% de chance de causar Ruína no alvo.",
+      "max_len": 63,
+      "slots": [
+        3113
+      ]
+    },
+    {
+      "en": "Weaken 1",
+      "pt": "Fraqueza 1",
+      "max_len": 63,
+      "slots": [
+        3114
+      ]
+    },
+    {
+      "en": "6% chance to reduce target's HP to 1.",
+      "pt": "6% de chance de reduzir o HP do alvo a 1.",
+      "max_len": 63,
+      "slots": [
+        3115
+      ]
+    },
+    {
+      "en": "Weaken 2",
+      "pt": "Fraqueza 2",
+      "max_len": 63,
+      "slots": [
+        3116
+      ]
+    },
+    {
+      "en": "13% chance to reduce target's HP to 1.",
+      "pt": "13% de chance de reduzir o HP do alvo a 1.",
+      "max_len": 63,
+      "slots": [
+        3117
+      ]
+    },
+    {
+      "en": "Weaken 3",
+      "pt": "Fraqueza 3",
+      "max_len": 63,
+      "slots": [
+        3118
+      ]
+    },
+    {
+      "en": "25% chance to reduce target's HP to 1.",
+      "pt": "25% de chance de reduzir o HP do alvo a 1.",
+      "max_len": 63,
+      "slots": [
+        3119
+      ]
+    },
+    {
+      "en": "Weaken 4",
+      "pt": "Fraqueza 4",
+      "max_len": 63,
+      "slots": [
+        3120
+      ]
+    },
+    {
+      "en": "50% chance to reduce target's HP to 1.",
+      "pt": "50% de chance de reduzir o HP do alvo a 1.",
+      "max_len": 63,
+      "slots": [
+        3121
+      ]
+    },
+    {
+      "en": "Weaken 5",
+      "pt": "Fraqueza 5",
+      "max_len": 63,
+      "slots": [
+        3122
+      ]
+    },
+    {
+      "en": "100% chance to reduce target's HP to 1.",
+      "pt": "100% de chance de reduzir o HP do alvo a 1.",
+      "max_len": 63,
+      "slots": [
+        3123
+      ]
+    },
+    {
+      "en": "Stasis 1",
+      "pt": "Estase 1",
+      "max_len": 63,
+      "slots": [
+        3124
+      ]
+    },
+    {
+      "en": "Deals 20 damage, regardless of target's DEF.",
+      "pt": "Causa 20 de dano, ignorando a DEF do alvo.",
+      "max_len": 63,
+      "slots": [
+        3125
+      ]
+    },
+    {
+      "en": "Stasis 2",
+      "pt": "Estase 2",
+      "max_len": 63,
+      "slots": [
+        3126
+      ]
+    },
+    {
+      "en": "Deals 50 damage, regardless of target's DEF.",
+      "pt": "Causa 50 de dano, ignorando a DEF do alvo.",
+      "max_len": 63,
+      "slots": [
+        3127
+      ]
+    },
+    {
+      "en": "Stasis 3",
+      "pt": "Estase 3",
+      "max_len": 63,
+      "slots": [
+        3128
+      ]
+    },
+    {
+      "en": "Deals 100 damage, regardless of target's DEF.",
+      "pt": "Causa 100 de dano, ignorando a DEF do alvo.",
+      "max_len": 63,
+      "slots": [
+        3129
+      ]
+    },
+    {
+      "en": "Stasis 4",
+      "pt": "Estase 4",
+      "max_len": 63,
+      "slots": [
+        3130
+      ]
+    },
+    {
+      "en": "Deals 200 damage, regardless of target's DEF.",
+      "pt": "Causa 200 de dano, ignorando a DEF do alvo.",
+      "max_len": 63,
+      "slots": [
+        3131
+      ]
+    },
+    {
+      "en": "Stasis 5",
+      "pt": "Estase 5",
+      "max_len": 63,
+      "slots": [
+        3132
+      ]
+    },
+    {
+      "en": "Deals 400 damage, regardless of target's DEF.",
+      "pt": "Causa 400 de dano, ignorando a DEF do alvo.",
+      "max_len": 63,
+      "slots": [
+        3133
+      ]
+    },
+    {
+      "en": "Haste 1",
+      "pt": "Pressa 1",
+      "max_len": 63,
+      "slots": [
+        3134
+      ]
+    },
+    {
+      "en": "Reduces target's wait time by 10.",
+      "pt": "Reduz o tempo de espera do alvo em 10.",
+      "max_len": 63,
+      "slots": [
+        3135
+      ]
+    },
+    {
+      "en": "Haste 2",
+      "pt": "Pressa 2",
+      "max_len": 63,
+      "slots": [
+        3136
+      ]
+    },
+    {
+      "en": "Reduces target's wait time by 20.",
+      "pt": "Reduz o tempo de espera do alvo em 20.",
+      "max_len": 63,
+      "slots": [
+        3137
+      ]
+    },
+    {
+      "en": "Haste 3",
+      "pt": "Pressa 3",
+      "max_len": 63,
+      "slots": [
+        3138
+      ]
+    },
+    {
+      "en": "Reduces target's wait time by 40.",
+      "pt": "Reduz o tempo de espera do alvo em 40.",
+      "max_len": 63,
+      "slots": [
+        3139
+      ]
+    },
+    {
+      "en": "Haste 4",
+      "pt": "Pressa 4",
+      "max_len": 63,
+      "slots": [
+        3140
+      ]
+    },
+    {
+      "en": "Reduces target's wait time by 60.",
+      "pt": "Reduz o tempo de espera do alvo em 60.",
+      "max_len": 63,
+      "slots": [
+        3141
+      ]
+    },
+    {
+      "en": "Haste 5",
+      "pt": "Pressa 5",
+      "max_len": 63,
+      "slots": [
+        3142
+      ]
+    },
+    {
+      "en": "Reduces target's wait time by 100.",
+      "pt": "Reduz o tempo de espera do alvo em 100.",
+      "max_len": 63,
+      "slots": [
+        3143
+      ]
+    },
+    {
+      "en": "Drain 1",
+      "pt": "Drenar 1",
+      "max_len": 63,
+      "slots": [
+        3144
+      ]
+    },
+    {
+      "en": "Heals HP by 6% of damage dealt.",
+      "pt": "Cura HP em 6% do dano causado.",
+      "max_len": 63,
+      "slots": [
+        3145
+      ]
+    },
+    {
+      "en": "Drain 2",
+      "pt": "Drenar 2",
+      "max_len": 63,
+      "slots": [
+        3146
+      ]
+    },
+    {
+      "en": "Heals HP by 13% of damage dealt.",
+      "pt": "Cura HP em 13% do dano causado.",
+      "max_len": 63,
+      "slots": [
+        3147
+      ]
+    },
+    {
+      "en": "Drain 3",
+      "pt": "Drenar 3",
+      "max_len": 63,
+      "slots": [
+        3148
+      ]
+    },
+    {
+      "en": "Heals HP by 25% of damage dealt.",
+      "pt": "Cura HP em 25% do dano causado.",
+      "max_len": 63,
+      "slots": [
+        3149
+      ]
+    },
+    {
+      "en": "Drain 4",
+      "pt": "Drenar 4",
+      "max_len": 63,
+      "slots": [
+        3150
+      ]
+    },
+    {
+      "en": "Heals HP by 50% of damage dealt.",
+      "pt": "Cura HP em 50% do dano causado.",
+      "max_len": 63,
+      "slots": [
+        3151
+      ]
+    },
+    {
+      "en": "Drain 5",
+      "pt": "Drenar 5",
+      "max_len": 63,
+      "slots": [
+        3152
+      ]
+    },
+    {
+      "en": "Heals HP by 100% of damage dealt.",
+      "pt": "Cura HP em 100% do dano causado.",
+      "max_len": 63,
+      "slots": [
+        3153
+      ]
+    },
+    {
+      "en": "Leech 1",
+      "pt": "Suga-SP 1",
+      "max_len": 63,
+      "slots": [
+        3154
+      ]
+    },
+    {
+      "en": "Restores SP by 2% of damage dealt.",
+      "pt": "Restaura SP em 2% do dano causado.",
+      "max_len": 63,
+      "slots": [
+        3155
+      ]
+    },
+    {
+      "en": "Leech 2",
+      "pt": "Suga-SP 2",
+      "max_len": 63,
+      "slots": [
+        3156
+      ]
+    },
+    {
+      "en": "Restores SP by 3% of damage dealt.",
+      "pt": "Restaura SP em 3% do dano causado.",
+      "max_len": 63,
+      "slots": [
+        3157
+      ]
+    },
+    {
+      "en": "Leech 3",
+      "pt": "Suga-SP 3",
+      "max_len": 63,
+      "slots": [
+        3158
+      ]
+    },
+    {
+      "en": "Restores SP by 6% of damage dealt.",
+      "pt": "Restaura SP em 6% do dano causado.",
+      "max_len": 63,
+      "slots": [
+        3159
+      ]
+    },
+    {
+      "en": "Leech 4",
+      "pt": "Suga-SP 4",
+      "max_len": 63,
+      "slots": [
+        3160
+      ]
+    },
+    {
+      "en": "Restores SP by 13% of damage dealt.",
+      "pt": "Restaura SP em 13% do dano causado.",
+      "max_len": 63,
+      "slots": [
+        3161
+      ]
+    },
+    {
+      "en": "Leech 5",
+      "pt": "Suga-SP 5",
+      "max_len": 63,
+      "slots": [
+        3162
+      ]
+    },
+    {
+      "en": "Restores SP by 25% of damage dealt.",
+      "pt": "Restaura SP em 25% do dano causado.",
+      "max_len": 63,
+      "slots": [
+        3163
+      ]
+    },
+    {
+      "en": "Fuse 1",
+      "pt": "Fusão 1",
+      "max_len": 63,
+      "slots": [
+        3164
+      ]
+    },
+    {
+      "en": "6% chance of Sleep, Stun, and Addle.",
+      "pt": "6% de chance de Sono, Atordoar e Confusão.",
+      "max_len": 63,
+      "slots": [
+        3165
+      ]
+    },
+    {
+      "en": "Fuse 2",
+      "pt": "Fusão 2",
+      "max_len": 63,
+      "slots": [
+        3166
+      ]
+    },
+    {
+      "en": "13% chance of Sleep, Stun, & Addle.",
+      "pt": "13% de chance de Sono, Atordoar e Confusão.",
+      "max_len": 63,
+      "slots": [
+        3167
+      ]
+    },
+    {
+      "en": "Fuse 3",
+      "pt": "Fusão 3",
+      "max_len": 63,
+      "slots": [
+        3168
+      ]
+    },
+    {
+      "en": "6% chance of Venom & Bind.",
+      "pt": "6% de chance de Veneno e Prisão.",
+      "max_len": 63,
+      "slots": [
+        3169
+      ]
+    },
+    {
+      "en": "Fuse 4",
+      "pt": "Fusão 4",
+      "max_len": 63,
+      "slots": [
+        3170
+      ]
+    },
+    {
+      "en": "25% chance of Venon, Bind, and Weaken.",
+      "pt": "25% de chance de Veneno, Prisão e Fraqueza.",
+      "max_len": 63,
+      "slots": [
+        3171
+      ]
+    },
+    {
+      "en": "Fuse 5",
+      "pt": "Fusão 5",
+      "max_len": 63,
+      "slots": [
+        3172
+      ]
+    },
+    {
+      "en": "100% chance of Venom, Bind, and Weaken.",
+      "pt": "100% de chance de Veneno, Prisão e Fraqueza.",
+      "max_len": 63,
+      "slots": [
+        3173
+      ]
+    },
+    {
+      "en": "Shave 1",
+      "pt": "Dreno 1",
+      "max_len": 63,
+      "slots": [
+        3174
+      ]
+    },
+    {
+      "en": "13% chance to reduce target's HP to 1/8.",
+      "pt": "13% de chance de reduzir HP do alvo a 1/8.",
+      "max_len": 63,
+      "slots": [
+        3175
+      ]
+    },
+    {
+      "en": "Shave 2",
+      "pt": "Dreno 2",
+      "max_len": 63,
+      "slots": [
+        3176
+      ]
+    },
+    {
+      "en": "25% chance to reduce target's HP to 1/8.",
+      "pt": "25% de chance de reduzir HP do alvo a 1/8.",
+      "max_len": 63,
+      "slots": [
+        3177
+      ]
+    },
+    {
+      "en": "Shave 3",
+      "pt": "Dreno 3",
+      "max_len": 63,
+      "slots": [
+        3178
+      ]
+    },
+    {
+      "en": "25% chance to reduce target's HP to 1/4.",
+      "pt": "25% de chance de reduzir HP do alvo a 1/4.",
+      "max_len": 63,
+      "slots": [
+        3179
+      ]
+    },
+    {
+      "en": "Shave 4",
+      "pt": "Dreno 4",
+      "max_len": 63,
+      "slots": [
+        3180
+      ]
+    },
+    {
+      "en": "50% chance to reduce target's HP to 1/4.",
+      "pt": "50% de chance de reduzir HP do alvo a 1/4.",
+      "max_len": 63,
+      "slots": [
+        3181
+      ]
+    },
+    {
+      "en": "Shave 5",
+      "pt": "Dreno 5",
+      "max_len": 63,
+      "slots": [
+        3182
+      ]
+    },
+    {
+      "en": "100% chance to reduce target's HP to 1/4.",
+      "pt": "100% de chance de reduzir HP do alvo a 1/4.",
+      "max_len": 63,
+      "slots": [
+        3183
+      ]
+    },
+    {
+      "en": "Bullseye",
+      "pt": "Na Mosca",
+      "max_len": 63,
+      "slots": [
+        3184
+      ]
+    },
+    {
+      "en": "Increases accuracy of attacks to 100%.",
+      "pt": "Aumenta a precisão dos ataques para 100%.",
+      "max_len": 63,
+      "slots": [
+        3185
+      ]
+    },
+    {
+      "en": "Calm",
+      "pt": "Calma",
+      "max_len": 63,
+      "slots": [
+        3186
+      ]
+    },
+    {
+      "en": "100% of attacks hit as critical hits.",
+      "pt": "100% dos ataques acertam como críticos.",
+      "max_len": 63,
+      "slots": [
+        3187
+      ]
+    },
+    {
+      "en": "Alert",
+      "pt": "Alerta",
+      "max_len": 63,
+      "slots": [
+        3188
+      ]
+    },
+    {
+      "en": "Reduces SP cost to 1.",
+      "pt": "Reduz o custo de SP para 1.",
+      "max_len": 63,
+      "slots": [
+        3189
+      ]
+    },
+    {
+      "en": "Focus",
+      "pt": "Foco",
+      "max_len": 63,
+      "slots": [
+        3190
+      ]
+    },
+    {
+      "en": "Amplifies effects by 25%.",
+      "pt": "Amplifica os efeitos em 25%.",
+      "max_len": 63,
+      "slots": [
+        3191
+      ]
+    },
+    {
+      "en": "Miracle",
+      "pt": "Milagre",
+      "max_len": 63,
+      "slots": [
+        3192
+      ]
+    },
+    {
+      "en": "Reduce SP cost to 1 & amplify effects by 25%.",
+      "pt": "Reduz custo de SP a 1 e amplia efeitos em 25%.",
+      "max_len": 63,
+      "slots": [
+        3193
+      ]
+    },
+    {
+      "en": "Extend 1",
+      "pt": "Estender 1",
+      "max_len": 63,
+      "slots": [
+        3194
+      ]
+    },
+    {
+      "en": "Extends duration of effects by 10%.",
+      "pt": "Estende a duração dos efeitos em 10%.",
+      "max_len": 63,
+      "slots": [
+        3195
+      ]
+    },
+    {
+      "en": "Extend 2",
+      "pt": "Estender 2",
+      "max_len": 63,
+      "slots": [
+        3196
+      ]
+    },
+    {
+      "en": "Extends duration of effects by 25%.",
+      "pt": "Estende a duração dos efeitos em 25%.",
+      "max_len": 63,
+      "slots": [
+        3197
+      ]
+    },
+    {
+      "en": "Extend 3",
+      "pt": "Estender 3",
+      "max_len": 63,
+      "slots": [
+        3198
+      ]
+    },
+    {
+      "en": "Extends duration of effects by 50%.",
+      "pt": "Estende a duração dos efeitos em 50%.",
+      "max_len": 63,
+      "slots": [
+        3199
+      ]
+    },
+    {
+      "en": "Extend 4",
+      "pt": "Estender 4",
+      "max_len": 63,
+      "slots": [
+        3200
+      ]
+    },
+    {
+      "en": "Extends duration of effects by 100%.",
+      "pt": "Estende a duração dos efeitos em 100%.",
+      "max_len": 63,
+      "slots": [
+        3201
+      ]
+    },
+    {
+      "en": "Extend 5",
+      "pt": "Estender 5",
+      "max_len": 63,
+      "slots": [
+        3202
+      ]
+    },
+    {
+      "en": "Extends duration of effects by 200%.",
+      "pt": "Estende a duração dos efeitos em 200%.",
+      "max_len": 63,
+      "slots": [
+        3203
+      ]
+    },
+    {
+      "en": "Increases strength. Effect lost when unequipped.",
+      "pt": "Aumenta força. Efeito perdido ao desequipar.",
+      "max_len": 63,
+      "slots": [
+        3205,
+        3293
+      ]
+    },
+    {
+      "en": "STR +1",
+      "pt": "STR +1",
+      "max_len": 63,
+      "slots": [
+        3206
+      ]
+    },
+    {
+      "en": "STR +2",
+      "pt": "STR +2",
+      "max_len": 63,
+      "slots": [
+        3208
+      ]
+    },
+    {
+      "en": "STR +3",
+      "pt": "STR +3",
+      "max_len": 63,
+      "slots": [
+        3210
+      ]
+    },
+    {
+      "en": "STR +4",
+      "pt": "STR +4",
+      "max_len": 63,
+      "slots": [
+        3212
+      ]
+    },
+    {
+      "en": "STR +5",
+      "pt": "STR +5",
+      "max_len": 63,
+      "slots": [
+        3214
+      ]
+    },
+    {
+      "en": "STR +6",
+      "pt": "STR +6",
+      "max_len": 63,
+      "slots": [
+        3216
+      ]
+    },
+    {
+      "en": "STR +7",
+      "pt": "STR +7",
+      "max_len": 63,
+      "slots": [
+        3218
+      ]
+    },
+    {
+      "en": "STR +8",
+      "pt": "STR +8",
+      "max_len": 63,
+      "slots": [
+        3220
+      ]
+    },
+    {
+      "en": "STR +9",
+      "pt": "STR +9",
+      "max_len": 63,
+      "slots": [
+        3222
+      ]
+    },
+    {
+      "en": "STR +10",
+      "pt": "STR +10",
+      "max_len": 63,
+      "slots": [
+        3224
+      ]
+    },
+    {
+      "en": "Increases vitality. Effect lost when unequipped.",
+      "pt": "Aumenta vitalidade. Efeito perdido ao desequipar.",
+      "max_len": 63,
+      "slots": [
+        3227,
+        3305
+      ]
+    },
+    {
+      "en": "VIT +1",
+      "pt": "VIT +1",
+      "max_len": 63,
+      "slots": [
+        3228
+      ]
+    },
+    {
+      "en": "VIT +2",
+      "pt": "VIT +2",
+      "max_len": 63,
+      "slots": [
+        3230
+      ]
+    },
+    {
+      "en": "VIT +3",
+      "pt": "VIT +3",
+      "max_len": 63,
+      "slots": [
+        3232
+      ]
+    },
+    {
+      "en": "VIT +4",
+      "pt": "VIT +4",
+      "max_len": 63,
+      "slots": [
+        3234
+      ]
+    },
+    {
+      "en": "VIT +5",
+      "pt": "VIT +5",
+      "max_len": 63,
+      "slots": [
+        3236
+      ]
+    },
+    {
+      "en": "VIT +6",
+      "pt": "VIT +6",
+      "max_len": 63,
+      "slots": [
+        3238
+      ]
+    },
+    {
+      "en": "VIT +7",
+      "pt": "VIT +7",
+      "max_len": 63,
+      "slots": [
+        3240
+      ]
+    },
+    {
+      "en": "VIT +8",
+      "pt": "VIT +8",
+      "max_len": 63,
+      "slots": [
+        3242
+      ]
+    },
+    {
+      "en": "VIT +9",
+      "pt": "VIT +9",
+      "max_len": 63,
+      "slots": [
+        3244
+      ]
+    },
+    {
+      "en": "VIT +10",
+      "pt": "VIT +10",
+      "max_len": 63,
+      "slots": [
+        3246
+      ]
+    },
+    {
+      "en": "Increases agility. Effect lost when unequipped.",
+      "pt": "Aumenta agilidade. Efeito perdido ao desequipar.",
+      "max_len": 63,
+      "slots": [
+        3249,
+        3317
+      ]
+    },
+    {
+      "en": "AGI +1",
+      "pt": "AGI +1",
+      "max_len": 63,
+      "slots": [
+        3250
+      ]
+    },
+    {
+      "en": "AGI +2",
+      "pt": "AGI +2",
+      "max_len": 63,
+      "slots": [
+        3252
+      ]
+    },
+    {
+      "en": "AGI +3",
+      "pt": "AGI +3",
+      "max_len": 63,
+      "slots": [
+        3254
+      ]
+    },
+    {
+      "en": "AGI +4",
+      "pt": "AGI +4",
+      "max_len": 63,
+      "slots": [
+        3256
+      ]
+    },
+    {
+      "en": "AGI +5",
+      "pt": "AGI +5",
+      "max_len": 63,
+      "slots": [
+        3258
+      ]
+    },
+    {
+      "en": "AGI +6",
+      "pt": "AGI +6",
+      "max_len": 63,
+      "slots": [
+        3260
+      ]
+    },
+    {
+      "en": "AGI +7",
+      "pt": "AGI +7",
+      "max_len": 63,
+      "slots": [
+        3262
+      ]
+    },
+    {
+      "en": "AGI +8",
+      "pt": "AGI +8",
+      "max_len": 63,
+      "slots": [
+        3264
+      ]
+    },
+    {
+      "en": "AGI +9",
+      "pt": "AGI +9",
+      "max_len": 63,
+      "slots": [
+        3266
+      ]
+    },
+    {
+      "en": "AGI +10",
+      "pt": "AGI +10",
+      "max_len": 63,
+      "slots": [
+        3268
+      ]
+    },
+    {
+      "en": "Increases wisdom. Effect lost when unequipped.",
+      "pt": "Aumenta sabedoria. Efeito perdido ao desequipar.",
+      "max_len": 63,
+      "slots": [
+        3271,
+        3329
+      ]
+    },
+    {
+      "en": "WIS +1",
+      "pt": "WIS +1",
+      "max_len": 63,
+      "slots": [
+        3272
+      ]
+    },
+    {
+      "en": "WIS +2",
+      "pt": "WIS +2",
+      "max_len": 63,
+      "slots": [
+        3274
+      ]
+    },
+    {
+      "en": "WIS +3",
+      "pt": "WIS +3",
+      "max_len": 63,
+      "slots": [
+        3276
+      ]
+    },
+    {
+      "en": "WIS +4",
+      "pt": "WIS +4",
+      "max_len": 63,
+      "slots": [
+        3278
+      ]
+    },
+    {
+      "en": "WIS +5",
+      "pt": "WIS +5",
+      "max_len": 63,
+      "slots": [
+        3280
+      ]
+    },
+    {
+      "en": "WIS +6",
+      "pt": "WIS +6",
+      "max_len": 63,
+      "slots": [
+        3282
+      ]
+    },
+    {
+      "en": "WIS +7",
+      "pt": "WIS +7",
+      "max_len": 63,
+      "slots": [
+        3284
+      ]
+    },
+    {
+      "en": "WIS +8",
+      "pt": "WIS +8",
+      "max_len": 63,
+      "slots": [
+        3286
+      ]
+    },
+    {
+      "en": "WIS +9",
+      "pt": "WIS +9",
+      "max_len": 63,
+      "slots": [
+        3288
+      ]
+    },
+    {
+      "en": "WIS +10",
+      "pt": "WIS +10",
+      "max_len": 63,
+      "slots": [
+        3290
+      ]
+    },
+    {
+      "en": "STR +5%",
+      "pt": "STR +5%",
+      "max_len": 63,
+      "slots": [
+        3294
+      ]
+    },
+    {
+      "en": "STR +10%",
+      "pt": "STR +10%",
+      "max_len": 63,
+      "slots": [
+        3296
+      ]
+    },
+    {
+      "en": "STR +15%",
+      "pt": "STR +15%",
+      "max_len": 63,
+      "slots": [
+        3298
+      ]
+    },
+    {
+      "en": "STR +20%",
+      "pt": "STR +20%",
+      "max_len": 63,
+      "slots": [
+        3300
+      ]
+    },
+    {
+      "en": "STR +25%",
+      "pt": "STR +25%",
+      "max_len": 63,
+      "slots": [
+        3302
+      ]
+    },
+    {
+      "en": "VIT +5%",
+      "pt": "VIT +5%",
+      "max_len": 63,
+      "slots": [
+        3306
+      ]
+    },
+    {
+      "en": "VIT +10%",
+      "pt": "VIT +10%",
+      "max_len": 63,
+      "slots": [
+        3308
+      ]
+    },
+    {
+      "en": "VIT +15%",
+      "pt": "VIT +15%",
+      "max_len": 63,
+      "slots": [
+        3310
+      ]
+    },
+    {
+      "en": "VIT +20%",
+      "pt": "VIT +20%",
+      "max_len": 63,
+      "slots": [
+        3312
+      ]
+    },
+    {
+      "en": "VIT +25%",
+      "pt": "VIT +25%",
+      "max_len": 63,
+      "slots": [
+        3314
+      ]
+    },
+    {
+      "en": "AGI +5%",
+      "pt": "AGI +5%",
+      "max_len": 63,
+      "slots": [
+        3318
+      ]
+    },
+    {
+      "en": "AGI +10%",
+      "pt": "AGI +10%",
+      "max_len": 63,
+      "slots": [
+        3320
+      ]
+    },
+    {
+      "en": "AGI +15%",
+      "pt": "AGI +15%",
+      "max_len": 63,
+      "slots": [
+        3322
+      ]
+    },
+    {
+      "en": "AGI +20%",
+      "pt": "AGI +20%",
+      "max_len": 63,
+      "slots": [
+        3324
+      ]
+    },
+    {
+      "en": "AGI +25%",
+      "pt": "AGI +25%",
+      "max_len": 63,
+      "slots": [
+        3326
+      ]
+    },
+    {
+      "en": "WIS +5%",
+      "pt": "WIS +5%",
+      "max_len": 63,
+      "slots": [
+        3330
+      ]
+    },
+    {
+      "en": "WIS +10%",
+      "pt": "WIS +10%",
+      "max_len": 63,
+      "slots": [
+        3332
+      ]
+    },
+    {
+      "en": "WIS +15%",
+      "pt": "WIS +15%",
+      "max_len": 63,
+      "slots": [
+        3334
+      ]
+    },
+    {
+      "en": "WIS +20%",
+      "pt": "WIS +20%",
+      "max_len": 63,
+      "slots": [
+        3336
+      ]
+    },
+    {
+      "en": "WIS +25%",
+      "pt": "WIS +25%",
+      "max_len": 63,
+      "slots": [
+        3338
+      ]
+    },
+    {
+      "en": "Increases HP. Effect lost when unequipped.",
+      "pt": "Aumenta HP. Efeito perdido ao desequipar.",
+      "max_len": 63,
+      "slots": [
+        3341
+      ]
+    },
+    {
+      "en": "HP +10%",
+      "pt": "HP +10%",
+      "max_len": 63,
+      "slots": [
+        3342
+      ]
+    },
+    {
+      "en": "HP +20%",
+      "pt": "HP +20%",
+      "max_len": 63,
+      "slots": [
+        3344
+      ]
+    },
+    {
+      "en": "HP +30%",
+      "pt": "HP +30%",
+      "max_len": 63,
+      "slots": [
+        3346
+      ]
+    },
+    {
+      "en": "HP +40%",
+      "pt": "HP +40%",
+      "max_len": 63,
+      "slots": [
+        3348
+      ]
+    },
+    {
+      "en": "HP +50%",
+      "pt": "HP +50%",
+      "max_len": 63,
+      "slots": [
+        3350
+      ]
+    },
+    {
+      "en": "Increases SP. Effect lost when unequipped.",
+      "pt": "Aumenta SP. Efeito perdido ao desequipar.",
+      "max_len": 63,
+      "slots": [
+        3353
+      ]
+    },
+    {
+      "en": "SP +10%",
+      "pt": "SP +10%",
+      "max_len": 63,
+      "slots": [
+        3354
+      ]
+    },
+    {
+      "en": "SP +20%",
+      "pt": "SP +20%",
+      "max_len": 63,
+      "slots": [
+        3356
+      ]
+    },
+    {
+      "en": "SP +30%",
+      "pt": "SP +30%",
+      "max_len": 63,
+      "slots": [
+        3358
+      ]
+    },
+    {
+      "en": "SP +40%",
+      "pt": "SP +40%",
+      "max_len": 63,
+      "slots": [
+        3360
+      ]
+    },
+    {
+      "en": "SP +50%",
+      "pt": "SP +50%",
+      "max_len": 63,
+      "slots": [
+        3362
+      ]
+    },
+    {
+      "en": "Awards an additional point of strength when the character gains ",
+      "pt": "Concede +1 ponto de força ao subir de nível.",
+      "max_len": 63,
+      "slots": [
+        3369
+      ]
+    },
+    {
+      "en": "Awards an additional point of vitality when the character gains ",
+      "pt": "Concede +1 ponto de vitalidade ao subir de nível.",
+      "max_len": 63,
+      "slots": [
+        3371
+      ]
+    },
+    {
+      "en": "Awards an additional point of agility when the character gains a",
+      "pt": "Concede +1 ponto de agilidade ao subir de nível.",
+      "max_len": 63,
+      "slots": [
+        3373
+      ]
+    },
+    {
+      "en": "Awards an additional point of wisdom when the character gains a ",
+      "pt": "Concede +1 ponto de sabedoria ao subir de nível.",
+      "max_len": 63,
+      "slots": [
+        3375
+      ]
+    },
+    {
+      "en": "Increases HP and SP by 50%. Effect lost when unequipped.",
+      "pt": "Aumenta HP e SP em 50% enquanto equipado.",
+      "max_len": 63,
+      "slots": [
+        3377
+      ]
+    },
+    {
+      "en": "Increases strength and vitality by 10. Effect lost when unequipp",
+      "pt": "Aumenta força e vitalidade em 10 enquanto equipado.",
+      "max_len": 63,
+      "slots": [
+        3379
+      ]
+    },
+    {
+      "en": "Increases strength and agility by 10. Effect lost when unequippe",
+      "pt": "Aumenta força e agilidade em 10 enquanto equipado.",
+      "max_len": 63,
+      "slots": [
+        3381
+      ]
+    },
+    {
+      "en": "Increases agility and wisdom by 10. Effect lost when unequipped.",
+      "pt": "Aumenta agilidade e sabedoria em 10 enquanto equipado.",
+      "max_len": 63,
+      "slots": [
+        3383
+      ]
+    },
+    {
+      "en": "Increases all core stats by 10. Effect lost when unequipped.",
+      "pt": "Aumenta todos os atributos em 10 enquanto equipado.",
+      "max_len": 63,
+      "slots": [
+        3385
+      ]
+    },
+    {
+      "en": "Immune to Toss and Bash, but agility is halved.",
+      "pt": "Imune a Arremesso e Pancada, mas agilidade cai à metade.",
+      "max_len": 63,
+      "slots": [
+        3391
+      ]
+    },
+    {
+      "en": "Vulnerable to Toss and Bash, but agility is doubled.",
+      "pt": "Vulnerável a Arremesso e Pancada, mas agilidade dobra.",
+      "max_len": 63,
+      "slots": [
+        3393
+      ]
+    },
+    {
+      "en": "Physical damage taken is halved, but evasion is reduced to 0. ",
+      "pt": "Dano físico recebido cai pela metade, mas esquiva vai a 0.",
+      "max_len": 63,
+      "slots": [
+        3395
+      ]
+    },
+    {
+      "en": "Physical damage taken is doubled, but evasion is also doubled.",
+      "pt": "Dano físico recebido dobra, mas a esquiva também dobra.",
+      "max_len": 63,
+      "slots": [
+        3397
+      ]
+    },
+    {
+      "en": "Increases potency of consumable items by 25%.",
+      "pt": "Aumenta a potência de itens consumíveis em 25%.",
+      "max_len": 63,
+      "slots": [
+        3403
+      ]
+    },
+    {
+      "en": "Increases physical damage to flying enemies by 25%.",
+      "pt": "Aumenta dano físico contra inimigos voadores em 25%.",
+      "max_len": 63,
+      "slots": [
+        3415
+      ]
+    },
+    {
+      "en": "Increases physical damage to non-flying enemies by 25%.",
+      "pt": "Aumenta dano físico contra inimigos terrestres em 25%.",
+      "max_len": 63,
+      "slots": [
+        3417
+      ]
+    },
+    {
+      "en": "Increases potency of special attacks, but halves damage of regul",
+      "pt": "Potencializa atq. especiais, mas reduz dano comum pela metade.",
+      "max_len": 63,
+      "slots": [
+        3423
+      ]
+    },
+    {
+      "en": "Guidanceks.",
+      "pt": "Orientação",
+      "max_len": 63,
+      "slots": [
+        3424
+      ]
+    },
+    {
+      "en": "All special attack commands become the same.",
+      "pt": "Todos os comandos de ataque especial ficam iguais.",
+      "max_len": 63,
+      "slots": [
+        3425
+      ]
+    },
+    {
+      "en": "Character's turn immediately follows character with Vanguard. ",
+      "pt": "Turno vem logo após o personagem com Vanguarda.",
+      "max_len": 63,
+      "slots": [
+        3429
+      ]
+    },
+    {
+      "en": "Increases ATK, DEF, and AGI and character regenerates HP during ",
+      "pt": "Aumenta ATK, DEF e AGI e regenera HP em batalha.",
+      "max_len": 63,
+      "slots": [
+        3447
+      ]
+    },
+    {
+      "en": "EXP x2.",
+      "pt": "EXP x2",
+      "max_len": 63,
+      "slots": [
+        3448
+      ]
+    },
+    {
+      "en": "Character earns twice as much EXP.",
+      "pt": "O personagem ganha o dobro de EXP.",
+      "max_len": 63,
+      "slots": [
+        3449
+      ]
+    },
+    {
+      "en": "Party earns twice as much EXP.",
+      "pt": "O grupo ganha o dobro de EXP.",
+      "max_len": 63,
+      "slots": [
+        3451
+      ]
+    },
+    {
+      "en": "Reserve characters not in battle earn EXP.",
+      "pt": "Personagens na reserva também ganham EXP.",
+      "max_len": 63,
+      "slots": [
+        3453
+      ]
+    },
+    {
+      "en": "Battles yield twice as much gold.",
+      "pt": "Batalhas rendem o dobro de ouro.",
+      "max_len": 63,
+      "slots": [
+        3455,
+        3457
+      ]
+    },
+    {
+      "en": "Doubles chance of finding items.",
+      "pt": "Dobra a chance de encontrar itens.",
+      "max_len": 63,
+      "slots": [
+        3459,
+        3461
+      ]
+    },
+    {
+      "en": "Increases chance of finding rare items.",
+      "pt": "Aumenta a chance de encontrar itens raros.",
+      "max_len": 63,
+      "slots": [
+        3463
+      ]
+    },
+    {
+      "en": "Character earns twice as many Customization Points.",
+      "pt": "O personagem ganha o dobro de Pontos de Customização.",
+      "max_len": 63,
+      "slots": [
+        3465
+      ]
+    },
+    {
+      "en": "Party earns twice as manyCustomization Points.",
+      "pt": "O grupo ganha o dobro de Pontos de Customização.",
+      "max_len": 63,
+      "slots": [
+        3467
+      ]
+    },
+    {
+      "en": "Reduces party's wait time atstart of battle to 0.",
+      "pt": "Zera o tempo de espera do grupo ao iniciar a batalha.",
+      "max_len": 63,
+      "slots": [
+        3477
+      ]
+    },
+    {
+      "en": "Character's turn comes first at start of battle.",
+      "pt": "O turno do personagem vem primeiro ao iniciar a batalha.",
+      "max_len": 63,
+      "slots": [
+        3479,
+        3481
+      ]
+    },
+    {
+      "en": "Raises party's moraleat start of battle.",
+      "pt": "Aumenta a moral do grupo ao iniciar a batalha.",
+      "max_len": 63,
+      "slots": [
+        3483,
+        3485
+      ]
+    },
+    {
+      "en": "Lowers enemy morale at start of battle.",
+      "pt": "Reduz a moral inimiga ao iniciar a batalha.",
+      "max_len": 63,
+      "slots": [
+        3487
+      ]
+    },
+    {
+      "en": "Partially restores party'sHP at start of battle.",
+      "pt": "Restaura parte do HP do grupo ao iniciar a batalha.",
+      "max_len": 63,
+      "slots": [
+        3489
+      ]
+    },
+    {
+      "en": "Partially restores party'sSP at start of battle.",
+      "pt": "Restaura parte do SP do grupo ao iniciar a batalha.",
+      "max_len": 63,
+      "slots": [
+        3491
+      ]
+    },
+    {
+      "en": "Increases stats at start ofbattle.",
+      "pt": "Aumenta os atributos ao iniciar a batalha.",
+      "max_len": 63,
+      "slots": [
+        3493
+      ]
+    },
+    {
+      "en": "Grants 1 BP at start of turn.",
+      "pt": "Concede 1 BP no início do turno.",
+      "max_len": 63,
+      "slots": [
+        3509,
+        3513
+      ]
+    },
+    {
+      "en": "Grants 2 BP at start of turn.",
+      "pt": "Concede 2 BP no início do turno.",
+      "max_len": 63,
+      "slots": [
+        3511
+      ]
+    },
+    {
+      "en": "Grants or removes 1 BP at start of turn.",
+      "pt": "Concede ou remove 1 BP no início do turno.",
+      "max_len": 63,
+      "slots": [
+        3515
+      ]
+    },
+    {
+      "en": "Increases damage of next attack.",
+      "pt": "Aumenta o dano do próximo ataque.",
+      "max_len": 63,
+      "slots": [
+        3517
+      ]
+    },
+    {
+      "en": "Increases damage of next attack made and received.",
+      "pt": "Aumenta o dano do próximo ataque causado e recebido.",
+      "max_len": 63,
+      "slots": [
+        3519
+      ]
+    },
+    {
+      "en": "Returns double damage when attacked.",
+      "pt": "Devolve o dobro de dano ao ser atacado.",
+      "max_len": 63,
+      "slots": [
+        3521
+      ]
+    },
+    {
+      "en": "Increases damage dealt by the amount of HP the character has los",
+      "pt": "Aumenta o dano causado conforme o HP perdido.",
+      "max_len": 63,
+      "slots": [
+        3523
+      ]
+    },
+    {
+      "en": "Reduces damage taken defending to 0 and defending does not consu",
+      "pt": "Zera dano recebido ao defender e não gasta pontos de bloqueio.",
+      "max_len": 63,
+      "slots": [
+        3543
+      ]
+    },
+    {
+      "en": "Impenetrablents.",
+      "pt": "Impenetrável",
+      "max_len": 63,
+      "slots": [
+        3544
+      ]
+    },
+    {
+      "en": "Reduces damage taken to0 while defending.",
+      "pt": "Reduz o dano recebido a 0 ao defender.",
+      "max_len": 63,
+      "slots": [
+        3545
+      ]
+    },
+    {
+      "en": "Defending does not consume block points.",
+      "pt": "Defender não consome pontos de bloqueio.",
+      "max_len": 63,
+      "slots": [
+        3547,
+        3549
+      ]
+    },
+    {
+      "en": "Opponent's turn ends when blocking.",
+      "pt": "O turno do oponente termina ao bloquear.",
+      "max_len": 63,
+      "slots": [
+        3551,
+        3553
+      ]
+    },
+    {
+      "en": "Prevents HP from falling below 1.(Once per battle.)",
+      "pt": "Impede o HP de cair abaixo de 1 (1x por batalha).",
+      "max_len": 63,
+      "slots": [
+        3569
+      ]
+    },
+    {
+      "en": "Reduces time between turns aftertaking damage.",
+      "pt": "Reduz o tempo entre turnos após sofrer dano.",
+      "max_len": 63,
+      "slots": [
+        3573
+      ]
+    },
+    {
+      "en": "Greatly reduces time between turns after taking damage.",
+      "pt": "Reduz muito o tempo entre turnos após sofrer dano.",
+      "max_len": 63,
+      "slots": [
+        3575,
+        3577
+      ]
+    },
+    {
+      "en": "Interrupts opponent's chance of an assist.",
+      "pt": "Interrompe a chance de assistência do oponente.",
+      "max_len": 63,
+      "slots": [
+        3579
+      ]
+    },
+    {
+      "en": "Increases ATK after taking damage.",
+      "pt": "Aumenta o ATK após sofrer dano.",
+      "max_len": 63,
+      "slots": [
+        3581,
+        3583
+      ]
+    },
+    {
+      "en": "Increases DEF after taking damage.",
+      "pt": "Aumenta a DEF após sofrer dano.",
+      "max_len": 63,
+      "slots": [
+        3585,
+        3587
+      ]
+    },
+    {
+      "en": "Restores a large amount of SP after taking damage.",
+      "pt": "Restaura grande quantidade de SP após sofrer dano.",
+      "max_len": 63,
+      "slots": [
+        3589
+      ]
+    },
+    {
+      "en": "Reduces time required to flee from battle.",
+      "pt": "Reduz o tempo necessário para fugir da batalha.",
+      "max_len": 63,
+      "slots": [
+        3595
+      ]
+    },
+    {
+      "en": "Fleeing from battle occurs instantly.",
+      "pt": "A fuga da batalha ocorre instantaneamente.",
+      "max_len": 63,
+      "slots": [
+        3597
+      ]
+    },
+    {
+      "en": "Gives chance of finding an itemwhile moving on the map.",
+      "pt": "Dá chance de achar um item ao andar pelo mapa.",
+      "max_len": 63,
+      "slots": [
+        3601
+      ]
+    },
+    {
+      "en": "Gives chance of finding gold while moving on the map.",
+      "pt": "Dá chance de achar ouro ao andar pelo mapa.",
+      "max_len": 63,
+      "slots": [
+        3603
+      ]
+    },
+    {
+      "en": "Reduces fire, water, air, and earth damage to 1.",
+      "pt": "Reduz dano de Fogo, Água, Ar e Terra para 1.",
+      "max_len": 63,
+      "slots": [
+        3631
+      ]
+    },
+    {
+      "en": "Reduces elemental damage to 1 but doubles physical damage.",
+      "pt": "Reduz dano elemental a 1, mas dobra o dano físico.",
+      "max_len": 63,
+      "slots": [
+        3633
+      ]
+    },
+    {
+      "en": "Reduces blade, blunt, and gun damage by 25%.",
+      "pt": "Reduz dano de Lâmina, Impacto e Tiro em 25%.",
+      "max_len": 63,
+      "slots": [
+        3653
+      ]
+    },
+    {
+      "en": "Reduces blade, blunt, and gun damage to 0.",
+      "pt": "Reduz dano de Lâmina, Impacto e Tiro para 0.",
+      "max_len": 63,
+      "slots": [
+        3655
+      ]
+    },
+    {
+      "en": "Reduces physical damage to 0 but doubles elemental damage.",
+      "pt": "Reduz dano físico a 0, mas dobra o dano elemental.",
+      "max_len": 63,
+      "slots": [
+        3657
+      ]
+    },
+    {
+      "en": "Grants immunity to all debuffs except Doom.",
+      "pt": "Concede imunidade a todas as penalidades, exceto Ruína.",
+      "max_len": 63,
+      "slots": [
+        3673
+      ]
+    },
+    {
+      "en": "Dmy",
+      "pt": "Dmy",
+      "max_len": 63,
+      "slots": [
+        3684
+      ]
+    },
+    {
+      "en": "Wtr1",
+      "pt": "Águ1",
+      "max_len": 63,
+      "slots": [
+        3686
+      ]
+    },
+    {
+      "en": "Water x1",
+      "pt": "Água x1",
+      "max_len": 63,
+      "slots": [
+        3687
+      ]
+    },
+    {
+      "en": "Wtr2",
+      "pt": "Águ2",
+      "max_len": 63,
+      "slots": [
+        3688
+      ]
+    },
+    {
+      "en": "Water x2",
+      "pt": "Água x2",
+      "max_len": 63,
+      "slots": [
+        3689
+      ]
+    },
+    {
+      "en": "Wtr3",
+      "pt": "Águ3",
+      "max_len": 63,
+      "slots": [
+        3690
+      ]
+    },
+    {
+      "en": "Water x3",
+      "pt": "Água x3",
+      "max_len": 63,
+      "slots": [
+        3691
+      ]
+    },
+    {
+      "en": "Wtr4",
+      "pt": "Águ4",
+      "max_len": 63,
+      "slots": [
+        3692
+      ]
+    },
+    {
+      "en": "Water x4",
+      "pt": "Água x4",
+      "max_len": 63,
+      "slots": [
+        3693
+      ]
+    },
+    {
+      "en": "Fir1",
+      "pt": "Fog1",
+      "max_len": 63,
+      "slots": [
+        3694
+      ]
+    },
+    {
+      "en": "Fire x1",
+      "pt": "Fogo x1",
+      "max_len": 63,
+      "slots": [
+        3695
+      ]
+    },
+    {
+      "en": "Fir2",
+      "pt": "Fog2",
+      "max_len": 63,
+      "slots": [
+        3696
+      ]
+    },
+    {
+      "en": "Fire x2",
+      "pt": "Fogo x2",
+      "max_len": 63,
+      "slots": [
+        3697
+      ]
+    },
+    {
+      "en": "Fir3",
+      "pt": "Fog3",
+      "max_len": 63,
+      "slots": [
+        3698
+      ]
+    },
+    {
+      "en": "Fire x3",
+      "pt": "Fogo x3",
+      "max_len": 63,
+      "slots": [
+        3699
+      ]
+    },
+    {
+      "en": "Fir4",
+      "pt": "Fog4",
+      "max_len": 63,
+      "slots": [
+        3700
+      ]
+    },
+    {
+      "en": "Fire x4",
+      "pt": "Fogo x4",
+      "max_len": 63,
+      "slots": [
+        3701
+      ]
+    },
+    {
+      "en": "Eth1",
+      "pt": "Ter1",
+      "max_len": 63,
+      "slots": [
+        3702
+      ]
+    },
+    {
+      "en": "Earth x1",
+      "pt": "Terra x1",
+      "max_len": 63,
+      "slots": [
+        3703
+      ]
+    },
+    {
+      "en": "Eth2",
+      "pt": "Ter2",
+      "max_len": 63,
+      "slots": [
+        3704
+      ]
+    },
+    {
+      "en": "Earth x2",
+      "pt": "Terra x2",
+      "max_len": 63,
+      "slots": [
+        3705
+      ]
+    },
+    {
+      "en": "Eth3",
+      "pt": "Ter3",
+      "max_len": 63,
+      "slots": [
+        3706
+      ]
+    },
+    {
+      "en": "Earth x3",
+      "pt": "Terra x3",
+      "max_len": 63,
+      "slots": [
+        3707
+      ]
+    },
+    {
+      "en": "Eth4",
+      "pt": "Ter4",
+      "max_len": 63,
+      "slots": [
+        3708
+      ]
+    },
+    {
+      "en": "Earth x4",
+      "pt": "Terra x4",
+      "max_len": 63,
+      "slots": [
+        3709
+      ]
+    },
+    {
+      "en": "Air1",
+      "pt": "Ar1",
+      "max_len": 63,
+      "slots": [
+        3710
+      ]
+    },
+    {
+      "en": "Air x1",
+      "pt": "Ar x1",
+      "max_len": 63,
+      "slots": [
+        3711
+      ]
+    },
+    {
+      "en": "Air2",
+      "pt": "Ar2",
+      "max_len": 63,
+      "slots": [
+        3712
+      ]
+    },
+    {
+      "en": "Air x2",
+      "pt": "Ar x2",
+      "max_len": 63,
+      "slots": [
+        3713
+      ]
+    },
+    {
+      "en": "Air3",
+      "pt": "Ar3",
+      "max_len": 63,
+      "slots": [
+        3714
+      ]
+    },
+    {
+      "en": "Air x3",
+      "pt": "Ar x3",
+      "max_len": 63,
+      "slots": [
+        3715
+      ]
+    },
+    {
+      "en": "Air4",
+      "pt": "Ar4",
+      "max_len": 63,
+      "slots": [
+        3716
+      ]
+    },
+    {
+      "en": "Air x4",
+      "pt": "Ar x4",
+      "max_len": 63,
+      "slots": [
+        3717
+      ]
+    },
+    {
+      "en": "Blade",
+      "pt": "Lâmina",
+      "max_len": 63,
+      "slots": [
+        3718
+      ]
+    },
+    {
+      "en": "Blunt",
+      "pt": "Impacto",
+      "max_len": 63,
+      "slots": [
+        3720
+      ]
+    },
+    {
+      "en": "Gun",
+      "pt": "Tiro",
+      "max_len": 63,
+      "slots": [
+        3722
+      ]
+    },
+    {
+      "en": "Water",
+      "pt": "Água",
+      "max_len": 63,
+      "slots": [
+        3724
+      ]
+    },
+    {
+      "en": "Fire",
+      "pt": "Fogo",
+      "max_len": 63,
+      "slots": [
+        3726
+      ]
+    },
+    {
+      "en": "Earth",
+      "pt": "Terra",
+      "max_len": 63,
+      "slots": [
+        3728
+      ]
+    },
+    {
+      "en": "Air",
+      "pt": "Ar",
+      "max_len": 63,
+      "slots": [
+        3730
+      ]
+    },
+    {
+      "en": "Heal",
+      "pt": "Cura",
+      "max_len": 63,
+      "slots": [
+        3734
+      ]
+    },
+    {
+      "en": "Debuff",
+      "pt": "Penalidade",
+      "max_len": 63,
+      "slots": [
+        3736
+      ]
+    },
+    {
+      "en": "Shield",
+      "pt": "Escudo",
+      "max_len": 63,
+      "slots": [
+        3738
+      ]
+    },
+    {
+      "en": "Buff",
+      "pt": "Melhoria",
+      "max_len": 63,
+      "slots": [
+        3740
+      ]
+    },
+    {
+      "en": "Other",
+      "pt": "Outro",
+      "max_len": 63,
+      "slots": [
+        3742
+      ]
+    },
+    {
+      "en": "Kyrie",
+      "pt": "Kyrie",
+      "max_len": 63,
+      "slots": [
+        3744,
+        3746
+      ]
+    },
+    {
+      "en": "Shadow Kyrie",
+      "pt": "Kyrie Sombrio",
+      "max_len": 63,
+      "slots": [
+        3748
+      ]
+    },
+    {
+      "en": "Morte",
+      "pt": "Morte",
+      "max_len": 63,
+      "slots": [
+        3752,
+        3756
+      ]
+    },
+    {
+      "en": "Scarlet Plague",
+      "pt": "Praga Escarlate",
+      "max_len": 63,
+      "slots": [
+        3754
+      ]
+    },
+    {
+      "en": "Agan",
+      "pt": "Agan",
+      "max_len": 63,
+      "slots": [
+        3758
+      ]
+    },
+    {
+      "en": "Naja",
+      "pt": "Naja",
+      "max_len": 63,
+      "slots": [
+        3764,
+        3766,
+        3768,
+        3770
+      ]
+    },
+    {
+      "en": "Rhi'a",
+      "pt": "Rhi'a",
+      "max_len": 63,
+      "slots": [
+        3772
+      ]
+    },
+    {
+      "en": "Taupy",
+      "pt": "Taupy",
+      "max_len": 63,
+      "slots": [
+        3778
+      ]
+    },
+    {
+      "en": "Rajiv",
+      "pt": "Rajiv",
+      "max_len": 63,
+      "slots": [
+        3788,
+        3790,
+        3792,
+        3794
+      ]
+    },
+    {
+      "en": "The Creator",
+      "pt": "O Criador",
+      "max_len": 63,
+      "slots": [
+        3796,
+        3800
+      ]
+    },
+    {
+      "en": "Kyrie's Mother",
+      "pt": "Mãe de Kyrie",
+      "max_len": 63,
+      "slots": [
+        3798
+      ]
+    },
+    {
+      "en": "Porcus Rex",
+      "pt": "Porcus Rex",
+      "max_len": 63,
+      "slots": [
+        3834
+      ]
+    },
+    {
+      "en": "Rex Replicant",
+      "pt": "Rex Replicant",
+      "max_len": 63,
+      "slots": [
+        3836,
+        3840,
+        3844,
+        3848,
+        3852,
+        3856,
+        3874,
+        3876
+      ]
+    },
+    {
+      "en": "Rana Rex",
+      "pt": "Rana Rex",
+      "max_len": 63,
+      "slots": [
+        3838
+      ]
+    },
+    {
+      "en": "Lupus Rex",
+      "pt": "Lupus Rex",
+      "max_len": 63,
+      "slots": [
+        3842
+      ]
+    },
+    {
+      "en": "Elephas Rex",
+      "pt": "Elephas Rex",
+      "max_len": 63,
+      "slots": [
+        3846
+      ]
+    },
+    {
+      "en": "Aquila Rex",
+      "pt": "Aquila Rex",
+      "max_len": 63,
+      "slots": [
+        3850
+      ]
+    },
+    {
+      "en": "Serpens Rex",
+      "pt": "Serpens Rex",
+      "max_len": 63,
+      "slots": [
+        3854
+      ]
+    },
+    {
+      "en": "Lacertus Rex",
+      "pt": "Lacertus Rex",
+      "max_len": 63,
+      "slots": [
+        3862,
+        3864
+      ]
+    },
+    {
+      "en": "Noctua Rex",
+      "pt": "Noctua Rex",
+      "max_len": 63,
+      "slots": [
+        3870,
+        3872
+      ]
+    },
+    {
+      "en": "Strange Boulder",
+      "pt": "Rocha Estranha",
+      "max_len": 63,
+      "slots": [
+        3890,
+        3894,
+        3898,
+        3902
+      ]
+    },
+    {
+      "en": "Truth Seeker",
+      "pt": "Buscador da Verdade",
+      "max_len": 63,
+      "slots": [
+        3906,
+        3908,
+        3910
+      ]
+    },
+    {
+      "en": "Neophyte Scholar",
+      "pt": "Erudito Neófito",
+      "max_len": 63,
+      "slots": [
+        3912,
+        3914,
+        3916
+      ]
+    },
+    {
+      "en": "Dark Servant",
+      "pt": "Servo Sombrio",
+      "max_len": 63,
+      "slots": [
+        3918,
+        3920,
+        3922
+      ]
+    },
+    {
+      "en": "Tarnished Lion",
+      "pt": "Leão Maculado",
+      "max_len": 63,
+      "slots": [
+        3924,
+        3926,
+        3928,
+        3978,
+        3980,
+        3982
+      ]
+    },
+    {
+      "en": "Mighty Mercenary",
+      "pt": "Mercenário Poderoso",
+      "max_len": 63,
+      "slots": [
+        3942,
+        3944,
+        3946
+      ]
+    },
+    {
+      "en": "Roving Swordsman",
+      "pt": "Espadachim Errante",
+      "max_len": 63,
+      "slots": [
+        3948,
+        3950,
+        3952
+      ]
+    },
+    {
+      "en": "Bounty Hunter",
+      "pt": "Caçador de Recompensas",
+      "max_len": 63,
+      "slots": [
+        3954,
+        3956,
+        3958,
+        3996,
+        3998,
+        4000,
+        4332,
+        4334,
+        4336
+      ]
+    },
+    {
+      "en": "Vagabond",
+      "pt": "Errante",
+      "max_len": 63,
+      "slots": [
+        3960,
+        3962,
+        3964
+      ]
+    },
+    {
+      "en": "Yojimbo",
+      "pt": "Yojimbo",
+      "max_len": 63,
+      "slots": [
+        3966,
+        3968,
+        3970
+      ]
+    },
+    {
+      "en": "Brigand",
+      "pt": "Salteador",
+      "max_len": 63,
+      "slots": [
+        3972,
+        3974,
+        3976,
+        4008,
+        4010,
+        4012
+      ]
+    },
+    {
+      "en": "Bodyguard",
+      "pt": "Guarda-Costas",
+      "max_len": 63,
+      "slots": [
+        4002,
+        4004,
+        4006,
+        4314,
+        4316,
+        4318
+      ]
+    },
+    {
+      "en": "Feral Ops",
+      "pt": "Agente Feral",
+      "max_len": 63,
+      "slots": [
+        4014,
+        4016,
+        4018
+      ]
+    },
+    {
+      "en": "Feral Officer",
+      "pt": "Oficial Feral",
+      "max_len": 63,
+      "slots": [
+        4020,
+        4022,
+        4024
+      ]
+    },
+    {
+      "en": "Feral Soldier",
+      "pt": "Soldado Feral",
+      "max_len": 63,
+      "slots": [
+        4026,
+        4028,
+        4030
+      ]
+    },
+    {
+      "en": "Silver Blade",
+      "pt": "Lâmina Prateada",
+      "max_len": 63,
+      "slots": [
+        4032,
+        4034,
+        4036
+      ]
+    },
+    {
+      "en": "Adamant Blade",
+      "pt": "Lâmina Adamantina",
+      "max_len": 63,
+      "slots": [
+        4038,
+        4040,
+        4042
+      ]
+    },
+    {
+      "en": "Shadow Blade",
+      "pt": "Lâmina Sombria",
+      "max_len": 63,
+      "slots": [
+        4044,
+        4046,
+        4048
+      ]
+    },
+    {
+      "en": "Block 1 Warden",
+      "pt": "Guardião do Bloco 1",
+      "max_len": 63,
+      "slots": [
+        4050,
+        4052,
+        4054
+      ]
+    },
+    {
+      "en": "Block 2 Warden",
+      "pt": "Guardião do Bloco 2",
+      "max_len": 63,
+      "slots": [
+        4056,
+        4058,
+        4060
+      ]
+    },
+    {
+      "en": "High Warden",
+      "pt": "Guardião-Mor",
+      "max_len": 63,
+      "slots": [
+        4062,
+        4064,
+        4066
+      ]
+    },
+    {
+      "en": "Gaoler",
+      "pt": "Carcereiro",
+      "max_len": 63,
+      "slots": [
+        4068,
+        4070,
+        4072,
+        4074,
+        4076,
+        4078,
+        4080,
+        4082,
+        4084
+      ]
+    },
+    {
+      "en": "Emperor Toad",
+      "pt": "Sapo Imperador",
+      "max_len": 63,
+      "slots": [
+        4086,
+        4088,
+        4090
+      ]
+    },
+    {
+      "en": "Hellfire Toad",
+      "pt": "Sapo Infernal",
+      "max_len": 63,
+      "slots": [
+        4092,
+        4094,
+        4096
+      ]
+    },
+    {
+      "en": "Poison Toad",
+      "pt": "Sapo Venenoso",
+      "max_len": 63,
+      "slots": [
+        4098,
+        4100,
+        4102
+      ]
+    },
+    {
+      "en": "Blue Toad",
+      "pt": "Sapo Azul",
+      "max_len": 63,
+      "slots": [
+        4104,
+        4106,
+        4108
+      ]
+    },
+    {
+      "en": "Sand Toad",
+      "pt": "Sapo da Areia",
+      "max_len": 63,
+      "slots": [
+        4110,
+        4112,
+        4114
+      ]
+    },
+    {
+      "en": "Bog Toad",
+      "pt": "Sapo do Pântano",
+      "max_len": 63,
+      "slots": [
+        4116,
+        4118,
+        4120
+      ]
+    },
+    {
+      "en": "Blue Doppeltoad",
+      "pt": "Sapo Duplo Azul",
+      "max_len": 63,
+      "slots": [
+        4122,
+        4124,
+        4126
+      ]
+    },
+    {
+      "en": "Sand Doppeltoad",
+      "pt": "Sapo Duplo Areia",
+      "max_len": 63,
+      "slots": [
+        4128,
+        4130,
+        4132
+      ]
+    },
+    {
+      "en": "Albino Toad",
+      "pt": "Sapo Albino",
+      "max_len": 63,
+      "slots": [
+        4134,
+        4136,
+        4138
+      ]
+    },
+    {
+      "en": "Abyssal Elder",
+      "pt": "Ancião Abissal",
+      "max_len": 63,
+      "slots": [
+        4140,
+        4142,
+        4144
+      ]
+    },
+    {
+      "en": "Chaos Elder",
+      "pt": "Ancião do Caos",
+      "max_len": 63,
+      "slots": [
+        4146,
+        4148,
+        4150
+      ]
+    },
+    {
+      "en": "Gaia Elder",
+      "pt": "Ancião de Gaia",
+      "max_len": 63,
+      "slots": [
+        4152,
+        4154,
+        4156
+      ]
+    },
+    {
+      "en": "Eru Ancient",
+      "pt": "Ancião Eru",
+      "max_len": 63,
+      "slots": [
+        4176,
+        4178,
+        4180
+      ]
+    },
+    {
+      "en": "Aba Ancient",
+      "pt": "Ancião Aba",
+      "max_len": 63,
+      "slots": [
+        4182,
+        4184,
+        4186
+      ]
+    },
+    {
+      "en": "Xeno Ancient",
+      "pt": "Ancião Xeno",
+      "max_len": 63,
+      "slots": [
+        4188,
+        4190,
+        4192
+      ]
+    },
+    {
+      "en": "Crimson Wisp",
+      "pt": "Fogo-Fátuo Rubro",
+      "max_len": 63,
+      "slots": [
+        4194,
+        4196,
+        4198
+      ]
+    },
+    {
+      "en": "Tainted Mote",
+      "pt": "Partícula Impura",
+      "max_len": 63,
+      "slots": [
+        4200,
+        4202,
+        4204
+      ]
+    },
+    {
+      "en": "Darkling",
+      "pt": "Criatura Sombria",
+      "max_len": 63,
+      "slots": [
+        4206,
+        4208,
+        4210
+      ]
+    },
+    {
+      "en": "Sand Sucker",
+      "pt": "Suga-Areia",
+      "max_len": 63,
+      "slots": [
+        4212,
+        4214,
+        4216
+      ]
+    },
+    {
+      "en": "Fen Sucker",
+      "pt": "Suga-Pântano",
+      "max_len": 63,
+      "slots": [
+        4218,
+        4220,
+        4222
+      ]
+    },
+    {
+      "en": "Firesand Sucker",
+      "pt": "Suga-Brasa",
+      "max_len": 63,
+      "slots": [
+        4224,
+        4226,
+        4228
+      ]
+    },
+    {
+      "en": "Sand Octopus",
+      "pt": "Polvo da Areia",
+      "max_len": 63,
+      "slots": [
+        4230,
+        4232,
+        4234
+      ]
+    },
+    {
+      "en": "Firesand Octopus",
+      "pt": "Polvo de Brasa",
+      "max_len": 63,
+      "slots": [
+        4236,
+        4238,
+        4240
+      ]
+    },
+    {
+      "en": "Fen Octopus",
+      "pt": "Polvo do Pântano",
+      "max_len": 63,
+      "slots": [
+        4242,
+        4244,
+        4246
+      ]
+    },
+    {
+      "en": "Blueclaw",
+      "pt": "Garra Azul",
+      "max_len": 63,
+      "slots": [
+        4248,
+        4250,
+        4252
+      ]
+    },
+    {
+      "en": "Yellowshell",
+      "pt": "Casco Amarelo",
+      "max_len": 63,
+      "slots": [
+        4254,
+        4256,
+        4258
+      ]
+    },
+    {
+      "en": "Deathstalker",
+      "pt": "Perseguidor Mortal",
+      "max_len": 63,
+      "slots": [
+        4260,
+        4262,
+        4264
+      ]
+    },
+    {
+      "en": "Fire Scorpion",
+      "pt": "Escorpião de Fogo",
+      "max_len": 63,
+      "slots": [
+        4266,
+        4268,
+        4270
+      ]
+    },
+    {
+      "en": "Sand Scorpion",
+      "pt": "Escorpião da Areia",
+      "max_len": 63,
+      "slots": [
+        4272,
+        4274,
+        4276
+      ]
+    },
+    {
+      "en": "Rime Scorpion",
+      "pt": "Escorpião de Geada",
+      "max_len": 63,
+      "slots": [
+        4278,
+        4280,
+        4282
+      ]
+    },
+    {
+      "en": "Giant Scorpion",
+      "pt": "Escorpião Gigante",
+      "max_len": 63,
+      "slots": [
+        4284,
+        4286,
+        4288
+      ]
+    },
+    {
+      "en": "Mirror Scorpion",
+      "pt": "Escorpião Espelho",
+      "max_len": 63,
+      "slots": [
+        4290,
+        4292,
+        4294
+      ]
+    },
+    {
+      "en": "Silt Scorpion",
+      "pt": "Escorpião do Lodo",
+      "max_len": 63,
+      "slots": [
+        4296,
+        4298,
+        4300
+      ]
+    },
+    {
+      "en": "Lookout",
+      "pt": "Vigia",
+      "max_len": 63,
+      "slots": [
+        4302,
+        4304,
+        4306,
+        4308,
+        4310,
+        4312
+      ]
+    },
+    {
+      "en": "Rim Mercenary",
+      "pt": "Mercenário da Orla",
+      "max_len": 63,
+      "slots": [
+        4320,
+        4322,
+        4324
+      ]
+    },
+    {
+      "en": "Broken Fist",
+      "pt": "Punho Partido",
+      "max_len": 63,
+      "slots": [
+        4326,
+        4328,
+        4330
+      ]
+    },
+    {
+      "en": "Aureus",
+      "pt": "Aureus",
+      "max_len": 63,
+      "slots": [
+        4338,
+        4340,
+        4342
+      ]
+    },
+    {
+      "en": "Unus",
+      "pt": "Unus",
+      "max_len": 63,
+      "slots": [
+        4344,
+        4346,
+        4348
+      ]
+    },
+    {
+      "en": "Prototype Zero",
+      "pt": "Protótipo Zero",
+      "max_len": 63,
+      "slots": [
+        4350,
+        4352,
+        4354
+      ]
+    },
+    {
+      "en": "Augment",
+      "pt": "Amplificado",
+      "max_len": 63,
+      "slots": [
+        4356,
+        4358,
+        4360
+      ]
+    },
+    {
+      "en": "Proto IV",
+      "pt": "Proto IV",
+      "max_len": 63,
+      "slots": [
+        4374,
+        4376,
+        4378
+      ]
+    },
+    {
+      "en": "Proto III",
+      "pt": "Proto III",
+      "max_len": 63,
+      "slots": [
+        4380,
+        4382,
+        4384
+      ]
+    },
+    {
+      "en": "Proto I",
+      "pt": "Proto I",
+      "max_len": 63,
+      "slots": [
+        4386,
+        4388,
+        4390
+      ]
+    },
+    {
+      "en": "Desert King",
+      "pt": "Rei do Deserto",
+      "max_len": 63,
+      "slots": [
+        4392,
+        4394,
+        4396
+      ]
+    },
+    {
+      "en": "Dark Crown",
+      "pt": "Coroa Sombria",
+      "max_len": 63,
+      "slots": [
+        4398,
+        4400,
+        4402
+      ]
+    },
+    {
+      "en": "Sandwhale",
+      "pt": "Baleia de Areia",
+      "max_len": 63,
+      "slots": [
+        4410,
+        4412,
+        4414
+      ]
+    },
+    {
+      "en": "Venomfin",
+      "pt": "Barbatana Venenosa",
+      "max_len": 63,
+      "slots": [
+        4416,
+        4418,
+        4420
+      ]
+    },
+    {
+      "en": "Black Ox",
+      "pt": "Boi Negro",
+      "max_len": 63,
+      "slots": [
+        4446,
+        4448,
+        4450
+      ]
+    },
+    {
+      "en": "Bloodhorn",
+      "pt": "Chifre Sangrento",
+      "max_len": 63,
+      "slots": [
+        4452,
+        4454,
+        4456
+      ]
+    },
+    {
+      "en": "Pandaemon",
+      "pt": "Pandaemon",
+      "max_len": 63,
+      "slots": [
+        4458,
+        4460,
+        4462
+      ]
+    },
+    {
+      "en": "Whitemoon",
+      "pt": "Lua Branca",
+      "max_len": 63,
+      "slots": [
+        4500,
+        4502,
+        4504
+      ]
+    },
+    {
+      "en": "Azuremoon",
+      "pt": "Lua Cerúlea",
+      "max_len": 63,
+      "slots": [
+        4506,
+        4508,
+        4510
+      ]
+    },
+    {
+      "en": "Blackmoon",
+      "pt": "Lua Negra",
+      "max_len": 63,
+      "slots": [
+        4512,
+        4514,
+        4516
+      ]
+    },
+    {
+      "en": "Venom Beast",
+      "pt": "Fera Venenosa",
+      "max_len": 63,
+      "slots": [
+        4518,
+        4520,
+        4522
+      ]
+    },
+    {
+      "en": "Blaze Beast",
+      "pt": "Fera Flamejante",
+      "max_len": 63,
+      "slots": [
+        4524,
+        4526,
+        4528
+      ]
+    },
+    {
+      "en": "Gale Beast",
+      "pt": "Fera Vendaval",
+      "max_len": 63,
+      "slots": [
+        4530,
+        4532,
+        4534
+      ]
+    },
+    {
+      "en": "Shadow Wolf",
+      "pt": "Lobo Sombrio",
+      "max_len": 63,
+      "slots": [
+        4536,
+        4538,
+        4540
+      ]
+    },
+    {
+      "en": "Desert Wolf",
+      "pt": "Lobo do Deserto",
+      "max_len": 63,
+      "slots": [
+        4542,
+        4544,
+        4546
+      ]
+    },
+    {
+      "en": "Steppenwolf",
+      "pt": "Lobo das Estepes",
+      "max_len": 63,
+      "slots": [
+        4548,
+        4550,
+        4552
+      ]
+    },
+    {
+      "en": "Bloodtail",
+      "pt": "Cauda Sangrenta",
+      "max_len": 63,
+      "slots": [
+        4554,
+        4556,
+        4558
+      ]
+    },
+    {
+      "en": "Rottail",
+      "pt": "Cauda Podre",
+      "max_len": 63,
+      "slots": [
+        4560,
+        4562,
+        4564
+      ]
+    },
+    {
+      "en": "Sparktail",
+      "pt": "Cauda Faísca",
+      "max_len": 63,
+      "slots": [
+        4566,
+        4568,
+        4570
+      ]
+    },
+    {
+      "en": "Bladefly",
+      "pt": "Mosca Lâmina",
+      "max_len": 63,
+      "slots": [
+        4572,
+        4574,
+        4576
+      ]
+    },
+    {
+      "en": "Frostfly",
+      "pt": "Mosca Gélida",
+      "max_len": 63,
+      "slots": [
+        4578,
+        4580,
+        4582
+      ]
+    },
+    {
+      "en": "Banefly",
+      "pt": "Mosca Maldita",
+      "max_len": 63,
+      "slots": [
+        4584,
+        4586,
+        4588
+      ]
+    },
+    {
+      "en": "Larva",
+      "pt": "Larva",
+      "max_len": 63,
+      "slots": [
+        4590,
+        4592,
+        4594
+      ]
+    },
+    {
+      "en": "Fire Larva",
+      "pt": "Larva de Fogo",
+      "max_len": 63,
+      "slots": [
+        4596,
+        4598,
+        4600
+      ]
+    },
+    {
+      "en": "Dust Larva",
+      "pt": "Larva de Poeira",
+      "max_len": 63,
+      "slots": [
+        4602,
+        4604,
+        4606
+      ]
+    },
+    {
+      "en": "Primeval Avis",
+      "pt": "Avis Primordial",
+      "max_len": 63,
+      "slots": [
+        4608,
+        4610,
+        4612
+      ]
+    },
+    {
+      "en": "Hellfire Avis",
+      "pt": "Avis Infernal",
+      "max_len": 63,
+      "slots": [
+        4614,
+        4616,
+        4618
+      ]
+    },
+    {
+      "en": "Tempest Avis",
+      "pt": "Avis da Tempestade",
+      "max_len": 63,
+      "slots": [
+        4620,
+        4622,
+        4624
+      ]
+    },
+    {
+      "en": "Slumber Avis",
+      "pt": "Avis do Sono",
+      "max_len": 63,
+      "slots": [
+        4626,
+        4628,
+        4630
+      ]
+    },
+    {
+      "en": "Chaos Avis",
+      "pt": "Avis do Caos",
+      "max_len": 63,
+      "slots": [
+        4632,
+        4634,
+        4636
+      ]
+    },
+    {
+      "en": "Rime Avis",
+      "pt": "Avis de Geada",
+      "max_len": 63,
+      "slots": [
+        4638,
+        4640,
+        4642
+      ]
+    },
+    {
+      "en": "Sky Guard",
+      "pt": "Guarda Celeste",
+      "max_len": 63,
+      "slots": [
+        4662,
+        4664,
+        4666
+      ]
+    },
+    {
+      "en": "Blood Guard",
+      "pt": "Guarda Sangrento",
+      "max_len": 63,
+      "slots": [
+        4668,
+        4670,
+        4672
+      ]
+    },
+    {
+      "en": "Emerald Guard",
+      "pt": "Guarda Esmeralda",
+      "max_len": 63,
+      "slots": [
+        4674,
+        4676,
+        4678
+      ]
+    },
+    {
+      "en": "Amber Wing",
+      "pt": "Asa Âmbar",
+      "max_len": 63,
+      "slots": [
+        4680,
+        4682,
+        4684
+      ]
+    },
+    {
+      "en": "Echo Wing",
+      "pt": "Asa Eco",
+      "max_len": 63,
+      "slots": [
+        4686,
+        4688,
+        4690
+      ]
+    },
+    {
+      "en": "Aster Wing",
+      "pt": "Asa Áster",
+      "max_len": 63,
+      "slots": [
+        4692,
+        4694,
+        4696
+      ]
+    },
+    {
+      "en": "Primordial Chaos",
+      "pt": "Caos Primordial",
+      "max_len": 63,
+      "slots": [
+        4716,
+        4718,
+        4720
+      ]
+    },
+    {
+      "en": "Nameless One",
+      "pt": "Sem Nome",
+      "max_len": 63,
+      "slots": [
+        4722,
+        4724,
+        4726
+      ]
+    },
+    {
+      "en": "Void Animus",
+      "pt": "Animus do Vazio",
+      "max_len": 63,
+      "slots": [
+        4728,
+        4730,
+        4732
+      ]
+    },
+    {
+      "en": "Terra Animus",
+      "pt": "Animus da Terra",
+      "max_len": 63,
+      "slots": [
+        4734,
+        4736,
+        4738
+      ]
+    },
+    {
+      "en": "Dark Animus",
+      "pt": "Animus das Trevas",
+      "max_len": 63,
+      "slots": [
+        4740,
+        4742,
+        4744
+      ]
+    },
+    {
+      "en": "Light Animus",
+      "pt": "Animus da Luz",
+      "max_len": 63,
+      "slots": [
+        4746,
+        4748,
+        4750
+      ]
+    },
+    {
+      "en": "Green Anima",
+      "pt": "Anima Verde",
+      "max_len": 63,
+      "slots": [
+        4752,
+        4754,
+        4756
+      ]
+    },
+    {
+      "en": "Red Anima",
+      "pt": "Anima Vermelha",
+      "max_len": 63,
+      "slots": [
+        4758,
+        4760,
+        4762
+      ]
+    },
+    {
+      "en": "Blue Anima",
+      "pt": "Anima Azul",
+      "max_len": 63,
+      "slots": [
+        4764,
+        4766,
+        4768
+      ]
+    },
+    {
+      "en": "Beastlord Guard",
+      "pt": "Guarda Lorde das Feras",
+      "max_len": 63,
+      "slots": [
+        4770,
+        4772,
+        4774,
+        4776,
+        4778,
+        4780
+      ]
+    },
+    {
+      "en": "Blacksteel Spear",
+      "pt": "Lança Aço Negro",
+      "max_len": 63,
+      "slots": [
+        4782,
+        4784,
+        4786
+      ]
+    },
+    {
+      "en": "Manor Watch",
+      "pt": "Vigia da Mansão",
+      "max_len": 63,
+      "slots": [
+        4788
+      ]
+    },
+    {
+      "en": "Garden Watch",
+      "pt": "Vigia do Jardim",
+      "max_len": 63,
+      "slots": [
+        4790,
+        4792,
+        4794
+      ]
+    },
+    {
+      "en": "Guard",
+      "pt": "Guarda",
+      "max_len": 63,
+      "slots": [
+        4796,
+        4798
+      ]
+    },
+    {
+      "en": "Redsteel Spear",
+      "pt": "Lança Aço Rubro",
+      "max_len": 63,
+      "slots": [
+        4800,
+        4802,
+        4804
+      ]
+    },
+    {
+      "en": "Sentry",
+      "pt": "Sentinela",
+      "max_len": 63,
+      "slots": [
+        4806,
+        4808,
+        4810,
+        4812,
+        4814,
+        4816,
+        4818,
+        4820,
+        4822
+      ]
+    },
+    {
+      "en": "Brown Bullet",
+      "pt": "Bala Marrom",
+      "max_len": 63,
+      "slots": [
+        4824
+      ]
+    },
+    {
+      "en": "Rouge Destroyer",
+      "pt": "Destruidor Rubro",
+      "max_len": 63,
+      "slots": [
+        4830
+      ]
+    },
+    {
+      "en": "Black Death",
+      "pt": "Morte Negra",
+      "max_len": 63,
+      "slots": [
+        4836
+      ]
+    },
+    {
+      "en": "Feared Yojimbo",
+      "pt": "Yojimbo Temido",
+      "max_len": 63,
+      "slots": [
+        4842,
+        4844,
+        4846
+      ]
+    },
+    {
+      "en": "Headhunter",
+      "pt": "Caçador de Cabeças",
+      "max_len": 63,
+      "slots": [
+        4848,
+        4850,
+        4852
+      ]
+    },
+    {
+      "en": "Gladiator",
+      "pt": "Gladiador",
+      "max_len": 63,
+      "slots": [
+        4854,
+        4856,
+        4858
+      ]
+    },
+    {
+      "en": "Apprentice",
+      "pt": "Aprendiz",
+      "max_len": 63,
+      "slots": [
+        4860,
+        4862,
+        4864
+      ]
+    },
+    {
+      "en": "Journeyman",
+      "pt": "Praticante",
+      "max_len": 63,
+      "slots": [
+        4866,
+        4868,
+        4870
+      ]
+    },
+    {
+      "en": "Wayfarer",
+      "pt": "Andarilho",
+      "max_len": 63,
+      "slots": [
+        4872,
+        4874,
+        4876
+      ]
+    },
+    {
+      "en": "Rubrum",
+      "pt": "Rubrum",
+      "max_len": 63,
+      "slots": [
+        4878,
+        4880,
+        4882
+      ]
+    },
+    {
+      "en": "Viride",
+      "pt": "Viride",
+      "max_len": 63,
+      "slots": [
+        4884,
+        4886,
+        4888
+      ]
+    },
+    {
+      "en": "Atrum",
+      "pt": "Atrum",
+      "max_len": 63,
+      "slots": [
+        4890,
+        4892,
+        4894
+      ]
+    },
+    {
+      "en": "Gladius",
+      "pt": "Gladius",
+      "max_len": 63,
+      "slots": [
+        4896,
+        4898,
+        4900
+      ]
+    },
+    {
+      "en": "Marcus",
+      "pt": "Marcus",
+      "max_len": 63,
+      "slots": [
+        4902,
+        4904,
+        4906
+      ]
+    },
+    {
+      "en": "Flagellum",
+      "pt": "Flagellum",
+      "max_len": 63,
+      "slots": [
+        4908,
+        4910,
+        4912
+      ]
+    },
+    {
+      "en": "Oculus",
+      "pt": "Oculus",
+      "max_len": 63,
+      "slots": [
+        4914,
+        4916,
+        4918
+      ]
+    },
+    {
+      "en": "Auris",
+      "pt": "Auris",
+      "max_len": 63,
+      "slots": [
+        4920,
+        4922,
+        4924
+      ]
+    },
+    {
+      "en": "Narus",
+      "pt": "Narus",
+      "max_len": 63,
+      "slots": [
+        4926,
+        4928,
+        4930
+      ]
+    },
+    {
+      "en": "Arbor Millennium",
+      "pt": "Arbor Millennium",
+      "max_len": 63,
+      "slots": [
+        4932,
+        4934,
+        4936
+      ]
+    },
+    {
+      "en": "Arbor Petrosus",
+      "pt": "Arbor Petrosus",
+      "max_len": 63,
+      "slots": [
+        4938,
+        4940,
+        4942
+      ]
+    },
+    {
+      "en": "Arbor Igneus",
+      "pt": "Arbor Igneus",
+      "max_len": 63,
+      "slots": [
+        4944,
+        4946,
+        4948
+      ]
+    },
+    {
+      "en": "Red Morel",
+      "pt": "Cogumelo Rubro",
+      "max_len": 63,
+      "slots": [
+        4950,
+        4952,
+        4954
+      ]
+    },
+    {
+      "en": "Venom Morel",
+      "pt": "Cogumelo Venenoso",
+      "max_len": 63,
+      "slots": [
+        4956,
+        4958,
+        4960
+      ]
+    },
+    {
+      "en": "Doom Morel",
+      "pt": "Cogumelo da Ruína",
+      "max_len": 63,
+      "slots": [
+        4962,
+        4964,
+        4966
+      ]
+    },
+    {
+      "en": "Greenleaf",
+      "pt": "Folha Verde",
+      "max_len": 63,
+      "slots": [
+        4968,
+        4970,
+        4972
+      ]
+    },
+    {
+      "en": "Blueleaf",
+      "pt": "Folha Azul",
+      "max_len": 63,
+      "slots": [
+        4974,
+        4976,
+        4978
+      ]
+    },
+    {
+      "en": "Redleaf",
+      "pt": "Folha Rubra",
+      "max_len": 63,
+      "slots": [
+        4980,
+        4982,
+        4984
+      ]
+    },
+    {
+      "en": "Hardshell",
+      "pt": "Casco Duro",
+      "max_len": 63,
+      "slots": [
+        4986,
+        4988,
+        4990
+      ]
+    },
+    {
+      "en": "Steelshell",
+      "pt": "Casco de Aço",
+      "max_len": 63,
+      "slots": [
+        4992,
+        4994,
+        4996
+      ]
+    },
+    {
+      "en": "Crystalshell",
+      "pt": "Casco de Cristal",
+      "max_len": 63,
+      "slots": [
+        4998,
+        5000,
+        5002
+      ]
+    },
+    {
+      "en": "Hardhusk",
+      "pt": "Casca Dura",
+      "max_len": 63,
+      "slots": [
+        5004,
+        5006,
+        5008
+      ]
+    },
+    {
+      "en": "Madhusk",
+      "pt": "Casca Insana",
+      "max_len": 63,
+      "slots": [
+        5010,
+        5012,
+        5014
+      ]
+    },
+    {
+      "en": "Moltenhusk",
+      "pt": "Casca Derretida",
+      "max_len": 63,
+      "slots": [
+        5016,
+        5018,
+        5020
+      ]
+    }
+  ]
+}

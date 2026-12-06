@@ -1,0 +1,4980 @@
+{
+  "quips_04_7": [
+    {
+      "id": 0,
+      "name": {
+        "idx": 0,
+        "en": "STR +0",
+        "pt": "STR +0"
+      },
+      "line1": {
+        "idx": 170,
+        "en": "Increases strength.",
+        "pt": "Aumenta a força."
+      },
+      "line2": {
+        "idx": 340,
+        "en": "Effect lost when unequipped.",
+        "pt": "Efeito perdido ao desequipar."
+      }
+    },
+    {
+      "id": 1,
+      "name": {
+        "idx": 1,
+        "en": "VIT +0",
+        "pt": "VIT +0"
+      },
+      "line1": {
+        "idx": 171,
+        "en": "Increases vitality.",
+        "pt": "Aumenta a vitalidade."
+      },
+      "line2": {
+        "idx": 341,
+        "en": "Effect lost when unequipped.",
+        "pt": "Efeito perdido ao desequipar."
+      }
+    },
+    {
+      "id": 2,
+      "name": {
+        "idx": 2,
+        "en": "AGI +0",
+        "pt": "AGI +0"
+      },
+      "line1": {
+        "idx": 172,
+        "en": "Increases agility.",
+        "pt": "Aumenta a agilidade."
+      },
+      "line2": {
+        "idx": 342,
+        "en": "Effect lost when unequipped.",
+        "pt": "Efeito perdido ao desequipar."
+      }
+    },
+    {
+      "id": 3,
+      "name": {
+        "idx": 3,
+        "en": "WIS +0",
+        "pt": "WIS +0"
+      },
+      "line1": {
+        "idx": 173,
+        "en": "Increases wisdom.",
+        "pt": "Aumenta a sabedoria."
+      },
+      "line2": {
+        "idx": 343,
+        "en": "Effect lost when unequipped.",
+        "pt": "Efeito perdido ao desequipar."
+      }
+    },
+    {
+      "id": 4,
+      "name": {
+        "idx": 4,
+        "en": "STR +0%",
+        "pt": "STR +0%"
+      },
+      "line1": {
+        "idx": 174,
+        "en": "Increases strength.",
+        "pt": "Aumenta a força."
+      },
+      "line2": {
+        "idx": 344,
+        "en": "Effect lost when unequipped.",
+        "pt": "Efeito perdido ao desequipar."
+      }
+    },
+    {
+      "id": 5,
+      "name": {
+        "idx": 5,
+        "en": "VIT +0%",
+        "pt": "VIT +0%"
+      },
+      "line1": {
+        "idx": 175,
+        "en": "Increases vitality.",
+        "pt": "Aumenta a vitalidade."
+      },
+      "line2": {
+        "idx": 345,
+        "en": "Effect lost when unequipped.",
+        "pt": "Efeito perdido ao desequipar."
+      }
+    },
+    {
+      "id": 6,
+      "name": {
+        "idx": 6,
+        "en": "AGI +0%",
+        "pt": "AGI +0%"
+      },
+      "line1": {
+        "idx": 176,
+        "en": "Increases agility.",
+        "pt": "Aumenta a agilidade."
+      },
+      "line2": {
+        "idx": 346,
+        "en": "Effect lost when unequipped.",
+        "pt": "Efeito perdido ao desequipar."
+      }
+    },
+    {
+      "id": 7,
+      "name": {
+        "idx": 7,
+        "en": "WIS +0%",
+        "pt": "WIS +0%"
+      },
+      "line1": {
+        "idx": 177,
+        "en": "Increases wisdom.",
+        "pt": "Aumenta a sabedoria."
+      },
+      "line2": {
+        "idx": 347,
+        "en": "Effect lost when unequipped.",
+        "pt": "Efeito perdido ao desequipar."
+      }
+    },
+    {
+      "id": 8,
+      "name": {
+        "idx": 8,
+        "en": "HP +0%",
+        "pt": "HP +0%"
+      },
+      "line1": {
+        "idx": 178,
+        "en": "Increases HP.",
+        "pt": "Aumenta o HP."
+      },
+      "line2": {
+        "idx": 348,
+        "en": "Effect lost when unequipped.",
+        "pt": "Efeito perdido ao desequipar."
+      }
+    },
+    {
+      "id": 9,
+      "name": {
+        "idx": 9,
+        "en": "SP +0%",
+        "pt": "SP +0%"
+      },
+      "line1": {
+        "idx": 179,
+        "en": "Increases SP.",
+        "pt": "Aumenta o SP."
+      },
+      "line2": {
+        "idx": 349,
+        "en": "Effect lost when unequipped.",
+        "pt": "Efeito perdido ao desequipar."
+      }
+    },
+    {
+      "id": 10,
+      "name": {
+        "idx": 10,
+        "en": "Boost ATK by HP",
+        "pt": "Elevar ATK por HP"
+      },
+      "line1": {
+        "idx": 180,
+        "en": "Increases ATK by character's HP.",
+        "pt": "Aumenta o ATK conforme o HP."
+      },
+      "line2": null
+    },
+    {
+      "id": 11,
+      "name": {
+        "idx": 11,
+        "en": "Inc. SATK by SP",
+        "pt": "Aum. SATK por SP"
+      },
+      "line1": {
+        "idx": 181,
+        "en": "Increases SATK by character's SP.",
+        "pt": "Aumenta o SATK conforme o SP."
+      },
+      "line2": null
+    },
+    {
+      "id": 12,
+      "name": {
+        "idx": 12,
+        "en": "STR +1 on Lv. Up",
+        "pt": "STR +1 por LV"
+      },
+      "line1": {
+        "idx": 182,
+        "en": "Awards an additional point of strength",
+        "pt": "Concede um ponto extra de força"
+      },
+      "line2": {
+        "idx": 352,
+        "en": "when the character gains a level.",
+        "pt": "quando o personagem sobe de nível."
+      }
+    },
+    {
+      "id": 13,
+      "name": {
+        "idx": 13,
+        "en": "VIT +1 on Lv. Up",
+        "pt": "VIT +1 por LV"
+      },
+      "line1": {
+        "idx": 183,
+        "en": "Awards an additional point of vitality",
+        "pt": "Concede um ponto extra de vitalidade"
+      },
+      "line2": {
+        "idx": 353,
+        "en": "when the character gains a level.",
+        "pt": "quando o personagem sobe de nível."
+      }
+    },
+    {
+      "id": 14,
+      "name": {
+        "idx": 14,
+        "en": "AGI +1 on Lv. Up",
+        "pt": "AGI +1 por LV"
+      },
+      "line1": {
+        "idx": 184,
+        "en": "Awards an additional point of agility",
+        "pt": "Concede um ponto extra de agilidade"
+      },
+      "line2": {
+        "idx": 354,
+        "en": "when the character gains a level.",
+        "pt": "quando o personagem sobe de nível."
+      }
+    },
+    {
+      "id": 15,
+      "name": {
+        "idx": 15,
+        "en": "WIS +1 on Lv. Up",
+        "pt": "WIS +1 por LV"
+      },
+      "line1": {
+        "idx": 185,
+        "en": "Awards an additional point of wisdom",
+        "pt": "Concede um ponto extra de sabedoria"
+      },
+      "line2": {
+        "idx": 355,
+        "en": "when the character gains a level.",
+        "pt": "quando o personagem sobe de nível."
+      }
+    },
+    {
+      "id": 16,
+      "name": {
+        "idx": 16,
+        "en": "Boost HP & SP",
+        "pt": "Elevar HP e SP"
+      },
+      "line1": {
+        "idx": 186,
+        "en": "Increases HP and SP by 50%.",
+        "pt": "Aumenta o HP e o SP em 50%."
+      },
+      "line2": {
+        "idx": 356,
+        "en": "Effect lost when unequipped.",
+        "pt": "Efeito perdido ao desequipar."
+      }
+    },
+    {
+      "id": 17,
+      "name": {
+        "idx": 17,
+        "en": "Boost STR & VIT",
+        "pt": "Elevar STR e VIT"
+      },
+      "line1": {
+        "idx": 187,
+        "en": "Increases strength and vitality by 10.",
+        "pt": "Aumenta força e vitalidade em 10."
+      },
+      "line2": {
+        "idx": 357,
+        "en": "Effect lost when unequipped.",
+        "pt": "Efeito perdido ao desequipar."
+      }
+    },
+    {
+      "id": 18,
+      "name": {
+        "idx": 18,
+        "en": "Boost STR & AGI",
+        "pt": "Elevar STR e AGI"
+      },
+      "line1": {
+        "idx": 188,
+        "en": "Increases strength and agility by 10.",
+        "pt": "Aumenta força e agilidade em 10."
+      },
+      "line2": {
+        "idx": 358,
+        "en": "Effect lost when unequipped.",
+        "pt": "Efeito perdido ao desequipar."
+      }
+    },
+    {
+      "id": 19,
+      "name": {
+        "idx": 19,
+        "en": "Boost AGI & WIS",
+        "pt": "Elevar AGI e WIS"
+      },
+      "line1": {
+        "idx": 189,
+        "en": "Increases agility and wisdom by 10.",
+        "pt": "Aumenta agilidade e sabedoria em 10."
+      },
+      "line2": {
+        "idx": 359,
+        "en": "Effect lost when unequipped.",
+        "pt": "Efeito perdido ao desequipar."
+      }
+    },
+    {
+      "id": 20,
+      "name": {
+        "idx": 20,
+        "en": "Boost Core Stats",
+        "pt": "Elevar Atributos"
+      },
+      "line1": {
+        "idx": 190,
+        "en": "Increases all core stats by 10.",
+        "pt": "Aumenta atributos principais em 10."
+      },
+      "line2": {
+        "idx": 360,
+        "en": "Effect lost when unequipped.",
+        "pt": "Efeito perdido ao desequipar."
+      }
+    },
+    {
+      "id": 23,
+      "name": {
+        "idx": 23,
+        "en": "Heavyweight",
+        "pt": "Peso Pesado"
+      },
+      "line1": {
+        "idx": 193,
+        "en": "Immune to Toss and Bash, but agility",
+        "pt": "Imune a Arremesso e Pancada, mas"
+      },
+      "line2": {
+        "idx": 363,
+        "en": "is halved.",
+        "pt": "a agilidade cai pela metade."
+      }
+    },
+    {
+      "id": 24,
+      "name": {
+        "idx": 24,
+        "en": "Lightweight",
+        "pt": "Peso Leve"
+      },
+      "line1": {
+        "idx": 194,
+        "en": "Vulnerable to Toss and Bash, but",
+        "pt": "Vulnerável a Arremesso e Pancada, mas"
+      },
+      "line2": {
+        "idx": 364,
+        "en": "agility is doubled.",
+        "pt": "a agilidade é dobrada."
+      }
+    },
+    {
+      "id": 25,
+      "name": {
+        "idx": 25,
+        "en": "Hard Shell",
+        "pt": "Casca Dura"
+      },
+      "line1": {
+        "idx": 195,
+        "en": "Physical damage taken is halved, but",
+        "pt": "Dano físico recebido cai pela metade,"
+      },
+      "line2": {
+        "idx": 365,
+        "en": "evasion is reduced to 0.",
+        "pt": "mas a evasão é reduzida a 0."
+      }
+    },
+    {
+      "id": 26,
+      "name": {
+        "idx": 26,
+        "en": "Soft Shell",
+        "pt": "Casca Mole"
+      },
+      "line1": {
+        "idx": 196,
+        "en": "Physical damage taken is doubled, but",
+        "pt": "Dano físico recebido é dobrado, mas"
+      },
+      "line2": {
+        "idx": 366,
+        "en": "evasion is also doubled.",
+        "pt": "a evasão também é dobrada."
+      }
+    },
+    {
+      "id": 27,
+      "name": {
+        "idx": 27,
+        "en": "Empower Weap.",
+        "pt": "Reforçar Arma"
+      },
+      "line1": {
+        "idx": 197,
+        "en": "Increases weapon attack power by 50%.",
+        "pt": "Aumenta o ataque da arma em 50%."
+      },
+      "line2": null
+    },
+    {
+      "id": 28,
+      "name": {
+        "idx": 28,
+        "en": "Empower Armor",
+        "pt": "Reforçar Armad."
+      },
+      "line1": {
+        "idx": 198,
+        "en": "Increases armor defense bonus by 50%.",
+        "pt": "Aumenta a defesa da armadura em 50%."
+      },
+      "line2": null
+    },
+    {
+      "id": 29,
+      "name": {
+        "idx": 29,
+        "en": "Empower Items",
+        "pt": "Reforçar Itens"
+      },
+      "line1": {
+        "idx": 199,
+        "en": "Increases potency of consumable items",
+        "pt": "Aumenta a potência de itens consumíveis"
+      },
+      "line2": {
+        "idx": 369,
+        "en": "by 25%.",
+        "pt": "em 25%."
+      }
+    },
+    {
+      "id": 30,
+      "name": {
+        "idx": 30,
+        "en": "Empower Skills",
+        "pt": "Reforçar Hab."
+      },
+      "line1": {
+        "idx": 200,
+        "en": "Increases potency of skills by 25%.",
+        "pt": "Aumenta a potência de habilidades em 25%."
+      },
+      "line2": null
+    },
+    {
+      "id": 31,
+      "name": {
+        "idx": 31,
+        "en": "Empower Fire",
+        "pt": "Reforçar Fogo"
+      },
+      "line1": {
+        "idx": 201,
+        "en": "Increases fire damage by 25%.",
+        "pt": "Aumenta o dano de Fogo em 25%."
+      },
+      "line2": null
+    },
+    {
+      "id": 32,
+      "name": {
+        "idx": 32,
+        "en": "Empower Water",
+        "pt": "Reforçar Água"
+      },
+      "line1": {
+        "idx": 202,
+        "en": "Increases water damage by 25%.",
+        "pt": "Aumenta o dano de Água em 25%."
+      },
+      "line2": null
+    },
+    {
+      "id": 33,
+      "name": {
+        "idx": 33,
+        "en": "Empower Air",
+        "pt": "Reforçar Ar"
+      },
+      "line1": {
+        "idx": 203,
+        "en": "Increases air damage by 25%.",
+        "pt": "Aumenta o dano de Ar em 25%."
+      },
+      "line2": null
+    },
+    {
+      "id": 34,
+      "name": {
+        "idx": 34,
+        "en": "Empower Earth",
+        "pt": "Reforçar Terra"
+      },
+      "line1": {
+        "idx": 204,
+        "en": "Increases earth damage by 25%.",
+        "pt": "Aumenta o dano de Terra em 25%."
+      },
+      "line2": null
+    },
+    {
+      "id": 35,
+      "name": {
+        "idx": 35,
+        "en": "Air Killer",
+        "pt": "Caça-Aéreos"
+      },
+      "line1": {
+        "idx": 205,
+        "en": "Increases physical damage to flying",
+        "pt": "Aumenta o dano físico contra inimigos"
+      },
+      "line2": {
+        "idx": 375,
+        "en": "enemies by 25%.",
+        "pt": "voadores em 25%."
+      }
+    },
+    {
+      "id": 36,
+      "name": {
+        "idx": 36,
+        "en": "Land Killer",
+        "pt": "Caça-Terrestres"
+      },
+      "line1": {
+        "idx": 206,
+        "en": "Increases physical damage to non-flying",
+        "pt": "Aumenta o dano físico contra inimigos"
+      },
+      "line2": {
+        "idx": 376,
+        "en": "enemies by 25%.",
+        "pt": "não voadores em 25%."
+      }
+    },
+    {
+      "id": 37,
+      "name": {
+        "idx": 37,
+        "en": "Empower Ability",
+        "pt": "Reforçar Efeito"
+      },
+      "line1": {
+        "idx": 207,
+        "en": "Increases ability chance rate.",
+        "pt": "Aumenta a chance de ativação de efeitos."
+      },
+      "line2": null
+    },
+    {
+      "id": 38,
+      "name": {
+        "idx": 38,
+        "en": "Empower Ability",
+        "pt": "Reforçar Efeito"
+      },
+      "line1": {
+        "idx": 208,
+        "en": "Increases ability chance rate to 100%.",
+        "pt": "Eleva para 100% a chance de efeitos."
+      },
+      "line2": null
+    },
+    {
+      "id": 39,
+      "name": {
+        "idx": 39,
+        "en": "Empower Spec.",
+        "pt": "Reforçar Espec."
+      },
+      "line1": {
+        "idx": 209,
+        "en": "Increases potency of special attacks,",
+        "pt": "Aumenta o poder de ataques especiais,"
+      },
+      "line2": {
+        "idx": 379,
+        "en": "but halves damage of regular attacks.",
+        "pt": "mas reduz pela metade ataques normais."
+      }
+    },
+    {
+      "id": 40,
+      "name": {
+        "idx": 40,
+        "en": "Guidance",
+        "pt": "Orientação"
+      },
+      "line1": {
+        "idx": 210,
+        "en": "All special attack commands become the",
+        "pt": "Todos os comandos de ataque especial"
+      },
+      "line2": {
+        "idx": 380,
+        "en": "same.",
+        "pt": "tornam-se iguais."
+      }
+    },
+    {
+      "id": 41,
+      "name": {
+        "idx": 41,
+        "en": "Vanguard",
+        "pt": "Vanguarda"
+      },
+      "line1": {
+        "idx": 211,
+        "en": "No effect on its own.",
+        "pt": "Sem efeito por si só."
+      },
+      "line2": null
+    },
+    {
+      "id": 42,
+      "name": {
+        "idx": 42,
+        "en": "Rearguard",
+        "pt": "Retaguarda"
+      },
+      "line1": {
+        "idx": 212,
+        "en": "Character's turn immediately follows",
+        "pt": "O turno do personagem ocorre logo após"
+      },
+      "line2": {
+        "idx": 382,
+        "en": "character with Vanguard.",
+        "pt": "o personagem com Vanguarda."
+      }
+    },
+    {
+      "id": 43,
+      "name": {
+        "idx": 43,
+        "en": "Frenzy",
+        "pt": "Frenesi"
+      },
+      "line1": {
+        "idx": 213,
+        "en": "Increases ATK when an ally falls.",
+        "pt": "Aumenta o ATK quando um aliado cai."
+      },
+      "line2": null
+    },
+    {
+      "id": 44,
+      "name": {
+        "idx": 44,
+        "en": "Adversity",
+        "pt": "Adversidade"
+      },
+      "line1": {
+        "idx": 214,
+        "en": "Increases DEF when an ally falls.",
+        "pt": "Aumenta a DEF quando um aliado cai."
+      },
+      "line2": null
+    },
+    {
+      "id": 45,
+      "name": {
+        "idx": 45,
+        "en": "War Paint",
+        "pt": "Pintura de Guerra"
+      },
+      "line1": {
+        "idx": 215,
+        "en": "Character is more likely to be targeted.",
+        "pt": "Aumenta a chance de ser alvo de ataques."
+      },
+      "line2": null
+    },
+    {
+      "id": 46,
+      "name": {
+        "idx": 46,
+        "en": "Camouflage",
+        "pt": "Camuflagem"
+      },
+      "line1": {
+        "idx": 216,
+        "en": "Character is less likely to be targeted.",
+        "pt": "Reduz a chance de ser alvo de ataques."
+      },
+      "line2": null
+    },
+    {
+      "id": 47,
+      "name": {
+        "idx": 47,
+        "en": "Empower ATK",
+        "pt": "Reforçar ATK"
+      },
+      "line1": {
+        "idx": 217,
+        "en": "Increases ATK during battle.",
+        "pt": "Aumenta o ATK durante a batalha."
+      },
+      "line2": null
+    },
+    {
+      "id": 48,
+      "name": {
+        "idx": 48,
+        "en": "Empower DEF",
+        "pt": "Reforçar DEF"
+      },
+      "line1": {
+        "idx": 218,
+        "en": "Increases DEF during battle.",
+        "pt": "Aumenta a DEF durante a batalha."
+      },
+      "line2": null
+    },
+    {
+      "id": 49,
+      "name": {
+        "idx": 49,
+        "en": "Empower AGI",
+        "pt": "Reforçar AGI"
+      },
+      "line1": {
+        "idx": 219,
+        "en": "Increases AGI during battle.",
+        "pt": "Aumenta a AGI durante a batalha."
+      },
+      "line2": null
+    },
+    {
+      "id": 50,
+      "name": {
+        "idx": 50,
+        "en": "Regen",
+        "pt": "Regeneração"
+      },
+      "line1": {
+        "idx": 220,
+        "en": "Character regenerates HP during battle.",
+        "pt": "Regenera HP durante a batalha."
+      },
+      "line2": null
+    },
+    {
+      "id": 51,
+      "name": {
+        "idx": 51,
+        "en": "Empower All",
+        "pt": "Reforço Total"
+      },
+      "line1": {
+        "idx": 221,
+        "en": "Increases ATK, DEF, and AGI and",
+        "pt": "Aumenta ATK, DEF e AGI, e o personagem"
+      },
+      "line2": {
+        "idx": 391,
+        "en": "character regenerates HP during battle.",
+        "pt": "regenera HP durante a batalha."
+      }
+    },
+    {
+      "id": 52,
+      "name": {
+        "idx": 52,
+        "en": "EXP x2",
+        "pt": "EXP x2"
+      },
+      "line1": {
+        "idx": 222,
+        "en": "Character earns twice as much",
+        "pt": "O personagem ganha o dobro de"
+      },
+      "line2": {
+        "idx": 392,
+        "en": "EXP.",
+        "pt": "EXP."
+      }
+    },
+    {
+      "id": 53,
+      "name": {
+        "idx": 53,
+        "en": "Party EXP x2",
+        "pt": "EXP Grupo x2"
+      },
+      "line1": {
+        "idx": 223,
+        "en": "Party earns twice as much",
+        "pt": "O grupo ganha o dobro de"
+      },
+      "line2": {
+        "idx": 393,
+        "en": "EXP.",
+        "pt": "EXP."
+      }
+    },
+    {
+      "id": 54,
+      "name": {
+        "idx": 54,
+        "en": "Reserve EXP",
+        "pt": "EXP na Reserva"
+      },
+      "line1": {
+        "idx": 224,
+        "en": "Reserve characters not in battle",
+        "pt": "Personagens na reserva fora da batalha"
+      },
+      "line2": {
+        "idx": 394,
+        "en": "earn EXP.",
+        "pt": "ganham EXP."
+      }
+    },
+    {
+      "id": 55,
+      "name": {
+        "idx": 55,
+        "en": "Gold x2",
+        "pt": "Ouro x2"
+      },
+      "line1": {
+        "idx": 225,
+        "en": "Battles yield twice as much",
+        "pt": "As batalhas rendem o dobro de"
+      },
+      "line2": {
+        "idx": 395,
+        "en": "gold.",
+        "pt": "ouro."
+      }
+    },
+    {
+      "id": 56,
+      "name": {
+        "idx": 56,
+        "en": "Gold x2",
+        "pt": "Ouro x2"
+      },
+      "line1": {
+        "idx": 226,
+        "en": "Battles yield twice as much",
+        "pt": "As batalhas rendem o dobro de"
+      },
+      "line2": {
+        "idx": 396,
+        "en": "gold.",
+        "pt": "ouro."
+      }
+    },
+    {
+      "id": 57,
+      "name": {
+        "idx": 57,
+        "en": "Item Hunter",
+        "pt": "Caça-Itens"
+      },
+      "line1": {
+        "idx": 227,
+        "en": "Doubles chance of finding",
+        "pt": "Dobra a chance de encontrar"
+      },
+      "line2": {
+        "idx": 397,
+        "en": "items.",
+        "pt": "itens."
+      }
+    },
+    {
+      "id": 58,
+      "name": {
+        "idx": 58,
+        "en": "Item Hunter",
+        "pt": "Caça-Itens"
+      },
+      "line1": {
+        "idx": 228,
+        "en": "Doubles chance of finding",
+        "pt": "Dobra a chance de encontrar"
+      },
+      "line2": {
+        "idx": 398,
+        "en": "items.",
+        "pt": "itens."
+      }
+    },
+    {
+      "id": 59,
+      "name": {
+        "idx": 59,
+        "en": "Rare Item Hunter",
+        "pt": "Caça-Itens Raros"
+      },
+      "line1": {
+        "idx": 229,
+        "en": "Increases chance of finding",
+        "pt": "Aumenta a chance de encontrar"
+      },
+      "line2": {
+        "idx": 399,
+        "en": "rare items.",
+        "pt": "itens raros."
+      }
+    },
+    {
+      "id": 60,
+      "name": {
+        "idx": 60,
+        "en": "CP x2",
+        "pt": "CP x2"
+      },
+      "line1": {
+        "idx": 230,
+        "en": "Character earns twice as many",
+        "pt": "O personagem ganha o dobro de"
+      },
+      "line2": {
+        "idx": 400,
+        "en": "Customization Points.",
+        "pt": "Pontos de Customização."
+      }
+    },
+    {
+      "id": 61,
+      "name": {
+        "idx": 61,
+        "en": "CP x2",
+        "pt": "CP x2"
+      },
+      "line1": {
+        "idx": 231,
+        "en": "Party earns twice as many",
+        "pt": "O grupo ganha o dobro de"
+      },
+      "line2": {
+        "idx": 401,
+        "en": "Customization Points.",
+        "pt": "Pontos de Customização."
+      }
+    },
+    {
+      "id": 66,
+      "name": {
+        "idx": 66,
+        "en": "Onslaught",
+        "pt": "Investida"
+      },
+      "line1": {
+        "idx": 236,
+        "en": "Reduces party's wait time at",
+        "pt": "Reduz a 0 o tempo de espera do grupo"
+      },
+      "line2": {
+        "idx": 406,
+        "en": "start of battle to 0.",
+        "pt": "no início da batalha."
+      }
+    },
+    {
+      "id": 67,
+      "name": {
+        "idx": 67,
+        "en": "Forefront",
+        "pt": "Linha de Frente"
+      },
+      "line1": {
+        "idx": 237,
+        "en": "Character's turn comes first",
+        "pt": "O turno do personagem vem primeiro"
+      },
+      "line2": {
+        "idx": 407,
+        "en": "at start of battle.",
+        "pt": "no início da batalha."
+      }
+    },
+    {
+      "id": 68,
+      "name": {
+        "idx": 68,
+        "en": "Forefront",
+        "pt": "Linha de Frente"
+      },
+      "line1": {
+        "idx": 238,
+        "en": "Character's turn comes first",
+        "pt": "O turno do personagem vem primeiro"
+      },
+      "line2": {
+        "idx": 408,
+        "en": "at start of battle.",
+        "pt": "no início da batalha."
+      }
+    },
+    {
+      "id": 69,
+      "name": {
+        "idx": 69,
+        "en": "Rally",
+        "pt": "Estímulo"
+      },
+      "line1": {
+        "idx": 239,
+        "en": "Raises party's morale",
+        "pt": "Eleva o moral do grupo"
+      },
+      "line2": {
+        "idx": 409,
+        "en": "at start of battle.",
+        "pt": "no início da batalha."
+      }
+    },
+    {
+      "id": 70,
+      "name": {
+        "idx": 70,
+        "en": "Rally",
+        "pt": "Estímulo"
+      },
+      "line1": {
+        "idx": 240,
+        "en": "Raises party's morale",
+        "pt": "Eleva o moral do grupo"
+      },
+      "line2": {
+        "idx": 410,
+        "en": "at start of battle.",
+        "pt": "no início da batalha."
+      }
+    },
+    {
+      "id": 71,
+      "name": {
+        "idx": 71,
+        "en": "Intimidation",
+        "pt": "Intimidação"
+      },
+      "line1": {
+        "idx": 241,
+        "en": "Lowers enemy morale",
+        "pt": "Reduz o moral dos inimigos"
+      },
+      "line2": {
+        "idx": 411,
+        "en": "at start of battle.",
+        "pt": "no início da batalha."
+      }
+    },
+    {
+      "id": 72,
+      "name": {
+        "idx": 72,
+        "en": "Gift of Squires",
+        "pt": "Dom de Escudeiro"
+      },
+      "line1": {
+        "idx": 242,
+        "en": "Partially restores party's",
+        "pt": "Restaura parte do HP do grupo"
+      },
+      "line2": {
+        "idx": 412,
+        "en": "HP at start of battle.",
+        "pt": "no início da batalha."
+      }
+    },
+    {
+      "id": 73,
+      "name": {
+        "idx": 73,
+        "en": "Gift of Knights",
+        "pt": "Dom de Cavaleiro"
+      },
+      "line1": {
+        "idx": 243,
+        "en": "Partially restores party's",
+        "pt": "Restaura parte do SP do grupo"
+      },
+      "line2": {
+        "idx": 413,
+        "en": "SP at start of battle.",
+        "pt": "no início da batalha."
+      }
+    },
+    {
+      "id": 74,
+      "name": {
+        "idx": 74,
+        "en": "Gift of Kings",
+        "pt": "Dom dos Reis"
+      },
+      "line1": {
+        "idx": 244,
+        "en": "Increases stats at start of",
+        "pt": "Aumenta os atributos no início"
+      },
+      "line2": {
+        "idx": 414,
+        "en": "battle.",
+        "pt": "da batalha."
+      }
+    },
+    {
+      "id": 75,
+      "name": {
+        "idx": 75,
+        "en": "Vigilance",
+        "pt": "Vigilância"
+      },
+      "line1": {
+        "idx": 245,
+        "en": "Reduces chance of being ambushed.",
+        "pt": "Reduz a chance de sofrer emboscada."
+      },
+      "line2": null
+    },
+    {
+      "id": 76,
+      "name": {
+        "idx": 76,
+        "en": "Blind Spot",
+        "pt": "Ponto Cego"
+      },
+      "line1": {
+        "idx": 246,
+        "en": "Increases chance of being ambushed.",
+        "pt": "Aumenta a chance de sofrer emboscada."
+      },
+      "line2": null
+    },
+    {
+      "id": 82,
+      "name": {
+        "idx": 82,
+        "en": "BP +1",
+        "pt": "BP +1"
+      },
+      "line1": {
+        "idx": 252,
+        "en": "Grants 1 BP at start of",
+        "pt": "Concede 1 BP no início do"
+      },
+      "line2": {
+        "idx": 422,
+        "en": "turn.",
+        "pt": "turno."
+      }
+    },
+    {
+      "id": 83,
+      "name": {
+        "idx": 83,
+        "en": "BP +2",
+        "pt": "BP +2"
+      },
+      "line1": {
+        "idx": 253,
+        "en": "Grants 2 BP at start of",
+        "pt": "Concede 2 BP no início do"
+      },
+      "line2": {
+        "idx": 423,
+        "en": "turn.",
+        "pt": "turno."
+      }
+    },
+    {
+      "id": 84,
+      "name": {
+        "idx": 84,
+        "en": "Heat of Battle",
+        "pt": "Calor da Batalha"
+      },
+      "line1": {
+        "idx": 254,
+        "en": "Grants 1 BP at start of",
+        "pt": "Concede 1 BP no início do"
+      },
+      "line2": {
+        "idx": 424,
+        "en": "turn.",
+        "pt": "turno."
+      }
+    },
+    {
+      "id": 85,
+      "name": {
+        "idx": 85,
+        "en": "Caprice",
+        "pt": "Capricho"
+      },
+      "line1": {
+        "idx": 255,
+        "en": "Grants or removes 1 BP",
+        "pt": "Concede ou remove 1 BP"
+      },
+      "line2": {
+        "idx": 425,
+        "en": "at start of turn.",
+        "pt": "no início do turno."
+      }
+    },
+    {
+      "id": 86,
+      "name": {
+        "idx": 86,
+        "en": "Steel Fist",
+        "pt": "Punho de Aço"
+      },
+      "line1": {
+        "idx": 256,
+        "en": "Increases damage of",
+        "pt": "Aumenta o dano do"
+      },
+      "line2": {
+        "idx": 426,
+        "en": "next attack.",
+        "pt": "próximo ataque."
+      }
+    },
+    {
+      "id": 87,
+      "name": {
+        "idx": 87,
+        "en": "Desperation",
+        "pt": "Desespero"
+      },
+      "line1": {
+        "idx": 257,
+        "en": "Increases damage of",
+        "pt": "Aumenta o dano do próximo ataque"
+      },
+      "line2": {
+        "idx": 427,
+        "en": "next attack made and received.",
+        "pt": "feito e recebido."
+      }
+    },
+    {
+      "id": 88,
+      "name": {
+        "idx": 88,
+        "en": "Payback",
+        "pt": "Revide"
+      },
+      "line1": {
+        "idx": 258,
+        "en": "Returns double damage",
+        "pt": "Devolve o dobro do dano"
+      },
+      "line2": {
+        "idx": 428,
+        "en": "when attacked.",
+        "pt": "ao ser atacado."
+      }
+    },
+    {
+      "id": 89,
+      "name": {
+        "idx": 89,
+        "en": "Vengeance",
+        "pt": "Vingança"
+      },
+      "line1": {
+        "idx": 259,
+        "en": "Increases damage dealt by the amount",
+        "pt": "Aumenta o dano causado conforme"
+      },
+      "line2": {
+        "idx": 429,
+        "en": "of HP the character has lost.",
+        "pt": "a quantidade de HP perdida."
+      }
+    },
+    {
+      "id": 90,
+      "name": {
+        "idx": 90,
+        "en": "Apex",
+        "pt": "Ápice"
+      },
+      "line1": {
+        "idx": 260,
+        "en": "Increases ability chance rate.",
+        "pt": "Aumenta a chance de ativação de efeitos."
+      },
+      "line2": null
+    },
+    {
+      "id": 95,
+      "name": {
+        "idx": 95,
+        "en": "In the Zone",
+        "pt": "Foco Total"
+      },
+      "line1": {
+        "idx": 265,
+        "en": "Minimizes time between turns.",
+        "pt": "Minimiza o tempo entre turnos."
+      },
+      "line2": null
+    },
+    {
+      "id": 96,
+      "name": {
+        "idx": 96,
+        "en": "In the Zone",
+        "pt": "Foco Total"
+      },
+      "line1": {
+        "idx": 266,
+        "en": "Minimizes time between turns.",
+        "pt": "Minimiza o tempo entre turnos."
+      },
+      "line2": null
+    },
+    {
+      "id": 97,
+      "name": {
+        "idx": 97,
+        "en": "On a Roll",
+        "pt": "Embalado"
+      },
+      "line1": {
+        "idx": 267,
+        "en": "Reduces time between turns.",
+        "pt": "Reduz o tempo entre turnos."
+      },
+      "line2": null
+    },
+    {
+      "id": 98,
+      "name": {
+        "idx": 98,
+        "en": "On a Roll",
+        "pt": "Embalado"
+      },
+      "line1": {
+        "idx": 268,
+        "en": "Reduces time between turns.",
+        "pt": "Reduz o tempo entre turnos."
+      },
+      "line2": null
+    },
+    {
+      "id": 99,
+      "name": {
+        "idx": 99,
+        "en": "Impenetrable",
+        "pt": "Impenetrável"
+      },
+      "line1": {
+        "idx": 269,
+        "en": "Reduces damage taken defending to 0 and",
+        "pt": "Reduz a 0 o dano ao defender e não"
+      },
+      "line2": {
+        "idx": 439,
+        "en": "defending does not consume block points.",
+        "pt": "consome pontos de bloqueio."
+      }
+    },
+    {
+      "id": 100,
+      "name": {
+        "idx": 100,
+        "en": "Impenetrable",
+        "pt": "Impenetrável"
+      },
+      "line1": {
+        "idx": 270,
+        "en": "Reduces damage taken to",
+        "pt": "Reduz o dano recebido a 0"
+      },
+      "line2": {
+        "idx": 440,
+        "en": "0 while defending.",
+        "pt": "ao defender."
+      }
+    },
+    {
+      "id": 101,
+      "name": {
+        "idx": 101,
+        "en": "Untiring Guard",
+        "pt": "Guarda Incans."
+      },
+      "line1": {
+        "idx": 271,
+        "en": "Defending does not consume",
+        "pt": "Defender não consome"
+      },
+      "line2": {
+        "idx": 441,
+        "en": "block points.",
+        "pt": "pontos de bloqueio."
+      }
+    },
+    {
+      "id": 102,
+      "name": {
+        "idx": 102,
+        "en": "Corpulence",
+        "pt": "Corpulência"
+      },
+      "line1": {
+        "idx": 272,
+        "en": "Defending does not consume",
+        "pt": "Defender não consome"
+      },
+      "line2": {
+        "idx": 442,
+        "en": "block points.",
+        "pt": "pontos de bloqueio."
+      }
+    },
+    {
+      "id": 103,
+      "name": {
+        "idx": 103,
+        "en": "Ensnare",
+        "pt": "Enredar"
+      },
+      "line1": {
+        "idx": 273,
+        "en": "Opponent's turn ends when",
+        "pt": "Encerra o turno do oponente"
+      },
+      "line2": {
+        "idx": 443,
+        "en": "blocking.",
+        "pt": "ao bloquear."
+      }
+    },
+    {
+      "id": 104,
+      "name": {
+        "idx": 104,
+        "en": "Ensnare",
+        "pt": "Enredar"
+      },
+      "line1": {
+        "idx": 274,
+        "en": "Opponent's turn ends when",
+        "pt": "Encerra o turno do oponente"
+      },
+      "line2": {
+        "idx": 444,
+        "en": "blocking.",
+        "pt": "ao bloquear."
+      }
+    },
+    {
+      "id": 109,
+      "name": {
+        "idx": 109,
+        "en": "Ironskin",
+        "pt": "Pele de Ferro"
+      },
+      "line1": {
+        "idx": 279,
+        "en": "Immune to Bash.",
+        "pt": "Imune a Pancada."
+      },
+      "line2": null
+    },
+    {
+      "id": 110,
+      "name": {
+        "idx": 110,
+        "en": "Abandon",
+        "pt": "Abandono"
+      },
+      "line1": {
+        "idx": 280,
+        "en": "Immune to all abilities.",
+        "pt": "Imune a todos os efeitos."
+      },
+      "line2": null
+    },
+    {
+      "id": 111,
+      "name": {
+        "idx": 111,
+        "en": "Abandon",
+        "pt": "Abandono"
+      },
+      "line1": {
+        "idx": 281,
+        "en": "Immune to all abilities.",
+        "pt": "Imune a todos os efeitos."
+      },
+      "line2": null
+    },
+    {
+      "id": 112,
+      "name": {
+        "idx": 112,
+        "en": "Tenacity",
+        "pt": "Tenacidade"
+      },
+      "line1": {
+        "idx": 282,
+        "en": "Prevents HP from falling below 1.",
+        "pt": "Impede que o HP caia abaixo de 1."
+      },
+      "line2": {
+        "idx": 452,
+        "en": "(Once per battle.)",
+        "pt": "(Uma vez por batalha.)"
+      }
+    },
+    {
+      "id": 113,
+      "name": {
+        "idx": 113,
+        "en": "Tenacity",
+        "pt": "Tenacidade"
+      },
+      "line1": {
+        "idx": 283,
+        "en": "Prevents HP from falling below 1.",
+        "pt": "Impede que o HP caia abaixo de 1."
+      },
+      "line2": null
+    },
+    {
+      "id": 114,
+      "name": {
+        "idx": 114,
+        "en": "Defiance",
+        "pt": "Rebeldia"
+      },
+      "line1": {
+        "idx": 284,
+        "en": "Reduces time between turns after",
+        "pt": "Reduz o tempo entre turnos após"
+      },
+      "line2": {
+        "idx": 454,
+        "en": "taking damage.",
+        "pt": "sofrer dano."
+      }
+    },
+    {
+      "id": 115,
+      "name": {
+        "idx": 115,
+        "en": "Wrath",
+        "pt": "Ira"
+      },
+      "line1": {
+        "idx": 285,
+        "en": "Greatly reduces time between",
+        "pt": "Reduz muito o tempo entre"
+      },
+      "line2": {
+        "idx": 455,
+        "en": "turns after taking damage.",
+        "pt": "turnos após sofrer dano."
+      }
+    },
+    {
+      "id": 116,
+      "name": {
+        "idx": 116,
+        "en": "Wrath",
+        "pt": "Ira"
+      },
+      "line1": {
+        "idx": 286,
+        "en": "Greatly reduces time between",
+        "pt": "Reduz muito o tempo entre"
+      },
+      "line2": {
+        "idx": 456,
+        "en": "turns after taking damage.",
+        "pt": "turnos após sofrer dano."
+      }
+    },
+    {
+      "id": 117,
+      "name": {
+        "idx": 117,
+        "en": "Sever",
+        "pt": "Romper"
+      },
+      "line1": {
+        "idx": 287,
+        "en": "Interrupts opponent's chance of an",
+        "pt": "Interrompe a chance de assistência"
+      },
+      "line2": {
+        "idx": 457,
+        "en": "assist.",
+        "pt": "do oponente."
+      }
+    },
+    {
+      "id": 118,
+      "name": {
+        "idx": 118,
+        "en": "Braveheart",
+        "pt": "Coração Valente"
+      },
+      "line1": {
+        "idx": 288,
+        "en": "Increases ATK after taking",
+        "pt": "Aumenta o ATK após sofrer"
+      },
+      "line2": {
+        "idx": 458,
+        "en": "damage.",
+        "pt": "dano."
+      }
+    },
+    {
+      "id": 119,
+      "name": {
+        "idx": 119,
+        "en": "Braveheart",
+        "pt": "Coração Valente"
+      },
+      "line1": {
+        "idx": 289,
+        "en": "Increases ATK after taking",
+        "pt": "Aumenta o ATK após sofrer"
+      },
+      "line2": {
+        "idx": 459,
+        "en": "damage.",
+        "pt": "dano."
+      }
+    },
+    {
+      "id": 120,
+      "name": {
+        "idx": 120,
+        "en": "Chicken Liver",
+        "pt": "Covarde"
+      },
+      "line1": {
+        "idx": 290,
+        "en": "Increases DEF after taking",
+        "pt": "Aumenta a DEF após sofrer"
+      },
+      "line2": {
+        "idx": 460,
+        "en": "damage.",
+        "pt": "dano."
+      }
+    },
+    {
+      "id": 121,
+      "name": {
+        "idx": 121,
+        "en": "Chicken Liver",
+        "pt": "Covarde"
+      },
+      "line1": {
+        "idx": 291,
+        "en": "Increases DEF after taking",
+        "pt": "Aumenta a DEF após sofrer"
+      },
+      "line2": {
+        "idx": 461,
+        "en": "damage.",
+        "pt": "dano."
+      }
+    },
+    {
+      "id": 122,
+      "name": {
+        "idx": 122,
+        "en": "Major SP Shield",
+        "pt": "Escudo SP Maior"
+      },
+      "line1": {
+        "idx": 292,
+        "en": "Restores a large amount of SP after",
+        "pt": "Restaura grande quantidade de SP após"
+      },
+      "line2": {
+        "idx": 462,
+        "en": "taking damage.",
+        "pt": "sofrer dano."
+      }
+    },
+    {
+      "id": 123,
+      "name": {
+        "idx": 123,
+        "en": "Minor SP Shield",
+        "pt": "Escudo SP Menor"
+      },
+      "line1": {
+        "idx": 293,
+        "en": "Restores SP after taking damage.",
+        "pt": "Restaura SP após sofrer dano."
+      },
+      "line2": null
+    },
+    {
+      "id": 124,
+      "name": {
+        "idx": 124,
+        "en": "Light of Renewal",
+        "pt": "Luz Renovadora"
+      },
+      "line1": {
+        "idx": 294,
+        "en": "Revives character after several turns.",
+        "pt": "Revive o personagem após alguns turnos."
+      },
+      "line2": null
+    },
+    {
+      "id": 125,
+      "name": {
+        "idx": 125,
+        "en": "Escape Artist",
+        "pt": "Mestre da Fuga"
+      },
+      "line1": {
+        "idx": 295,
+        "en": "Reduces time required to flee from",
+        "pt": "Reduz o tempo necessário para fugir"
+      },
+      "line2": {
+        "idx": 465,
+        "en": "battle.",
+        "pt": "da batalha."
+      }
+    },
+    {
+      "id": 126,
+      "name": {
+        "idx": 126,
+        "en": "Take Flight",
+        "pt": "Fuga Instantânea"
+      },
+      "line1": {
+        "idx": 296,
+        "en": "Fleeing from battle occurs",
+        "pt": "A fuga da batalha ocorre"
+      },
+      "line2": {
+        "idx": 466,
+        "en": "instantly.",
+        "pt": "instantaneamente."
+      }
+    },
+    {
+      "id": 127,
+      "name": {
+        "idx": 127,
+        "en": "Haggling",
+        "pt": "Pechincha"
+      },
+      "line1": {
+        "idx": 297,
+        "en": "Reduces shop prices.",
+        "pt": "Reduz os preços das lojas."
+      },
+      "line2": null
+    },
+    {
+      "id": 128,
+      "name": {
+        "idx": 128,
+        "en": "Item Collector",
+        "pt": "Coletor de Itens"
+      },
+      "line1": {
+        "idx": 298,
+        "en": "Gives chance of finding an item",
+        "pt": "Dá chance de encontrar um item"
+      },
+      "line2": {
+        "idx": 468,
+        "en": "while moving on the map.",
+        "pt": "ao se mover pelo mapa."
+      }
+    },
+    {
+      "id": 129,
+      "name": {
+        "idx": 129,
+        "en": "Coin Collector",
+        "pt": "Coletor de Ouro"
+      },
+      "line1": {
+        "idx": 299,
+        "en": "Gives chance of finding gold while",
+        "pt": "Dá chance de encontrar ouro ao"
+      },
+      "line2": {
+        "idx": 469,
+        "en": "moving on the map.",
+        "pt": "se mover pelo mapa."
+      }
+    },
+    {
+      "id": 130,
+      "name": {
+        "idx": 130,
+        "en": "Lessen Fire",
+        "pt": "Reduzir Fogo"
+      },
+      "line1": {
+        "idx": 300,
+        "en": "Reduces fire damage by 25%",
+        "pt": "Reduz o dano de Fogo em 25%."
+      },
+      "line2": null
+    },
+    {
+      "id": 131,
+      "name": {
+        "idx": 131,
+        "en": "Halve Fire",
+        "pt": "Cortar Fogo"
+      },
+      "line1": {
+        "idx": 301,
+        "en": "Reduces fire damage by 50%.",
+        "pt": "Reduz o dano de Fogo em 50%."
+      },
+      "line2": null
+    },
+    {
+      "id": 132,
+      "name": {
+        "idx": 132,
+        "en": "Nul Fire",
+        "pt": "Anular Fogo"
+      },
+      "line1": {
+        "idx": 302,
+        "en": "Reduces fire damage to 1.",
+        "pt": "Reduz o dano de Fogo a 1."
+      },
+      "line2": null
+    },
+    {
+      "id": 133,
+      "name": {
+        "idx": 133,
+        "en": "Lessen Water",
+        "pt": "Reduzir Água"
+      },
+      "line1": {
+        "idx": 303,
+        "en": "Reduces water damage by 25%",
+        "pt": "Reduz o dano de Água em 25%."
+      },
+      "line2": null
+    },
+    {
+      "id": 134,
+      "name": {
+        "idx": 134,
+        "en": "Halve Water",
+        "pt": "Cortar Água"
+      },
+      "line1": {
+        "idx": 304,
+        "en": "Reduces water damage by 50%.",
+        "pt": "Reduz o dano de Água em 50%."
+      },
+      "line2": null
+    },
+    {
+      "id": 135,
+      "name": {
+        "idx": 135,
+        "en": "Nul Water",
+        "pt": "Anular Água"
+      },
+      "line1": {
+        "idx": 305,
+        "en": "Reduces water damage to 1.",
+        "pt": "Reduz o dano de Água a 1."
+      },
+      "line2": null
+    },
+    {
+      "id": 136,
+      "name": {
+        "idx": 136,
+        "en": "Lessen Air",
+        "pt": "Reduzir Ar"
+      },
+      "line1": {
+        "idx": 306,
+        "en": "Reduces air damage by 25%",
+        "pt": "Reduz o dano de Ar em 25%."
+      },
+      "line2": null
+    },
+    {
+      "id": 137,
+      "name": {
+        "idx": 137,
+        "en": "Halve Air",
+        "pt": "Cortar Ar"
+      },
+      "line1": {
+        "idx": 307,
+        "en": "Reduces air damage by 50%.",
+        "pt": "Reduz o dano de Ar em 50%."
+      },
+      "line2": null
+    },
+    {
+      "id": 138,
+      "name": {
+        "idx": 138,
+        "en": "Nul Air",
+        "pt": "Anular Ar"
+      },
+      "line1": {
+        "idx": 308,
+        "en": "Reduces air damage to 1.",
+        "pt": "Reduz o dano de Ar a 1."
+      },
+      "line2": null
+    },
+    {
+      "id": 139,
+      "name": {
+        "idx": 139,
+        "en": "Lessen Earth",
+        "pt": "Reduzir Terra"
+      },
+      "line1": {
+        "idx": 309,
+        "en": "Reduces earth damage by 25%",
+        "pt": "Reduz o dano de Terra em 25%."
+      },
+      "line2": null
+    },
+    {
+      "id": 140,
+      "name": {
+        "idx": 140,
+        "en": "Halve Earth",
+        "pt": "Cortar Terra"
+      },
+      "line1": {
+        "idx": 310,
+        "en": "Reduces earth damage by 50%.",
+        "pt": "Reduz o dano de Terra em 50%."
+      },
+      "line2": null
+    },
+    {
+      "id": 141,
+      "name": {
+        "idx": 141,
+        "en": "Nul Earth",
+        "pt": "Anular Terra"
+      },
+      "line1": {
+        "idx": 311,
+        "en": "Reduces earth damage to 1.",
+        "pt": "Reduz o dano de Terra a 1."
+      },
+      "line2": null
+    },
+    {
+      "id": 142,
+      "name": {
+        "idx": 142,
+        "en": "Lessen Elements",
+        "pt": "Reduzir Elem."
+      },
+      "line1": {
+        "idx": 312,
+        "en": "Reduces elemental damage by 25%.",
+        "pt": "Reduz o dano elemental em 25%."
+      },
+      "line2": null
+    },
+    {
+      "id": 143,
+      "name": {
+        "idx": 143,
+        "en": "Nul Elements",
+        "pt": "Anular Elem."
+      },
+      "line1": {
+        "idx": 313,
+        "en": "Reduces fire, water, air, and earth",
+        "pt": "Reduz o dano de Fogo, Água, Ar e"
+      },
+      "line2": {
+        "idx": 483,
+        "en": "damage to 1.",
+        "pt": "Terra a 1."
+      }
+    },
+    {
+      "id": 144,
+      "name": {
+        "idx": 144,
+        "en": "Corporeal",
+        "pt": "Corpóreo"
+      },
+      "line1": {
+        "idx": 314,
+        "en": "Reduces elemental damage to 1 but",
+        "pt": "Reduz o dano elemental a 1, mas"
+      },
+      "line2": {
+        "idx": 484,
+        "en": "doubles physical damage.",
+        "pt": "dobra o dano físico."
+      }
+    },
+    {
+      "id": 145,
+      "name": {
+        "idx": 145,
+        "en": "Lessen Blade",
+        "pt": "Reduzir Lâmina"
+      },
+      "line1": {
+        "idx": 315,
+        "en": "Reduces blade damage by 25%.",
+        "pt": "Reduz o dano de Lâmina em 25%."
+      },
+      "line2": null
+    },
+    {
+      "id": 146,
+      "name": {
+        "idx": 146,
+        "en": "Halve Blade",
+        "pt": "Cortar Lâmina"
+      },
+      "line1": {
+        "idx": 316,
+        "en": "Reduces blade damage by 50%.",
+        "pt": "Reduz o dano de Lâmina em 50%."
+      },
+      "line2": null
+    },
+    {
+      "id": 147,
+      "name": {
+        "idx": 147,
+        "en": "Nul Blade",
+        "pt": "Anular Lâmina"
+      },
+      "line1": {
+        "idx": 317,
+        "en": "Reduces blade damage to 0.",
+        "pt": "Reduz o dano de Lâmina a 0."
+      },
+      "line2": null
+    },
+    {
+      "id": 148,
+      "name": {
+        "idx": 148,
+        "en": "Lessen Blunt",
+        "pt": "Reduzir Impacto"
+      },
+      "line1": {
+        "idx": 318,
+        "en": "Reduces blunt damage by 25%.",
+        "pt": "Reduz o dano de Impacto em 25%."
+      },
+      "line2": null
+    },
+    {
+      "id": 149,
+      "name": {
+        "idx": 149,
+        "en": "Halve Blunt",
+        "pt": "Cortar Impacto"
+      },
+      "line1": {
+        "idx": 319,
+        "en": "Reduces blunt damage by 50%.",
+        "pt": "Reduz o dano de Impacto em 50%."
+      },
+      "line2": null
+    },
+    {
+      "id": 150,
+      "name": {
+        "idx": 150,
+        "en": "Nul Blunt",
+        "pt": "Anular Impacto"
+      },
+      "line1": {
+        "idx": 320,
+        "en": "Reduces blunt damage to 0.",
+        "pt": "Reduz o dano de Impacto a 0."
+      },
+      "line2": null
+    },
+    {
+      "id": 151,
+      "name": {
+        "idx": 151,
+        "en": "Lessen Gun",
+        "pt": "Reduzir Tiro"
+      },
+      "line1": {
+        "idx": 321,
+        "en": "Reduces gun damage by 25%.",
+        "pt": "Reduz o dano de Tiro em 25%."
+      },
+      "line2": null
+    },
+    {
+      "id": 152,
+      "name": {
+        "idx": 152,
+        "en": "Halve Gun",
+        "pt": "Cortar Tiro"
+      },
+      "line1": {
+        "idx": 322,
+        "en": "Reduces gun damage by 50%.",
+        "pt": "Reduz o dano de Tiro em 50%."
+      },
+      "line2": null
+    },
+    {
+      "id": 153,
+      "name": {
+        "idx": 153,
+        "en": "Nul Gun",
+        "pt": "Anular Tiro"
+      },
+      "line1": {
+        "idx": 323,
+        "en": "Reduces gun damage to 0.",
+        "pt": "Reduz o dano de Tiro a 0."
+      },
+      "line2": null
+    },
+    {
+      "id": 154,
+      "name": {
+        "idx": 154,
+        "en": "Lessen Physical",
+        "pt": "Reduzir Físico"
+      },
+      "line1": {
+        "idx": 324,
+        "en": "Reduces blade, blunt, and gun damage",
+        "pt": "Reduz o dano de Lâmina, Impacto"
+      },
+      "line2": {
+        "idx": 494,
+        "en": "by 25%.",
+        "pt": "e Tiro em 25%."
+      }
+    },
+    {
+      "id": 155,
+      "name": {
+        "idx": 155,
+        "en": "Nul Physical",
+        "pt": "Anular Físico"
+      },
+      "line1": {
+        "idx": 325,
+        "en": "Reduces blade, blunt, and gun damage",
+        "pt": "Reduz o dano de Lâmina, Impacto"
+      },
+      "line2": {
+        "idx": 495,
+        "en": "to 0.",
+        "pt": "e Tiro a 0."
+      }
+    },
+    {
+      "id": 156,
+      "name": {
+        "idx": 156,
+        "en": "Ethereal",
+        "pt": "Etéreo"
+      },
+      "line1": {
+        "idx": 326,
+        "en": "Reduces physical damage to 0 but",
+        "pt": "Reduz o dano físico a 0, mas"
+      },
+      "line2": {
+        "idx": 496,
+        "en": "doubles elemental damage.",
+        "pt": "dobra o dano elemental."
+      }
+    },
+    {
+      "id": 157,
+      "name": {
+        "idx": 157,
+        "en": "Nul Venom",
+        "pt": "Anular Veneno"
+      },
+      "line1": {
+        "idx": 327,
+        "en": "Grants immunity to Venom.",
+        "pt": "Concede imunidade a Veneno."
+      },
+      "line2": null
+    },
+    {
+      "id": 158,
+      "name": {
+        "idx": 158,
+        "en": "Nul Stun",
+        "pt": "Anular Atordoar"
+      },
+      "line1": {
+        "idx": 328,
+        "en": "Grants immunity to Stun.",
+        "pt": "Concede imunidade a Atordoar."
+      },
+      "line2": null
+    },
+    {
+      "id": 159,
+      "name": {
+        "idx": 159,
+        "en": "Nul Stone",
+        "pt": "Anular Pedra"
+      },
+      "line1": {
+        "idx": 329,
+        "en": "Grants immunity to Stone.",
+        "pt": "Concede imunidade a Pedra."
+      },
+      "line2": null
+    },
+    {
+      "id": 160,
+      "name": {
+        "idx": 160,
+        "en": "Nul Sleep",
+        "pt": "Anular Sono"
+      },
+      "line1": {
+        "idx": 330,
+        "en": "Grants immunity to Sleep.",
+        "pt": "Concede imunidade a Sono."
+      },
+      "line2": null
+    },
+    {
+      "id": 161,
+      "name": {
+        "idx": 161,
+        "en": "Nul Addle",
+        "pt": "Anular Confusão"
+      },
+      "line1": {
+        "idx": 331,
+        "en": "Grants immunity to Addle.",
+        "pt": "Concede imunidade a Confusão."
+      },
+      "line2": null
+    },
+    {
+      "id": 162,
+      "name": {
+        "idx": 162,
+        "en": "Nul KO",
+        "pt": "Anular KO"
+      },
+      "line1": {
+        "idx": 332,
+        "en": "Grants immunity to KO.",
+        "pt": "Concede imunidade a KO."
+      },
+      "line2": null
+    },
+    {
+      "id": 163,
+      "name": {
+        "idx": 163,
+        "en": "Nul Doom",
+        "pt": "Anular Ruína"
+      },
+      "line1": {
+        "idx": 333,
+        "en": "Grants immunity to Doom.",
+        "pt": "Concede imunidade a Ruína."
+      },
+      "line2": null
+    },
+    {
+      "id": 164,
+      "name": {
+        "idx": 164,
+        "en": "Nul Debuffs I",
+        "pt": "Anular Penal. I"
+      },
+      "line1": {
+        "idx": 334,
+        "en": "Grants immunity to all debuffs except",
+        "pt": "Concede imunidade a todas as"
+      },
+      "line2": {
+        "idx": 504,
+        "en": "Doom.",
+        "pt": "penalidades, exceto Ruína."
+      }
+    },
+    {
+      "id": 165,
+      "name": {
+        "idx": 165,
+        "en": "Nul Debuffs II",
+        "pt": "Anular Penal. II"
+      },
+      "line1": {
+        "idx": 335,
+        "en": "Grants immunity to all debuffs.",
+        "pt": "Concede imunidade a todas as penalidades."
+      },
+      "line2": null
+    }
+  ],
+  "attacks_04_10": [
+    {
+      "idx": 0,
+      "en": "One-Two Slash",
+      "pt": "Corte Um-Dois"
+    },
+    {
+      "idx": 1,
+      "en": "Staccato Chop",
+      "pt": "Talho Staccato"
+    },
+    {
+      "idx": 2,
+      "en": "Whirl Slash",
+      "pt": "Corte Giratório"
+    },
+    {
+      "idx": 3,
+      "en": "Cross Slice",
+      "pt": "Corte Cruzado"
+    },
+    {
+      "idx": 4,
+      "en": "Bone Slash",
+      "pt": "Corte Ósseo"
+    },
+    {
+      "idx": 5,
+      "en": "Hanging Slash",
+      "pt": "Corte Suspenso"
+    },
+    {
+      "idx": 6,
+      "en": "Virtuoso Slice",
+      "pt": "Corte Virtuoso"
+    },
+    {
+      "idx": 7,
+      "en": "Finishing Slice",
+      "pt": "Corte Final"
+    },
+    {
+      "idx": 8,
+      "en": "Slice 'n' Dice",
+      "pt": "Fatiar e Picar"
+    },
+    {
+      "idx": 9,
+      "en": "Double Slice",
+      "pt": "Fatia Dupla"
+    },
+    {
+      "idx": 10,
+      "en": "Stinging Slice",
+      "pt": "Corte Agudo"
+    },
+    {
+      "idx": 11,
+      "en": "Finishing Slice",
+      "pt": "Corte Final"
+    },
+    {
+      "idx": 12,
+      "en": "Ground Combo 1",
+      "pt": "Combo Terrestre 1"
+    },
+    {
+      "idx": 13,
+      "en": "Ground Combo 2",
+      "pt": "Combo Terrestre 2"
+    },
+    {
+      "idx": 14,
+      "en": "Ground Combo 3",
+      "pt": "Combo Terrestre 3"
+    },
+    {
+      "idx": 15,
+      "en": "Ground Combo 4",
+      "pt": "Combo Terrestre 4"
+    },
+    {
+      "idx": 16,
+      "en": "Ground Combo 5",
+      "pt": "Combo Terrestre 5"
+    },
+    {
+      "idx": 17,
+      "en": "Ground Combo 6",
+      "pt": "Combo Terrestre 6"
+    },
+    {
+      "idx": 18,
+      "en": "Ground Combo 7",
+      "pt": "Combo Terrestre 7"
+    },
+    {
+      "idx": 19,
+      "en": "Ground Combo 8",
+      "pt": "Combo Terrestre 8"
+    },
+    {
+      "idx": 20,
+      "en": "Ground Combo 9",
+      "pt": "Combo Terrestre 9"
+    },
+    {
+      "idx": 30,
+      "en": "Sonic Saber",
+      "pt": "Sabre Sônico"
+    },
+    {
+      "idx": 31,
+      "en": "Arc Saber",
+      "pt": "Sabre em Arco"
+    },
+    {
+      "idx": 32,
+      "en": "Beat Flurry",
+      "pt": "Rajada Rítmica"
+    },
+    {
+      "idx": 33,
+      "en": "Vengeance Break",
+      "pt": "Quebra Vingativa"
+    },
+    {
+      "idx": 34,
+      "en": "Rising Sun",
+      "pt": "Sol Nascente"
+    },
+    {
+      "idx": 35,
+      "en": "Ray Strike",
+      "pt": "Golpe de Raio"
+    },
+    {
+      "idx": 36,
+      "en": "Lightning Strike",
+      "pt": "Golpe Relâmpago"
+    },
+    {
+      "idx": 37,
+      "en": "Shining Spike",
+      "pt": "Espigão Radiante"
+    },
+    {
+      "idx": 38,
+      "en": "Air Stinger",
+      "pt": "Ferrão Aéreo"
+    },
+    {
+      "idx": 39,
+      "en": "Air Break",
+      "pt": "Quebra Aérea"
+    },
+    {
+      "idx": 40,
+      "en": "Air Cyclone",
+      "pt": "Ciclone Aéreo"
+    },
+    {
+      "idx": 41,
+      "en": "Shining Spike",
+      "pt": "Espigão Radiante"
+    },
+    {
+      "idx": 42,
+      "en": "Ground Combo 1",
+      "pt": "Combo Terrestre 1"
+    },
+    {
+      "idx": 43,
+      "en": "Ground Combo 2",
+      "pt": "Combo Terrestre 2"
+    },
+    {
+      "idx": 44,
+      "en": "Ground Combo 3",
+      "pt": "Combo Terrestre 3"
+    },
+    {
+      "idx": 45,
+      "en": "Ground Combo 4",
+      "pt": "Combo Terrestre 4"
+    },
+    {
+      "idx": 46,
+      "en": "Ground Combo 5",
+      "pt": "Combo Terrestre 5"
+    },
+    {
+      "idx": 47,
+      "en": "Ground Combo 6",
+      "pt": "Combo Terrestre 6"
+    },
+    {
+      "idx": 48,
+      "en": "Ground Combo 7",
+      "pt": "Combo Terrestre 7"
+    },
+    {
+      "idx": 49,
+      "en": "Ground Combo 8",
+      "pt": "Combo Terrestre 8"
+    },
+    {
+      "idx": 50,
+      "en": "Ground Combo 9",
+      "pt": "Combo Terrestre 9"
+    },
+    {
+      "idx": 51,
+      "en": "Sonic Saber",
+      "pt": "Sabre Sônico"
+    },
+    {
+      "idx": 52,
+      "en": "Arc Saber",
+      "pt": "Sabre em Arco"
+    },
+    {
+      "idx": 53,
+      "en": "Beat Flurry",
+      "pt": "Rajada Rítmica"
+    },
+    {
+      "idx": 54,
+      "en": "Vengeance Break",
+      "pt": "Quebra Vingativa"
+    },
+    {
+      "idx": 55,
+      "en": "Rising Sun",
+      "pt": "Sol Nascente"
+    },
+    {
+      "idx": 56,
+      "en": "Ray Strike",
+      "pt": "Golpe de Raio"
+    },
+    {
+      "idx": 57,
+      "en": "Lightning Strike",
+      "pt": "Golpe Relâmpago"
+    },
+    {
+      "idx": 58,
+      "en": "Air Cyclone",
+      "pt": "Ciclone Aéreo"
+    },
+    {
+      "idx": 59,
+      "en": "Shining Spike",
+      "pt": "Espigão Radiante"
+    },
+    {
+      "idx": 60,
+      "en": "Lightning Slash",
+      "pt": "Corte Relâmpago"
+    },
+    {
+      "idx": 61,
+      "en": "Spin Kick",
+      "pt": "Chute Giratório"
+    },
+    {
+      "idx": 62,
+      "en": "Hurricane",
+      "pt": "Furacão"
+    },
+    {
+      "idx": 63,
+      "en": "Mine Flash",
+      "pt": "Clarão de Mina"
+    },
+    {
+      "idx": 64,
+      "en": "Earth Slash",
+      "pt": "Corte Terrestre"
+    },
+    {
+      "idx": 65,
+      "en": "Head Splitter",
+      "pt": "Racha-Crânio"
+    },
+    {
+      "idx": 66,
+      "en": "Dancing Sword",
+      "pt": "Espada Dançante"
+    },
+    {
+      "idx": 67,
+      "en": "Massacre",
+      "pt": "Massacre"
+    },
+    {
+      "idx": 68,
+      "en": "Sky Rend",
+      "pt": "Rasga-Céu"
+    },
+    {
+      "idx": 69,
+      "en": "Void Flash",
+      "pt": "Clarão do Vazio"
+    },
+    {
+      "idx": 70,
+      "en": "Flying Sword",
+      "pt": "Espada Voadora"
+    },
+    {
+      "idx": 71,
+      "en": "Massacre",
+      "pt": "Massacre"
+    },
+    {
+      "idx": 72,
+      "en": "Ground Combo 1",
+      "pt": "Combo Terrestre 1"
+    },
+    {
+      "idx": 73,
+      "en": "Ground Combo 2",
+      "pt": "Combo Terrestre 2"
+    },
+    {
+      "idx": 74,
+      "en": "Ground Combo 3",
+      "pt": "Combo Terrestre 3"
+    },
+    {
+      "idx": 75,
+      "en": "Ground Combo 4",
+      "pt": "Combo Terrestre 4"
+    },
+    {
+      "idx": 76,
+      "en": "Ground Combo 5",
+      "pt": "Combo Terrestre 5"
+    },
+    {
+      "idx": 77,
+      "en": "Ground Combo 6",
+      "pt": "Combo Terrestre 6"
+    },
+    {
+      "idx": 78,
+      "en": "Ground Combo 7",
+      "pt": "Combo Terrestre 7"
+    },
+    {
+      "idx": 79,
+      "en": "Ground Combo 8",
+      "pt": "Combo Terrestre 8"
+    },
+    {
+      "idx": 80,
+      "en": "Ground Combo 9",
+      "pt": "Combo Terrestre 9"
+    },
+    {
+      "idx": 81,
+      "en": "Lightning Slash",
+      "pt": "Corte Relâmpago"
+    },
+    {
+      "idx": 82,
+      "en": "Spin Kick",
+      "pt": "Chute Giratório"
+    },
+    {
+      "idx": 83,
+      "en": "Hurricane",
+      "pt": "Furacão"
+    },
+    {
+      "idx": 84,
+      "en": "Mine Flash",
+      "pt": "Clarão de Mina"
+    },
+    {
+      "idx": 85,
+      "en": "Earth Slash",
+      "pt": "Corte Terrestre"
+    },
+    {
+      "idx": 86,
+      "en": "Head Splitter",
+      "pt": "Racha-Crânio"
+    },
+    {
+      "idx": 87,
+      "en": "Dancing Sword",
+      "pt": "Espada Dançante"
+    },
+    {
+      "idx": 88,
+      "en": "Flying Sword",
+      "pt": "Espada Voadora"
+    },
+    {
+      "idx": 90,
+      "en": "Snap Shot",
+      "pt": "Tiro Rápido"
+    },
+    {
+      "idx": 91,
+      "en": "Swing Shot",
+      "pt": "Tiro Giratório"
+    },
+    {
+      "idx": 92,
+      "en": "Wind Shot",
+      "pt": "Tiro de Vento"
+    },
+    {
+      "idx": 93,
+      "en": "Jolt Hit",
+      "pt": "Impacto Brusco"
+    },
+    {
+      "idx": 94,
+      "en": "Tornado Hit",
+      "pt": "Golpe Tornado"
+    },
+    {
+      "idx": 95,
+      "en": "Soaring Hit",
+      "pt": "Golpe Ascendente"
+    },
+    {
+      "idx": 96,
+      "en": "Twin Flurry",
+      "pt": "Rajada Dupla"
+    },
+    {
+      "idx": 97,
+      "en": "Desert Storm",
+      "pt": "Tempestade do Deserto"
+    },
+    {
+      "idx": 98,
+      "en": "Gale Shot",
+      "pt": "Tiro de Vendaval"
+    },
+    {
+      "idx": 99,
+      "en": "Smashing Blow",
+      "pt": "Golpe Demolidor"
+    },
+    {
+      "idx": 100,
+      "en": "Air Burst",
+      "pt": "Explosão Aérea"
+    },
+    {
+      "idx": 101,
+      "en": "Desert Storm",
+      "pt": "Tempestade do Deserto"
+    },
+    {
+      "idx": 102,
+      "en": "Ground Combo 1",
+      "pt": "Combo Terrestre 1"
+    },
+    {
+      "idx": 103,
+      "en": "Ground Combo 2",
+      "pt": "Combo Terrestre 2"
+    },
+    {
+      "idx": 104,
+      "en": "Ground Combo 3",
+      "pt": "Combo Terrestre 3"
+    },
+    {
+      "idx": 105,
+      "en": "Ground Combo 4",
+      "pt": "Combo Terrestre 4"
+    },
+    {
+      "idx": 106,
+      "en": "Ground Combo 5",
+      "pt": "Combo Terrestre 5"
+    },
+    {
+      "idx": 107,
+      "en": "Ground Combo 6",
+      "pt": "Combo Terrestre 6"
+    },
+    {
+      "idx": 108,
+      "en": "Ground Combo 7",
+      "pt": "Combo Terrestre 7"
+    },
+    {
+      "idx": 109,
+      "en": "Ground Combo 8",
+      "pt": "Combo Terrestre 8"
+    },
+    {
+      "idx": 110,
+      "en": "Ground Combo 9",
+      "pt": "Combo Terrestre 9"
+    },
+    {
+      "idx": 120,
+      "en": "Double Slash",
+      "pt": "Corte Duplo"
+    },
+    {
+      "idx": 121,
+      "en": "Bloody Edge",
+      "pt": "Lâmina Sangrenta"
+    },
+    {
+      "idx": 122,
+      "en": "Frenzied Slash",
+      "pt": "Corte Frenético"
+    },
+    {
+      "idx": 123,
+      "en": "Wild Claw",
+      "pt": "Garra Selvagem"
+    },
+    {
+      "idx": 124,
+      "en": "Death Strike",
+      "pt": "Golpe Mortal"
+    },
+    {
+      "idx": 125,
+      "en": "White Fang",
+      "pt": "Presa Branca"
+    },
+    {
+      "idx": 126,
+      "en": "Sonic Fang",
+      "pt": "Presa Sônica"
+    },
+    {
+      "idx": 127,
+      "en": "Overdrive",
+      "pt": "Sobrecarga"
+    },
+    {
+      "idx": 128,
+      "en": "Storm Edge",
+      "pt": "Lâmina Tempestuosa"
+    },
+    {
+      "idx": 129,
+      "en": "Claw Strike",
+      "pt": "Golpe de Garra"
+    },
+    {
+      "idx": 130,
+      "en": "Phantom Gale",
+      "pt": "Vendaval Fantasma"
+    },
+    {
+      "idx": 131,
+      "en": "Overdrive",
+      "pt": "Sobrecarga"
+    },
+    {
+      "idx": 132,
+      "en": "Ground Combo 1",
+      "pt": "Combo Terrestre 1"
+    },
+    {
+      "idx": 133,
+      "en": "Ground Combo 2",
+      "pt": "Combo Terrestre 2"
+    },
+    {
+      "idx": 134,
+      "en": "Ground Combo 3",
+      "pt": "Combo Terrestre 3"
+    },
+    {
+      "idx": 135,
+      "en": "Ground Combo 4",
+      "pt": "Combo Terrestre 4"
+    },
+    {
+      "idx": 136,
+      "en": "Ground Combo 5",
+      "pt": "Combo Terrestre 5"
+    },
+    {
+      "idx": 137,
+      "en": "Ground Combo 6",
+      "pt": "Combo Terrestre 6"
+    },
+    {
+      "idx": 138,
+      "en": "Ground Combo 7",
+      "pt": "Combo Terrestre 7"
+    },
+    {
+      "idx": 139,
+      "en": "Ground Combo 8",
+      "pt": "Combo Terrestre 8"
+    },
+    {
+      "idx": 140,
+      "en": "Ground Combo 9",
+      "pt": "Combo Terrestre 9"
+    },
+    {
+      "idx": 141,
+      "en": "Double Slash",
+      "pt": "Corte Duplo"
+    },
+    {
+      "idx": 142,
+      "en": "Bloody Edge",
+      "pt": "Lâmina Sangrenta"
+    },
+    {
+      "idx": 143,
+      "en": "Frenzied Slash",
+      "pt": "Corte Frenético"
+    },
+    {
+      "idx": 144,
+      "en": "Wild Claw",
+      "pt": "Garra Selvagem"
+    },
+    {
+      "idx": 145,
+      "en": "Death Strike",
+      "pt": "Golpe Mortal"
+    },
+    {
+      "idx": 146,
+      "en": "White Fang",
+      "pt": "Presa Branca"
+    },
+    {
+      "idx": 147,
+      "en": "Sonic Fang",
+      "pt": "Presa Sônica"
+    },
+    {
+      "idx": 148,
+      "en": "Phantom Gale",
+      "pt": "Vendaval Fantasma"
+    },
+    {
+      "idx": 149,
+      "en": "Overdrive",
+      "pt": "Sobrecarga"
+    },
+    {
+      "idx": 150,
+      "en": "Solo in G",
+      "pt": "Solo em Sol"
+    },
+    {
+      "idx": 151,
+      "en": "Duet in G",
+      "pt": "Dueto em Sol"
+    },
+    {
+      "idx": 152,
+      "en": "Unison in G",
+      "pt": "Uníssono em Sol"
+    },
+    {
+      "idx": 153,
+      "en": "Sonata in D",
+      "pt": "Sonata em Ré"
+    },
+    {
+      "idx": 154,
+      "en": "Attacca in D",
+      "pt": "Attacca em Ré"
+    },
+    {
+      "idx": 155,
+      "en": "Rondo in D",
+      "pt": "Rondó em Ré"
+    },
+    {
+      "idx": 156,
+      "en": "Concerto in C",
+      "pt": "Concerto em Dó"
+    },
+    {
+      "idx": 157,
+      "en": "Requiem in B",
+      "pt": "Réquiem em Si"
+    },
+    {
+      "idx": 158,
+      "en": "Ensemble in G",
+      "pt": "Conjunto em Sol"
+    },
+    {
+      "idx": 159,
+      "en": "Cadenza in D",
+      "pt": "Cadência em Ré"
+    },
+    {
+      "idx": 160,
+      "en": "Symphony in C",
+      "pt": "Sinfonia em Dó"
+    },
+    {
+      "idx": 161,
+      "en": "Requiem in B",
+      "pt": "Réquiem em Si"
+    },
+    {
+      "idx": 162,
+      "en": "Ground Combo 1",
+      "pt": "Combo Terrestre 1"
+    },
+    {
+      "idx": 163,
+      "en": "Ground Combo 2",
+      "pt": "Combo Terrestre 2"
+    },
+    {
+      "idx": 164,
+      "en": "Ground Combo 3",
+      "pt": "Combo Terrestre 3"
+    },
+    {
+      "idx": 165,
+      "en": "Ground Combo 4",
+      "pt": "Combo Terrestre 4"
+    },
+    {
+      "idx": 166,
+      "en": "Ground Combo 5",
+      "pt": "Combo Terrestre 5"
+    },
+    {
+      "idx": 167,
+      "en": "Ground Combo 6",
+      "pt": "Combo Terrestre 6"
+    },
+    {
+      "idx": 168,
+      "en": "Ground Combo 7",
+      "pt": "Combo Terrestre 7"
+    },
+    {
+      "idx": 169,
+      "en": "Ground Combo 8",
+      "pt": "Combo Terrestre 8"
+    },
+    {
+      "idx": 170,
+      "en": "Ground Combo 9",
+      "pt": "Combo Terrestre 9"
+    },
+    {
+      "idx": 180,
+      "en": "Shade Fist",
+      "pt": "Punho Sombrio"
+    },
+    {
+      "idx": 181,
+      "en": "Flying Multikick",
+      "pt": "Multichute Aéreo"
+    },
+    {
+      "idx": 182,
+      "en": "Shadow Kick",
+      "pt": "Chute Sombrio"
+    },
+    {
+      "idx": 183,
+      "en": "Lightning Shot",
+      "pt": "Tiro Relâmpago"
+    },
+    {
+      "idx": 184,
+      "en": "Spiral Kick",
+      "pt": "Chute Espiral"
+    },
+    {
+      "idx": 185,
+      "en": "Sun Shot",
+      "pt": "Disparo Solar"
+    },
+    {
+      "idx": 186,
+      "en": "Tempest Dance",
+      "pt": "Dança da Tempestade"
+    },
+    {
+      "idx": 187,
+      "en": "Here Goes, Kitty",
+      "pt": "Lá Vai, Gatinho"
+    },
+    {
+      "idx": 188,
+      "en": "Tornado",
+      "pt": "Tornado"
+    },
+    {
+      "idx": 189,
+      "en": "Empyrean Fist",
+      "pt": "Punho Empíreo"
+    },
+    {
+      "idx": 190,
+      "en": "Victory Dance",
+      "pt": "Dança da Vitória"
+    },
+    {
+      "idx": 191,
+      "en": "Here Goes, Kitty",
+      "pt": "Lá Vai, Gatinho"
+    },
+    {
+      "idx": 192,
+      "en": "Ground Combo 1",
+      "pt": "Combo Terrestre 1"
+    },
+    {
+      "idx": 193,
+      "en": "Ground Combo 2",
+      "pt": "Combo Terrestre 2"
+    },
+    {
+      "idx": 194,
+      "en": "Ground Combo 3",
+      "pt": "Combo Terrestre 3"
+    },
+    {
+      "idx": 195,
+      "en": "Ground Combo 4",
+      "pt": "Combo Terrestre 4"
+    },
+    {
+      "idx": 196,
+      "en": "Ground Combo 5",
+      "pt": "Combo Terrestre 5"
+    },
+    {
+      "idx": 197,
+      "en": "Ground Combo 6",
+      "pt": "Combo Terrestre 6"
+    },
+    {
+      "idx": 198,
+      "en": "Ground Combo 7",
+      "pt": "Combo Terrestre 7"
+    },
+    {
+      "idx": 199,
+      "en": "Ground Combo 8",
+      "pt": "Combo Terrestre 8"
+    },
+    {
+      "idx": 200,
+      "en": "Ground Combo 9",
+      "pt": "Combo Terrestre 9"
+    },
+    {
+      "idx": 210,
+      "en": "Kyrie/Flurry 1",
+      "pt": "Kyrie/Rápido 1"
+    },
+    {
+      "idx": 211,
+      "en": "Kyrie/Flurry 2",
+      "pt": "Kyrie/Rápido 2"
+    },
+    {
+      "idx": 212,
+      "en": "Kyrie/Flurry 3",
+      "pt": "Kyrie/Rápido 3"
+    },
+    {
+      "idx": 213,
+      "en": "Kyrie/Blow 1",
+      "pt": "Kyrie/Pesado 1"
+    },
+    {
+      "idx": 214,
+      "en": "Kyrie/Blow 2",
+      "pt": "Kyrie/Pesado 2"
+    },
+    {
+      "idx": 215,
+      "en": "Kyrie/Blow 3",
+      "pt": "Kyrie/Pesado 3"
+    },
+    {
+      "idx": 216,
+      "en": "Kyrie/Followup",
+      "pt": "Kyrie/Sequência"
+    },
+    {
+      "idx": 217,
+      "en": "Kyrie/Special Attack",
+      "pt": "Kyrie/Ataque Especial"
+    },
+    {
+      "idx": 218,
+      "en": "Kyrie/Air Flurry 1",
+      "pt": "Kyrie/Rápido Aéreo 1"
+    },
+    {
+      "idx": 219,
+      "en": "Kyrie/Air Blow 1",
+      "pt": "Kyrie/Pesado Aéreo 1"
+    },
+    {
+      "idx": 220,
+      "en": "Kyrie/Air Followup",
+      "pt": "Kyrie/Seq. Aérea"
+    },
+    {
+      "idx": 221,
+      "en": "Kyrie/Special Attack",
+      "pt": "Kyrie/Ataque Especial"
+    },
+    {
+      "idx": 240,
+      "en": "Kyrie/Flurry 1",
+      "pt": "Kyrie/Rápido 1"
+    },
+    {
+      "idx": 241,
+      "en": "Kyrie/Flurry 2",
+      "pt": "Kyrie/Rápido 2"
+    },
+    {
+      "idx": 242,
+      "en": "Kyrie/Flurry 3",
+      "pt": "Kyrie/Rápido 3"
+    },
+    {
+      "idx": 243,
+      "en": "Kyrie/Blow 1",
+      "pt": "Kyrie/Pesado 1"
+    },
+    {
+      "idx": 244,
+      "en": "Kyrie/Blow 2",
+      "pt": "Kyrie/Pesado 2"
+    },
+    {
+      "idx": 245,
+      "en": "Kyrie/Blow 3",
+      "pt": "Kyrie/Pesado 3"
+    },
+    {
+      "idx": 246,
+      "en": "Kyrie/Followup",
+      "pt": "Kyrie/Sequência"
+    },
+    {
+      "idx": 247,
+      "en": "Kyrie/Special Attack",
+      "pt": "Kyrie/Ataque Especial"
+    },
+    {
+      "idx": 248,
+      "en": "Kyrie/Air Flurry 1",
+      "pt": "Kyrie/Rápido Aéreo 1"
+    },
+    {
+      "idx": 249,
+      "en": "Kyrie/Air Blow 1",
+      "pt": "Kyrie/Pesado Aéreo 1"
+    },
+    {
+      "idx": 250,
+      "en": "Kyrie/Air Followup",
+      "pt": "Kyrie/Seq. Aérea"
+    },
+    {
+      "idx": 251,
+      "en": "Kyrie/Special Attack",
+      "pt": "Kyrie/Ataque Especial"
+    },
+    {
+      "idx": 270,
+      "en": "Morte/Flurry 1",
+      "pt": "Morte/Rápido 1"
+    },
+    {
+      "idx": 271,
+      "en": "Morte/Flurry 2",
+      "pt": "Morte/Rápido 2"
+    },
+    {
+      "idx": 272,
+      "en": "Morte/Flurry 3",
+      "pt": "Morte/Rápido 3"
+    },
+    {
+      "idx": 273,
+      "en": "Morte/Blow 1",
+      "pt": "Morte/Pesado 1"
+    },
+    {
+      "idx": 274,
+      "en": "Morte/Blow 2",
+      "pt": "Morte/Pesado 2"
+    },
+    {
+      "idx": 275,
+      "en": "Morte/Blow 3",
+      "pt": "Morte/Pesado 3"
+    },
+    {
+      "idx": 276,
+      "en": "Morte/Followup",
+      "pt": "Morte/Sequência"
+    },
+    {
+      "idx": 277,
+      "en": "Morte/Special Attack",
+      "pt": "Morte/Ataque Especial"
+    },
+    {
+      "idx": 278,
+      "en": "Morte/Air Flurry 1",
+      "pt": "Morte/Rápido Aéreo 1"
+    },
+    {
+      "idx": 279,
+      "en": "Morte/Air Blow 1",
+      "pt": "Morte/Pesado Aéreo 1"
+    },
+    {
+      "idx": 280,
+      "en": "Morte/Air Followup",
+      "pt": "Morte/Seq. Aérea"
+    },
+    {
+      "idx": 281,
+      "en": "Morte/Special Attack",
+      "pt": "Morte/Ataque Especial"
+    },
+    {
+      "idx": 300,
+      "en": "Agan/Flurry 1",
+      "pt": "Agan/Rápido 1"
+    },
+    {
+      "idx": 301,
+      "en": "Agan/Flurry 2",
+      "pt": "Agan/Rápido 2"
+    },
+    {
+      "idx": 302,
+      "en": "Agan/Flurry 3",
+      "pt": "Agan/Rápido 3"
+    },
+    {
+      "idx": 303,
+      "en": "Agan/Blow 1",
+      "pt": "Agan/Pesado 1"
+    },
+    {
+      "idx": 304,
+      "en": "Agan/Blow 2",
+      "pt": "Agan/Pesado 2"
+    },
+    {
+      "idx": 305,
+      "en": "Agan/Blow 3",
+      "pt": "Agan/Pesado 3"
+    },
+    {
+      "idx": 306,
+      "en": "Agan/Followup",
+      "pt": "Agan/Sequência"
+    },
+    {
+      "idx": 307,
+      "en": "Agan/Special Attack",
+      "pt": "Agan/Ataque Especial"
+    },
+    {
+      "idx": 308,
+      "en": "Agan/Air Flurry 1",
+      "pt": "Agan/Rápido Aéreo 1"
+    },
+    {
+      "idx": 309,
+      "en": "Agan/Air Blow 1",
+      "pt": "Agan/Pesado Aéreo 1"
+    },
+    {
+      "idx": 310,
+      "en": "Agan/Air Followup",
+      "pt": "Agan/Seq. Aérea"
+    },
+    {
+      "idx": 311,
+      "en": "Agan/Special Attack",
+      "pt": "Agan/Ataque Especial"
+    },
+    {
+      "idx": 330,
+      "en": "Naja/Flurry 1",
+      "pt": "Naja/Rápido 1"
+    },
+    {
+      "idx": 331,
+      "en": "Naja/Flurry 2",
+      "pt": "Naja/Rápido 2"
+    },
+    {
+      "idx": 332,
+      "en": "Naja/Flurry 3",
+      "pt": "Naja/Rápido 3"
+    },
+    {
+      "idx": 333,
+      "en": "Naja/Blow 1",
+      "pt": "Naja/Pesado 1"
+    },
+    {
+      "idx": 334,
+      "en": "Naja/Blow 2",
+      "pt": "Naja/Pesado 2"
+    },
+    {
+      "idx": 335,
+      "en": "Naja/Blow 3",
+      "pt": "Naja/Pesado 3"
+    },
+    {
+      "idx": 336,
+      "en": "Naja/Followup",
+      "pt": "Naja/Sequência"
+    },
+    {
+      "idx": 337,
+      "en": "Naja/Special Attack",
+      "pt": "Naja/Ataque Especial"
+    },
+    {
+      "idx": 338,
+      "en": "Naja/Air Flurry 1",
+      "pt": "Naja/Rápido Aéreo 1"
+    },
+    {
+      "idx": 339,
+      "en": "Naja/Air Blow 1",
+      "pt": "Naja/Pesado Aéreo 1"
+    },
+    {
+      "idx": 340,
+      "en": "Naja/Air Followup",
+      "pt": "Naja/Seq. Aérea"
+    },
+    {
+      "idx": 341,
+      "en": "Naja/Special Attack",
+      "pt": "Naja/Ataque Especial"
+    },
+    {
+      "idx": 360,
+      "en": "Rhi'a/Flurry 1",
+      "pt": "Rhi'a/Rápido 1"
+    },
+    {
+      "idx": 361,
+      "en": "Rhi'a/Flurry 2",
+      "pt": "Rhi'a/Rápido 2"
+    },
+    {
+      "idx": 362,
+      "en": "Rhi'a/Flurry 3",
+      "pt": "Rhi'a/Rápido 3"
+    },
+    {
+      "idx": 363,
+      "en": "Rhi'a/Blow 1",
+      "pt": "Rhi'a/Pesado 1"
+    },
+    {
+      "idx": 364,
+      "en": "Rhi'a/Blow 2",
+      "pt": "Rhi'a/Pesado 2"
+    },
+    {
+      "idx": 365,
+      "en": "Rhi'a/Blow 3",
+      "pt": "Rhi'a/Pesado 3"
+    },
+    {
+      "idx": 366,
+      "en": "Rhi'a/Followup",
+      "pt": "Rhi'a/Sequência"
+    },
+    {
+      "idx": 367,
+      "en": "Rhi'a/Special Attack",
+      "pt": "Rhi'a/Ataque Especial"
+    },
+    {
+      "idx": 368,
+      "en": "Rhi'a/Air Flurry 1",
+      "pt": "Rhi'a/Rápido Aéreo 1"
+    },
+    {
+      "idx": 369,
+      "en": "Rhi'a/Air Blow 1",
+      "pt": "Rhi'a/Pesado Aéreo 1"
+    },
+    {
+      "idx": 370,
+      "en": "Rhi'a/Air Followup",
+      "pt": "Rhi'a/Seq. Aérea"
+    },
+    {
+      "idx": 371,
+      "en": "Rhi'a/Special Attack",
+      "pt": "Rhi'a/Ataque Especial"
+    },
+    {
+      "idx": 390,
+      "en": "Taupy/Flurry 1",
+      "pt": "Taupy/Rápido 1"
+    },
+    {
+      "idx": 391,
+      "en": "Taupy/Flurry 2",
+      "pt": "Taupy/Rápido 2"
+    },
+    {
+      "idx": 392,
+      "en": "Taupy/Flurry 3",
+      "pt": "Taupy/Rápido 3"
+    },
+    {
+      "idx": 393,
+      "en": "Taupy/Blow 1",
+      "pt": "Taupy/Pesado 1"
+    },
+    {
+      "idx": 394,
+      "en": "Taupy/Blow 2",
+      "pt": "Taupy/Pesado 2"
+    },
+    {
+      "idx": 395,
+      "en": "Taupy/Blow 3",
+      "pt": "Taupy/Pesado 3"
+    },
+    {
+      "idx": 396,
+      "en": "Taupy/Followup",
+      "pt": "Taupy/Sequência"
+    },
+    {
+      "idx": 397,
+      "en": "Taupy/Special Attack",
+      "pt": "Taupy/Ataque Especial"
+    },
+    {
+      "idx": 398,
+      "en": "Taupy/Air Flurry 1",
+      "pt": "Taupy/Rápido Aéreo 1"
+    },
+    {
+      "idx": 399,
+      "en": "Taupy/Air Blow 1",
+      "pt": "Taupy/Pesado Aéreo 1"
+    },
+    {
+      "idx": 400,
+      "en": "Taupy/Air Followup",
+      "pt": "Taupy/Seq. Aérea"
+    },
+    {
+      "idx": 401,
+      "en": "Taupy/Special Attack",
+      "pt": "Taupy/Ataque Especial"
+    }
+  ],
+  "skills_04_12": [
+    {
+      "id": 0,
+      "name": {
+        "idx": 0,
+        "en": "Medicinal Soup",
+        "pt": "Sopa Medicinal"
+      },
+      "desc": null
+    },
+    {
+      "id": 1,
+      "name": {
+        "idx": 1,
+        "en": "Herb Tea",
+        "pt": "Chá de Ervas"
+      },
+      "desc": null
+    },
+    {
+      "id": 2,
+      "name": {
+        "idx": 2,
+        "en": "Banquet",
+        "pt": "Banquete"
+      },
+      "desc": null
+    },
+    {
+      "id": 3,
+      "name": {
+        "idx": 3,
+        "en": "Sanctity of Life",
+        "pt": "Santidade da Vida"
+      },
+      "desc": null
+    },
+    {
+      "id": 4,
+      "name": {
+        "idx": 4,
+        "en": "Breath of Life",
+        "pt": "Sopro da Vida"
+      },
+      "desc": null
+    },
+    {
+      "id": 5,
+      "name": {
+        "idx": 5,
+        "en": "Tears of Life",
+        "pt": "Lágrimas da Vida"
+      },
+      "desc": null
+    },
+    {
+      "id": 6,
+      "name": {
+        "idx": 6,
+        "en": "Cleansing Song",
+        "pt": "Canto Purificador"
+      },
+      "desc": null
+    },
+    {
+      "id": 7,
+      "name": {
+        "idx": 7,
+        "en": "Heartening Cry",
+        "pt": "Brado Encorajador"
+      },
+      "desc": null
+    },
+    {
+      "id": 8,
+      "name": {
+        "idx": 8,
+        "en": "Second Wind",
+        "pt": "Novo Fôlego"
+      },
+      "desc": null
+    },
+    {
+      "id": 9,
+      "name": {
+        "idx": 9,
+        "en": "Gift of Life",
+        "pt": "Dom da Vida"
+      },
+      "desc": null
+    },
+    {
+      "id": 10,
+      "name": {
+        "idx": 10,
+        "en": "Heal I",
+        "pt": "Cura I"
+      },
+      "desc": null
+    },
+    {
+      "id": 11,
+      "name": {
+        "idx": 11,
+        "en": "Heal II",
+        "pt": "Cura II"
+      },
+      "desc": null
+    },
+    {
+      "id": 12,
+      "name": {
+        "idx": 12,
+        "en": "Heal III",
+        "pt": "Cura III"
+      },
+      "desc": null
+    },
+    {
+      "id": 13,
+      "name": {
+        "idx": 13,
+        "en": "Cure I",
+        "pt": "Purificar I"
+      },
+      "desc": null
+    },
+    {
+      "id": 14,
+      "name": {
+        "idx": 14,
+        "en": "Cure II",
+        "pt": "Purificar II"
+      },
+      "desc": null
+    },
+    {
+      "id": 15,
+      "name": {
+        "idx": 15,
+        "en": "Cure III",
+        "pt": "Purificar III"
+      },
+      "desc": null
+    },
+    {
+      "id": 16,
+      "name": {
+        "idx": 16,
+        "en": "Hot Sauce",
+        "pt": "Molho Picante"
+      },
+      "desc": null
+    },
+    {
+      "id": 17,
+      "name": {
+        "idx": 17,
+        "en": "Army of Me",
+        "pt": "Exército de Um Só"
+      },
+      "desc": null
+    },
+    {
+      "id": 18,
+      "name": {
+        "idx": 18,
+        "en": "All Ahead",
+        "pt": "Avante, Todos"
+      },
+      "desc": null
+    },
+    {
+      "id": 19,
+      "name": {
+        "idx": 19,
+        "en": "Fleeting Wind",
+        "pt": "Vento Fugaz"
+      },
+      "desc": null
+    },
+    {
+      "id": 20,
+      "name": {
+        "idx": 20,
+        "en": "War Cry",
+        "pt": "Grito de Guerra"
+      },
+      "desc": null
+    },
+    {
+      "id": 21,
+      "name": {
+        "idx": 21,
+        "en": "True Faith",
+        "pt": "Fé Verdadeira"
+      },
+      "desc": null
+    },
+    {
+      "id": 22,
+      "name": {
+        "idx": 22,
+        "en": "Pride's Fang",
+        "pt": "Presa do Orgulho"
+      },
+      "desc": null
+    },
+    {
+      "id": 23,
+      "name": {
+        "idx": 23,
+        "en": "Trump Card",
+        "pt": "Trunfo"
+      },
+      "desc": null
+    },
+    {
+      "id": 24,
+      "name": {
+        "idx": 24,
+        "en": "Alluring Voice",
+        "pt": "Voz Sedutora"
+      },
+      "desc": null
+    },
+    {
+      "id": 25,
+      "name": {
+        "idx": 25,
+        "en": "Total Boost",
+        "pt": "Reforço Total"
+      },
+      "desc": {
+        "idx": 200,
+        "en": "Heal a little HP and cure minor debuffs.",
+        "pt": "Cura um pouco de HP e penalidades leves."
+      }
+    },
+    {
+      "id": 26,
+      "name": {
+        "idx": 26,
+        "en": "Attack Boost",
+        "pt": "Reforço de Ataque"
+      },
+      "desc": {
+        "idx": 201,
+        "en": "Heal a little HP and cure venom.",
+        "pt": "Cura um pouco de HP e remove veneno."
+      }
+    },
+    {
+      "id": 27,
+      "name": {
+        "idx": 27,
+        "en": "Defense Boost",
+        "pt": "Reforço de Defesa"
+      },
+      "desc": {
+        "idx": 202,
+        "en": "Heal a lot of HP and cure all debuffs.",
+        "pt": "Cura muito HP e todas as penalidades."
+      }
+    },
+    {
+      "id": 28,
+      "name": {
+        "idx": 28,
+        "en": "Speed Boost",
+        "pt": "Reforço de Velocidade"
+      },
+      "desc": {
+        "idx": 203,
+        "en": "Heal a little HP.",
+        "pt": "Cura um pouco de HP."
+      }
+    },
+    {
+      "id": 29,
+      "name": {
+        "idx": 29,
+        "en": "Healing Boost",
+        "pt": "Reforço de Cura"
+      },
+      "desc": {
+        "idx": 204,
+        "en": "Heal a little HP.",
+        "pt": "Cura um pouco de HP."
+      }
+    },
+    {
+      "id": 30,
+      "name": {
+        "idx": 30,
+        "en": "Porta Clausa",
+        "pt": "Porta Clausa"
+      },
+      "desc": {
+        "idx": 205,
+        "en": "Heal a little HP.",
+        "pt": "Cura um pouco de HP."
+      }
+    },
+    {
+      "id": 31,
+      "name": {
+        "idx": 31,
+        "en": "Scutum",
+        "pt": "Scutum"
+      },
+      "desc": {
+        "idx": 206,
+        "en": "Heal HP and cure all debuffs.",
+        "pt": "Cura HP e todas as penalidades."
+      }
+    },
+    {
+      "id": 32,
+      "name": {
+        "idx": 32,
+        "en": "Crystal Voice",
+        "pt": "Voz Cristalina"
+      },
+      "desc": {
+        "idx": 207,
+        "en": "Revive and heal a little HP.",
+        "pt": "Revive e cura um pouco de HP."
+      }
+    },
+    {
+      "id": 33,
+      "name": {
+        "idx": 33,
+        "en": "Silent Song",
+        "pt": "Canção Silenciosa"
+      },
+      "desc": {
+        "idx": 208,
+        "en": "Revive and heal a little HP.",
+        "pt": "Revive e cura um pouco de HP."
+      }
+    },
+    {
+      "id": 34,
+      "name": {
+        "idx": 34,
+        "en": "Wall of Stone",
+        "pt": "Muralha de Pedra"
+      },
+      "desc": {
+        "idx": 209,
+        "en": "Revive, heal HP, and cure all debuffs.",
+        "pt": "Revive, cura HP e todas as penalidades."
+      }
+    },
+    {
+      "id": 35,
+      "name": {
+        "idx": 35,
+        "en": "Flame Ward",
+        "pt": "Proteção de Chama"
+      },
+      "desc": {
+        "idx": 210,
+        "en": "Heal a little HP.",
+        "pt": "Cura um pouco de HP."
+      }
+    },
+    {
+      "id": 36,
+      "name": {
+        "idx": 36,
+        "en": "Sea Ward",
+        "pt": "Proteção Marinha"
+      },
+      "desc": {
+        "idx": 211,
+        "en": "Heal HP.",
+        "pt": "Cura HP."
+      }
+    },
+    {
+      "id": 37,
+      "name": {
+        "idx": 37,
+        "en": "Earth Ward",
+        "pt": "Proteção Terrestre"
+      },
+      "desc": {
+        "idx": 212,
+        "en": "Heal a lot of HP.",
+        "pt": "Cura muito HP."
+      }
+    },
+    {
+      "id": 38,
+      "name": {
+        "idx": 38,
+        "en": "Air Ward",
+        "pt": "Proteção Aérea"
+      },
+      "desc": {
+        "idx": 213,
+        "en": "Heal a little HP and cure all debuffs.",
+        "pt": "Cura um pouco de HP e todas as penalidades."
+      }
+    },
+    {
+      "id": 39,
+      "name": {
+        "idx": 39,
+        "en": "Blade Ward",
+        "pt": "Proteção de Lâmina"
+      },
+      "desc": {
+        "idx": 214,
+        "en": "Heal HP and cure all debuffs.",
+        "pt": "Cura HP e todas as penalidades."
+      }
+    },
+    {
+      "id": 40,
+      "name": {
+        "idx": 40,
+        "en": "Spell Ward",
+        "pt": "Proteção Mágica"
+      },
+      "desc": {
+        "idx": 215,
+        "en": "Heal a lot of HP and cure all debuffs.",
+        "pt": "Cura muito HP e todas as penalidades."
+      }
+    },
+    {
+      "id": 41,
+      "name": {
+        "idx": 41,
+        "en": "Divine Ward",
+        "pt": "Proteção Divina"
+      },
+      "desc": {
+        "idx": 216,
+        "en": "Temporarily regen HP.",
+        "pt": "Regenera HP temporariamente."
+      }
+    },
+    {
+      "id": 42,
+      "name": {
+        "idx": 42,
+        "en": "Fighting Spirit",
+        "pt": "Espírito de Luta"
+      },
+      "desc": {
+        "idx": 217,
+        "en": "Temporarily increase user's ATK.",
+        "pt": "Aumenta o ATK do usuário temporariamente."
+      }
+    },
+    {
+      "id": 43,
+      "name": {
+        "idx": 43,
+        "en": "Revelation",
+        "pt": "Revelação"
+      },
+      "desc": {
+        "idx": 218,
+        "en": "Temporarily increase user's AGI.",
+        "pt": "Aumenta a AGI do usuário temporariamente."
+      }
+    },
+    {
+      "id": 44,
+      "name": {
+        "idx": 44,
+        "en": "Desperate Cry",
+        "pt": "Brado Desesperado"
+      },
+      "desc": {
+        "idx": 219,
+        "en": "Temporarily increase AGI.",
+        "pt": "Aumenta a AGI temporariamente."
+      }
+    },
+    {
+      "id": 45,
+      "name": {
+        "idx": 45,
+        "en": "Morale Boost",
+        "pt": "Estímulo Moral"
+      },
+      "desc": {
+        "idx": 220,
+        "en": "Temporarily increase ATK.",
+        "pt": "Aumenta o ATK temporariamente."
+      }
+    },
+    {
+      "id": 46,
+      "name": {
+        "idx": 46,
+        "en": "Battle Boost I",
+        "pt": "Reforço Bélico I"
+      },
+      "desc": {
+        "idx": 221,
+        "en": "Temporarily increase DEF.",
+        "pt": "Aumenta a DEF temporariamente."
+      }
+    },
+    {
+      "id": 47,
+      "name": {
+        "idx": 47,
+        "en": "Battle Boost II",
+        "pt": "Reforço Bélico II"
+      },
+      "desc": {
+        "idx": 222,
+        "en": "Temporarily increase ATK.",
+        "pt": "Aumenta o ATK temporariamente."
+      }
+    },
+    {
+      "id": 48,
+      "name": {
+        "idx": 48,
+        "en": "Fall Back",
+        "pt": "Recuar"
+      },
+      "desc": {
+        "idx": 223,
+        "en": "Temporarily increase all stats.",
+        "pt": "Aumenta todos os atributos temporariamente."
+      }
+    },
+    {
+      "id": 49,
+      "name": {
+        "idx": 49,
+        "en": "Mimicry",
+        "pt": "Mimetismo"
+      },
+      "desc": {
+        "idx": 224,
+        "en": "Temporarily regen HP.",
+        "pt": "Regenera HP temporariamente."
+      }
+    },
+    {
+      "id": 50,
+      "name": {
+        "idx": 50,
+        "en": "Burrow",
+        "pt": "Escavar"
+      },
+      "desc": {
+        "idx": 225,
+        "en": "Temporarily increase all stats.",
+        "pt": "Aumenta todos os atributos temporariamente."
+      }
+    },
+    {
+      "id": 51,
+      "name": {
+        "idx": 51,
+        "en": "(AI Obstruct Atk)",
+        "pt": "(IA Obstruir Atq)"
+      },
+      "desc": {
+        "idx": 226,
+        "en": "Temporarily increase ATK.",
+        "pt": "Aumenta o ATK temporariamente."
+      }
+    },
+    {
+      "id": 52,
+      "name": {
+        "idx": 52,
+        "en": "(AI Obstruct Atk)",
+        "pt": "(IA Obstruir Atq)"
+      },
+      "desc": {
+        "idx": 227,
+        "en": "Temporarily increase DEF.",
+        "pt": "Aumenta a DEF temporariamente."
+      }
+    },
+    {
+      "id": 53,
+      "name": {
+        "idx": 53,
+        "en": "Morale Boost",
+        "pt": "Estímulo Moral"
+      },
+      "desc": {
+        "idx": 228,
+        "en": "Temporarily increase AGI.",
+        "pt": "Aumenta a AGI temporariamente."
+      }
+    },
+    {
+      "id": 54,
+      "name": {
+        "idx": 54,
+        "en": "Morale Boost",
+        "pt": "Estímulo Moral"
+      },
+      "desc": {
+        "idx": 229,
+        "en": "Temporarily regen HP.",
+        "pt": "Regenera HP temporariamente."
+      }
+    },
+    {
+      "id": 55,
+      "name": {
+        "idx": 55,
+        "en": "Battle Song",
+        "pt": "Canção de Batalha"
+      },
+      "desc": {
+        "idx": 230,
+        "en": "Nullify debuffs, invincible for 3 turns.",
+        "pt": "Anula penalidades e deixa invencível por 3 turnos."
+      }
+    },
+    {
+      "id": 56,
+      "name": null,
+      "desc": {
+        "idx": 231,
+        "en": "Temporarily immune to Doom.",
+        "pt": "Imune a Ruína temporariamente."
+      }
+    },
+    {
+      "id": 57,
+      "name": null,
+      "desc": {
+        "idx": 232,
+        "en": "Temporarily immune to debuffs.",
+        "pt": "Imune a penalidades temporariamente."
+      }
+    },
+    {
+      "id": 58,
+      "name": null,
+      "desc": {
+        "idx": 233,
+        "en": "Temporarily prevents elemental damage.",
+        "pt": "Evita dano elemental temporariamente."
+      }
+    },
+    {
+      "id": 59,
+      "name": null,
+      "desc": {
+        "idx": 234,
+        "en": "Temporarily prevents physical damage.",
+        "pt": "Evita dano físico temporariamente."
+      }
+    },
+    {
+      "id": 60,
+      "name": null,
+      "desc": {
+        "idx": 235,
+        "en": "Temporarily prevents fire damage.",
+        "pt": "Evita dano de Fogo temporariamente."
+      }
+    },
+    {
+      "id": 61,
+      "name": null,
+      "desc": {
+        "idx": 236,
+        "en": "Temporarily prevents water damage.",
+        "pt": "Evita dano de Água temporariamente."
+      }
+    },
+    {
+      "id": 62,
+      "name": null,
+      "desc": {
+        "idx": 237,
+        "en": "Temporarily prevents earth damage.",
+        "pt": "Evita dano de Terra temporariamente."
+      }
+    },
+    {
+      "id": 63,
+      "name": null,
+      "desc": {
+        "idx": 238,
+        "en": "Temporarily prevents air damage.",
+        "pt": "Evita dano de Ar temporariamente."
+      }
+    },
+    {
+      "id": 64,
+      "name": null,
+      "desc": {
+        "idx": 239,
+        "en": "Temporarily prevents physical damage.",
+        "pt": "Evita dano físico temporariamente."
+      }
+    },
+    {
+      "id": 65,
+      "name": null,
+      "desc": {
+        "idx": 240,
+        "en": "Temporarily immune to debuffs.",
+        "pt": "Imune a penalidades temporariamente."
+      }
+    },
+    {
+      "id": 66,
+      "name": null,
+      "desc": {
+        "idx": 241,
+        "en": "Temporarily immune to all attacks.",
+        "pt": "Imune a todos os ataques temporariamente."
+      }
+    },
+    {
+      "id": 67,
+      "name": null,
+      "desc": {
+        "idx": 242,
+        "en": "Raise morale and increase ATK.",
+        "pt": "Eleva o moral e aumenta o ATK."
+      }
+    },
+    {
+      "id": 68,
+      "name": null,
+      "desc": {
+        "idx": 243,
+        "en": "Reduce party's wait between turns.",
+        "pt": "Reduz a espera do grupo entre turnos."
+      }
+    },
+    {
+      "id": 69,
+      "name": null,
+      "desc": {
+        "idx": 244,
+        "en": "Raise morale and increase AGI.",
+        "pt": "Eleva o moral e aumenta a AGI."
+      }
+    },
+    {
+      "id": 70,
+      "name": null,
+      "desc": {
+        "idx": 245,
+        "en": "Raise morale.",
+        "pt": "Eleva o moral."
+      }
+    },
+    {
+      "id": 71,
+      "name": null,
+      "desc": {
+        "idx": 246,
+        "en": "Increase user's battle points by 1.",
+        "pt": "Aumenta os pontos de batalha do usuário em 1."
+      }
+    },
+    {
+      "id": 72,
+      "name": null,
+      "desc": {
+        "idx": 247,
+        "en": "Increase user's battle points by 2.",
+        "pt": "Aumenta os pontos de batalha do usuário em 2."
+      }
+    },
+    {
+      "id": 73,
+      "name": null,
+      "desc": {
+        "idx": 248,
+        "en": "Temporarily evade attacks.",
+        "pt": "Esquiva de ataques temporariamente."
+      }
+    },
+    {
+      "id": 74,
+      "name": null,
+      "desc": {
+        "idx": 249,
+        "en": "Vanish and evade attacks.",
+        "pt": "Desaparece e esquiva de ataques."
+      }
+    },
+    {
+      "id": 75,
+      "name": null,
+      "desc": {
+        "idx": 250,
+        "en": "Hide and evade attacks.",
+        "pt": "Esconde-se e esquiva de ataques."
+      }
+    },
+    {
+      "id": 122,
+      "name": {
+        "idx": 122,
+        "en": "Toadstool Salad",
+        "pt": "Salada de Cogumelo"
+      },
+      "desc": null
+    },
+    {
+      "id": 123,
+      "name": {
+        "idx": 123,
+        "en": "Numbing Broth",
+        "pt": "Caldo Entorpecente"
+      },
+      "desc": null
+    },
+    {
+      "id": 124,
+      "name": {
+        "idx": 124,
+        "en": "Sleeproot Saute",
+        "pt": "Refogado Sonífero"
+      },
+      "desc": null
+    },
+    {
+      "id": 125,
+      "name": {
+        "idx": 125,
+        "en": "Chef's Delight",
+        "pt": "Delícia do Chef"
+      },
+      "desc": null
+    },
+    {
+      "id": 126,
+      "name": {
+        "idx": 126,
+        "en": "Aurora",
+        "pt": "Aurora"
+      },
+      "desc": null
+    },
+    {
+      "id": 127,
+      "name": {
+        "idx": 127,
+        "en": "Flavus Ignis",
+        "pt": "Flavus Ignis"
+      },
+      "desc": null
+    },
+    {
+      "id": 128,
+      "name": {
+        "idx": 128,
+        "en": "Mors Certa",
+        "pt": "Mors Certa"
+      },
+      "desc": null
+    },
+    {
+      "id": 129,
+      "name": {
+        "idx": 129,
+        "en": "Februo",
+        "pt": "Februo"
+      },
+      "desc": null
+    },
+    {
+      "id": 130,
+      "name": {
+        "idx": 130,
+        "en": "Molotov Cocktail",
+        "pt": "Coquetel Molotov"
+      },
+      "desc": null
+    },
+    {
+      "id": 131,
+      "name": {
+        "idx": 131,
+        "en": "Shock Blast",
+        "pt": "Explosão de Choque"
+      },
+      "desc": null
+    },
+    {
+      "id": 132,
+      "name": {
+        "idx": 132,
+        "en": "Blizzard",
+        "pt": "Nevasca"
+      },
+      "desc": null
+    },
+    {
+      "id": 133,
+      "name": {
+        "idx": 133,
+        "en": "Overload",
+        "pt": "Sobrecarga"
+      },
+      "desc": null
+    },
+    {
+      "id": 134,
+      "name": {
+        "idx": 134,
+        "en": "Desert Horn",
+        "pt": "Chifre do Deserto"
+      },
+      "desc": null
+    },
+    {
+      "id": 135,
+      "name": {
+        "idx": 135,
+        "en": "Devil's Dust",
+        "pt": "Pó do Diabo"
+      },
+      "desc": null
+    },
+    {
+      "id": 136,
+      "name": {
+        "idx": 136,
+        "en": "Corpse Dust",
+        "pt": "Pó de Cadáver"
+      },
+      "desc": null
+    },
+    {
+      "id": 137,
+      "name": {
+        "idx": 137,
+        "en": "Mirage Dust",
+        "pt": "Pó de Miragem"
+      },
+      "desc": null
+    },
+    {
+      "id": 138,
+      "name": {
+        "idx": 138,
+        "en": "Outcry",
+        "pt": "Clamor"
+      },
+      "desc": null
+    },
+    {
+      "id": 139,
+      "name": {
+        "idx": 139,
+        "en": "Cry Wolf",
+        "pt": "Uivo Falso"
+      },
+      "desc": null
+    },
+    {
+      "id": 140,
+      "name": {
+        "idx": 140,
+        "en": "Cleansing Cry",
+        "pt": "Brado Purificador"
+      },
+      "desc": null
+    },
+    {
+      "id": 141,
+      "name": {
+        "idx": 141,
+        "en": "Wild Shout",
+        "pt": "Grito Selvagem"
+      },
+      "desc": null
+    },
+    {
+      "id": 142,
+      "name": {
+        "idx": 142,
+        "en": "Silky Voice",
+        "pt": "Voz Sedosa"
+      },
+      "desc": null
+    },
+    {
+      "id": 143,
+      "name": {
+        "idx": 143,
+        "en": "Dragon Voice",
+        "pt": "Voz Dracônica"
+      },
+      "desc": null
+    },
+    {
+      "id": 144,
+      "name": {
+        "idx": 144,
+        "en": "Psycho Voice",
+        "pt": "Voz Psicótica"
+      },
+      "desc": null
+    },
+    {
+      "id": 145,
+      "name": {
+        "idx": 145,
+        "en": "Song of Demise",
+        "pt": "Canção da Ruína"
+      },
+      "desc": null
+    },
+    {
+      "id": 146,
+      "name": {
+        "idx": 146,
+        "en": "Sonic Strike",
+        "pt": "Golpe Sônico"
+      },
+      "desc": null
+    },
+    {
+      "id": 147,
+      "name": {
+        "idx": 147,
+        "en": "Icy Strike",
+        "pt": "Golpe Gélido"
+      },
+      "desc": {
+        "idx": 322,
+        "en": "Inflict venom on one target.",
+        "pt": "Inflige Veneno em um alvo."
+      }
+    },
+    {
+      "id": 148,
+      "name": {
+        "idx": 148,
+        "en": "Vengeful Strike",
+        "pt": "Golpe Vingativo"
+      },
+      "desc": {
+        "idx": 323,
+        "en": "Inflict stun on one target.",
+        "pt": "Inflige Atordoar em um alvo."
+      }
+    },
+    {
+      "id": 149,
+      "name": {
+        "idx": 149,
+        "en": "Certain Death",
+        "pt": "Morte Certa"
+      },
+      "desc": {
+        "idx": 324,
+        "en": "Inflict sleep on one target.",
+        "pt": "Inflige Sono em um alvo."
+      }
+    },
+    {
+      "id": 150,
+      "name": null,
+      "desc": {
+        "idx": 325,
+        "en": "Inflict multiple debuffs on group.",
+        "pt": "Inflige várias penalidades em um grupo."
+      }
+    },
+    {
+      "id": 151,
+      "name": null,
+      "desc": {
+        "idx": 326,
+        "en": "Dawn light that binds magic.",
+        "pt": "Luz da aurora que aprisiona a magia."
+      }
+    },
+    {
+      "id": 152,
+      "name": null,
+      "desc": {
+        "idx": 327,
+        "en": "Golden flames that burn a large area.",
+        "pt": "Chamas douradas que queimam uma grande área."
+      }
+    },
+    {
+      "id": 153,
+      "name": null,
+      "desc": {
+        "idx": 328,
+        "en": "Consign target to a swift death.",
+        "pt": "Condena o alvo a uma morte rápida."
+      }
+    },
+    {
+      "id": 154,
+      "name": null,
+      "desc": {
+        "idx": 329,
+        "en": "Bathe target in light, draining its HP.",
+        "pt": "Banha o alvo em luz, drenando seu HP."
+      }
+    },
+    {
+      "id": 155,
+      "name": null,
+      "desc": {
+        "idx": 330,
+        "en": "Bomb that explodes into a sea of fire.",
+        "pt": "Bomba que explode em um mar de fogo."
+      }
+    },
+    {
+      "id": 156,
+      "name": null,
+      "desc": {
+        "idx": 331,
+        "en": "Concussive bomb that explodes in a roar.",
+        "pt": "Bomba de concussão que explode com estrondo."
+      }
+    },
+    {
+      "id": 157,
+      "name": null,
+      "desc": {
+        "idx": 332,
+        "en": "Icy storm that freezes all it touches.",
+        "pt": "Tempestade gélida que congela tudo ao redor."
+      }
+    },
+    {
+      "id": 158,
+      "name": null,
+      "desc": {
+        "idx": 333,
+        "en": "A powerful handmade explosive.",
+        "pt": "Um poderoso explosivo artesanal."
+      }
+    },
+    {
+      "id": 159,
+      "name": null,
+      "desc": {
+        "idx": 334,
+        "en": "Impale target with a tendril of earth.",
+        "pt": "Empala o alvo com uma gavinha de terra."
+      }
+    },
+    {
+      "id": 160,
+      "name": null,
+      "desc": {
+        "idx": 335,
+        "en": "Cursed dust that binds magic.",
+        "pt": "Pó amaldiçoado que aprisiona a magia."
+      }
+    },
+    {
+      "id": 161,
+      "name": null,
+      "desc": {
+        "idx": 336,
+        "en": "Deadly dust that leaves a veil of death.",
+        "pt": "Pó letal que deixa um véu de morte."
+      }
+    },
+    {
+      "id": 162,
+      "name": null,
+      "desc": {
+        "idx": 337,
+        "en": "Beguiling dust that saps its victims.",
+        "pt": "Pó sedutor que drena suas vítimas."
+      }
+    },
+    {
+      "id": 163,
+      "name": null,
+      "desc": {
+        "idx": 338,
+        "en": "A war cry that stuns the enemy.",
+        "pt": "Um grito de guerra que atordoa o inimigo."
+      }
+    },
+    {
+      "id": 164,
+      "name": null,
+      "desc": {
+        "idx": 339,
+        "en": "A war cry that addles the enemy.",
+        "pt": "Um grito de guerra que confunde o inimigo."
+      }
+    },
+    {
+      "id": 165,
+      "name": null,
+      "desc": {
+        "idx": 340,
+        "en": "A war cry that cleanses the enemy.",
+        "pt": "Um grito de guerra que purifica o inimigo."
+      }
+    },
+    {
+      "id": 166,
+      "name": null,
+      "desc": {
+        "idx": 341,
+        "en": "Damage target with a shredding cry.",
+        "pt": "Causa dano ao alvo com um grito cortante."
+      }
+    },
+    {
+      "id": 167,
+      "name": null,
+      "desc": {
+        "idx": 342,
+        "en": "Damage target with a blue shock wave.",
+        "pt": "Causa dano ao alvo com onda de choque azul."
+      }
+    },
+    {
+      "id": 168,
+      "name": null,
+      "desc": {
+        "idx": 343,
+        "en": "Damage target with a red shock wave.",
+        "pt": "Causa dano ao alvo com onda de choque vermelha."
+      }
+    },
+    {
+      "id": 169,
+      "name": null,
+      "desc": {
+        "idx": 344,
+        "en": "Damage target with a black shock wave.",
+        "pt": "Causa dano ao alvo com onda de choque negra."
+      }
+    },
+    {
+      "id": 170,
+      "name": null,
+      "desc": {
+        "idx": 345,
+        "en": "A mournful song that dooms its victims.",
+        "pt": "Uma canção fúnebre que condena suas vítimas."
+      }
+    },
+    {
+      "id": 171,
+      "name": null,
+      "desc": {
+        "idx": 346,
+        "en": "Lance the target with a column of air.",
+        "pt": "Perfura o alvo com uma coluna de ar."
+      }
+    },
+    {
+      "id": 172,
+      "name": null,
+      "desc": {
+        "idx": 347,
+        "en": "Pummel the target with an icy gale.",
+        "pt": "Castiga o alvo com um vendaval gélido."
+      }
+    },
+    {
+      "id": 173,
+      "name": null,
+      "desc": {
+        "idx": 348,
+        "en": "Assail the target with a burning blow.",
+        "pt": "Atinge o alvo com um golpe flamejante."
+      }
+    },
+    {
+      "id": 174,
+      "name": null,
+      "desc": {
+        "idx": 349,
+        "en": "Rush the target head-on.",
+        "pt": "Investe de frente contra o alvo."
+      }
+    }
+  ]
+}

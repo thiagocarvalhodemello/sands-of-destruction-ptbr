@@ -1,0 +1,15 @@
+# ROMs e builds temporários
+*.nds
+*.zip
+build/
+
+# Python cache
+**/__pycache__/
+*.py[cod]
+*.pyo
+
+# Temporários e sistema
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1673 @@
+{
+  "locations_04_6": [
+    {
+      "idx": 1,
+      "en": "Barni",
+      "pt": "Barni"
+    },
+    {
+      "idx": 2,
+      "en": "Barni General Store",
+      "pt": "Loja Geral de Barni"
+    },
+    {
+      "idx": 3,
+      "en": "Agni's Pub",
+      "pt": "Taverna do Agni"
+    },
+    {
+      "idx": 4,
+      "en": "Wharf",
+      "pt": "Cais"
+    },
+    {
+      "idx": 5,
+      "en": "Wharf Arsenal",
+      "pt": "Arsenal do Cais"
+    },
+    {
+      "idx": 6,
+      "en": "Wharf Armorer",
+      "pt": "Armeiro do Cais"
+    },
+    {
+      "idx": 7,
+      "en": "Viteau Azure Square",
+      "pt": "Praça Azul de Viteau"
+    },
+    {
+      "idx": 8,
+      "en": "Viteau Inn",
+      "pt": "Estalagem de Viteau"
+    },
+    {
+      "idx": 9,
+      "en": "Viteau General Store",
+      "pt": "Loja Geral de Viteau"
+    },
+    {
+      "idx": 10,
+      "en": "Viteau Port",
+      "pt": "Porto de Viteau"
+    },
+    {
+      "idx": 11,
+      "en": "Viteau Floating Garden",
+      "pt": "Jardim Flutuante de Viteau"
+    },
+    {
+      "idx": 12,
+      "en": "Viteau Shopping Arcade",
+      "pt": "Galeria Comercial de Viteau"
+    },
+    {
+      "idx": 13,
+      "en": "Viteau Noble Quarter",
+      "pt": "Bairro Nobre de Viteau"
+    },
+    {
+      "idx": 14,
+      "en": "Taupy's Pad",
+      "pt": "Cafofo do Taupy"
+    },
+    {
+      "idx": 15,
+      "en": "Viteau Smithy",
+      "pt": "Forja de Viteau"
+    },
+    {
+      "idx": 16,
+      "en": "Viteau Arsenal",
+      "pt": "Arsenal de Viteau"
+    },
+    {
+      "idx": 17,
+      "en": "Viteau Armorer",
+      "pt": "Armeiro de Viteau"
+    },
+    {
+      "idx": 18,
+      "en": "Lyse Plebeian Quarter",
+      "pt": "Bairro Plebeu de Lyse"
+    },
+    {
+      "idx": 19,
+      "en": "Lyse Arsenal",
+      "pt": "Arsenal de Lyse"
+    },
+    {
+      "idx": 20,
+      "en": "Lyse Armorer",
+      "pt": "Armeiro de Lyse"
+    },
+    {
+      "idx": 21,
+      "en": "Lyse General Store",
+      "pt": "Loja Geral de Lyse"
+    },
+    {
+      "idx": 22,
+      "en": "Lyse Inn",
+      "pt": "Estalagem de Lyse"
+    },
+    {
+      "idx": 23,
+      "en": "Lyse Temple",
+      "pt": "Templo de Lyse"
+    },
+    {
+      "idx": 24,
+      "en": "Academy at Galoa",
+      "pt": "Academia de Galoa"
+    },
+    {
+      "idx": 25,
+      "en": "Galoa Smithy",
+      "pt": "Forja de Galoa"
+    },
+    {
+      "idx": 26,
+      "en": "Galoa General Store",
+      "pt": "Loja Geral de Galoa"
+    },
+    {
+      "idx": 27,
+      "en": "Great Library",
+      "pt": "Grande Biblioteca"
+    },
+    {
+      "idx": 28,
+      "en": "Library Offices",
+      "pt": "Escritórios da Biblioteca"
+    },
+    {
+      "idx": 29,
+      "en": "Mechto Plebeian Quarter",
+      "pt": "Bairro Plebeu de Mechto"
+    },
+    {
+      "idx": 30,
+      "en": "Mechto Inn",
+      "pt": "Estalagem de Mechto"
+    },
+    {
+      "idx": 31,
+      "en": "Mechto General Store",
+      "pt": "Loja Geral de Mechto"
+    },
+    {
+      "idx": 32,
+      "en": "Mechto Smithy",
+      "pt": "Forja de Mechto"
+    },
+    {
+      "idx": 33,
+      "en": "Mechto Arsenal",
+      "pt": "Arsenal de Mechto"
+    },
+    {
+      "idx": 34,
+      "en": "Mechto Armorer",
+      "pt": "Armeiro de Mechto"
+    },
+    {
+      "idx": 35,
+      "en": "Mechto Noble Quarter",
+      "pt": "Bairro Nobre de Mechto"
+    },
+    {
+      "idx": 36,
+      "en": "Valley Crevasse",
+      "pt": "Fenda do Vale"
+    },
+    {
+      "idx": 37,
+      "en": "Valley Ruins",
+      "pt": "Ruínas do Vale"
+    },
+    {
+      "idx": 38,
+      "en": "Caravan",
+      "pt": "Caravana"
+    },
+    {
+      "idx": 39,
+      "en": "Caravan Chief's Cabana",
+      "pt": "Cabana do Chefe da Caravana"
+    },
+    {
+      "idx": 40,
+      "en": "Caravan Armorer",
+      "pt": "Armeiro da Caravana"
+    },
+    {
+      "idx": 41,
+      "en": "Caravan Arsenal",
+      "pt": "Arsenal da Caravana"
+    },
+    {
+      "idx": 42,
+      "en": "Caravan General Store",
+      "pt": "Loja Geral da Caravana"
+    },
+    {
+      "idx": 43,
+      "en": "Mirrorsand Grotto",
+      "pt": "Gruta da Areia Espelhada"
+    },
+    {
+      "idx": 44,
+      "en": "Grotto Depths",
+      "pt": "Profundezas da Gruta"
+    },
+    {
+      "idx": 45,
+      "en": "Zetska Manor",
+      "pt": "Mansão Zetska"
+    },
+    {
+      "idx": 46,
+      "en": "Garden Entrance",
+      "pt": "Entrada do Jardim"
+    },
+    {
+      "idx": 47,
+      "en": "Central Gardens",
+      "pt": "Jardins Centrais"
+    },
+    {
+      "idx": 48,
+      "en": "Irrigation Tunnel",
+      "pt": "Túnel de Irrigação"
+    },
+    {
+      "idx": 49,
+      "en": "West Gardens",
+      "pt": "Jardins do Oeste"
+    },
+    {
+      "idx": 50,
+      "en": "Upper Garden",
+      "pt": "Jardim Superior"
+    },
+    {
+      "idx": 51,
+      "en": "East Gardens",
+      "pt": "Jardins do Leste"
+    },
+    {
+      "idx": 52,
+      "en": "The Secret Garden",
+      "pt": "O Jardim Secreto"
+    },
+    {
+      "idx": 53,
+      "en": "Azure Tower 1F",
+      "pt": "Torre Azul - 1º Andar"
+    },
+    {
+      "idx": 54,
+      "en": "Azure Tower 2F",
+      "pt": "Torre Azul - 2º Andar"
+    },
+    {
+      "idx": 55,
+      "en": "Azure Tower 3F",
+      "pt": "Torre Azul - 3º Andar"
+    },
+    {
+      "idx": 56,
+      "en": "Azure Tower 4F",
+      "pt": "Torre Azul - 4º Andar"
+    },
+    {
+      "idx": 57,
+      "en": "Azure Tower 5F",
+      "pt": "Torre Azul - 5º Andar"
+    },
+    {
+      "idx": 58,
+      "en": "Gaol Perimeter",
+      "pt": "Perímetro da Prisão"
+    },
+    {
+      "idx": 59,
+      "en": "Upper Cellblock 1",
+      "pt": "Bloco de Celas Superior 1"
+    },
+    {
+      "idx": 60,
+      "en": "Middle Cellblock 1",
+      "pt": "Bloco de Celas Central 1"
+    },
+    {
+      "idx": 61,
+      "en": "Lower Cellblock 2",
+      "pt": "Bloco de Celas Inferior 2"
+    },
+    {
+      "idx": 62,
+      "en": "Sky Gaol Moorings",
+      "pt": "Docas da Prisão Celeste"
+    },
+    {
+      "idx": 63,
+      "en": "Upper Cellblock 2",
+      "pt": "Bloco de Celas Superior 2"
+    },
+    {
+      "idx": 64,
+      "en": "Middle Cellblock 2",
+      "pt": "Bloco de Celas Central 2"
+    },
+    {
+      "idx": 65,
+      "en": "Maximum Security",
+      "pt": "Segurança Máxima"
+    },
+    {
+      "idx": 66,
+      "en": "Lower Cellblock 1",
+      "pt": "Bloco de Celas Inferior 1"
+    },
+    {
+      "idx": 67,
+      "en": "The Caring Hand",
+      "pt": "A Mão Solidária"
+    },
+    {
+      "idx": 68,
+      "en": "Hospital Grounds",
+      "pt": "Pátio do Hospital"
+    },
+    {
+      "idx": 69,
+      "en": "Tower of Light 1F",
+      "pt": "Torre da Luz - 1º Andar"
+    },
+    {
+      "idx": 70,
+      "en": "Tower of Light 2F",
+      "pt": "Torre da Luz - 2º Andar"
+    },
+    {
+      "idx": 71,
+      "en": "Tower of Light 3F",
+      "pt": "Torre da Luz - 3º Andar"
+    },
+    {
+      "idx": 72,
+      "en": "Tower of Light 4F",
+      "pt": "Torre da Luz - 4º Andar"
+    },
+    {
+      "idx": 73,
+      "en": "Tower of Light B1",
+      "pt": "Torre da Luz - 1º Subsolo"
+    },
+    {
+      "idx": 74,
+      "en": "Passage of Time",
+      "pt": "Passagem do Tempo"
+    },
+    {
+      "idx": 75,
+      "en": "The 12th Hour",
+      "pt": "A 12ª Hora"
+    },
+    {
+      "idx": 76,
+      "en": "The 2nd Hour",
+      "pt": "A 2ª Hora"
+    },
+    {
+      "idx": 77,
+      "en": "The 3rd Hour",
+      "pt": "A 3ª Hora"
+    },
+    {
+      "idx": 78,
+      "en": "The 4th Hour",
+      "pt": "A 4ª Hora"
+    },
+    {
+      "idx": 79,
+      "en": "The 5th Hour",
+      "pt": "A 5ª Hora"
+    },
+    {
+      "idx": 80,
+      "en": "The 7th Hour",
+      "pt": "A 7ª Hora"
+    },
+    {
+      "idx": 81,
+      "en": "The 8th Hour",
+      "pt": "A 8ª Hora"
+    },
+    {
+      "idx": 82,
+      "en": "The 9th Hour",
+      "pt": "A 9ª Hora"
+    },
+    {
+      "idx": 83,
+      "en": "The 10th Hour",
+      "pt": "A 10ª Hora"
+    },
+    {
+      "idx": 84,
+      "en": "The 11th Hour",
+      "pt": "A 11ª Hora"
+    },
+    {
+      "idx": 85,
+      "en": "The 1st Hour",
+      "pt": "A 1ª Hora"
+    },
+    {
+      "idx": 86,
+      "en": "The 6th Hour",
+      "pt": "A 6ª Hora"
+    },
+    {
+      "idx": 87,
+      "en": "Celestial Timekeep",
+      "pt": "Relógio Celeste"
+    },
+    {
+      "idx": 88,
+      "en": "Tower of Earth 1F",
+      "pt": "Torre da Terra - 1º Andar"
+    },
+    {
+      "idx": 89,
+      "en": "Tower of Earth 2F",
+      "pt": "Torre da Terra - 2º Andar"
+    },
+    {
+      "idx": 90,
+      "en": "Tower of Earth Exterior",
+      "pt": "Torre da Terra - Exterior"
+    },
+    {
+      "idx": 91,
+      "en": "Tower of Earth 3F",
+      "pt": "Torre da Terra - 3º Andar"
+    },
+    {
+      "idx": 92,
+      "en": "Tower of Earth 4F",
+      "pt": "Torre da Terra - 4º Andar"
+    },
+    {
+      "idx": 93,
+      "en": "Fallenmire",
+      "pt": "Pântano Caído"
+    },
+    {
+      "idx": 94,
+      "en": "Undercroft",
+      "pt": "Cripta Subterrânea"
+    },
+    {
+      "idx": 95,
+      "en": "Mire Depths",
+      "pt": "Profundezas do Pântano"
+    },
+    {
+      "idx": 96,
+      "en": "Depths of Memory",
+      "pt": "Profundezas da Memória"
+    },
+    {
+      "idx": 97,
+      "en": "Depths of Memory Inn",
+      "pt": "Profundezas: Estalagem"
+    },
+    {
+      "idx": 98,
+      "en": "Depths of Memory Arsenal",
+      "pt": "Profundezas: Arsenal"
+    },
+    {
+      "idx": 99,
+      "en": "Depths of Memory Armorer",
+      "pt": "Profundezas: Armeiro"
+    },
+    {
+      "idx": 100,
+      "en": "Depths of Memory Store",
+      "pt": "Profundezas: Loja"
+    },
+    {
+      "idx": 101,
+      "en": "Depths of Memory Smithy",
+      "pt": "Profundezas: Forja"
+    },
+    {
+      "idx": 102,
+      "en": "Tower of Wind 1F",
+      "pt": "Torre do Vento - 1º Andar"
+    },
+    {
+      "idx": 103,
+      "en": "Tower of Wind 2F",
+      "pt": "Torre do Vento - 2º Andar"
+    },
+    {
+      "idx": 104,
+      "en": "Tower of Wind 3F",
+      "pt": "Torre do Vento - 3º Andar"
+    },
+    {
+      "idx": 105,
+      "en": "Tower of Wind 4F",
+      "pt": "Torre do Vento - 4º Andar"
+    },
+    {
+      "idx": 106,
+      "en": "Tower of Wind 5F",
+      "pt": "Torre do Vento - 5º Andar"
+    },
+    {
+      "idx": 107,
+      "en": "Zifnir Upper Deck",
+      "pt": "Convés Superior do Zifnir"
+    },
+    {
+      "idx": 108,
+      "en": "Zifnir Lower Deck",
+      "pt": "Convés Inferior do Zifnir"
+    },
+    {
+      "idx": 109,
+      "en": "The Zifnir",
+      "pt": "O Zifnir"
+    },
+    {
+      "idx": 110,
+      "en": "Red Dawn",
+      "pt": "Alvorada Vermelha"
+    },
+    {
+      "idx": 111,
+      "en": "Green Harmony",
+      "pt": "Harmonia Verde"
+    },
+    {
+      "idx": 112,
+      "en": "Violet Dusk",
+      "pt": "Crepúsculo Violeta"
+    },
+    {
+      "idx": 113,
+      "en": "Orange Heart",
+      "pt": "Coração Laranja"
+    },
+    {
+      "idx": 114,
+      "en": "Yellow Genesis",
+      "pt": "Gênese Amarela"
+    },
+    {
+      "idx": 115,
+      "en": "Blue Wisdom",
+      "pt": "Sabedoria Azul"
+    },
+    {
+      "idx": 116,
+      "en": "Indigo Bonds",
+      "pt": "Laços Índigo"
+    },
+    {
+      "idx": 117,
+      "en": "Block 4",
+      "pt": "Bloco 4"
+    },
+    {
+      "idx": 118,
+      "en": "Block 15",
+      "pt": "Bloco 15"
+    },
+    {
+      "idx": 119,
+      "en": "Core Block",
+      "pt": "Bloco Central"
+    },
+    {
+      "idx": 120,
+      "en": "Block 8",
+      "pt": "Bloco 8"
+    },
+    {
+      "idx": 121,
+      "en": "Block 16",
+      "pt": "Bloco 16"
+    },
+    {
+      "idx": 122,
+      "en": "Block 23",
+      "pt": "Bloco 23"
+    },
+    {
+      "idx": 123,
+      "en": "Block 42",
+      "pt": "Bloco 42"
+    },
+    {
+      "idx": 124,
+      "en": "Key Block",
+      "pt": "Bloco-Chave"
+    },
+    {
+      "idx": 125,
+      "en": "The Endless Hall",
+      "pt": "O Salão Infinito"
+    },
+    {
+      "idx": 126,
+      "en": "Chamber of Knights",
+      "pt": "Câmara dos Cavaleiros"
+    },
+    {
+      "idx": 127,
+      "en": "Hall of Illusion",
+      "pt": "Salão da Ilusão"
+    },
+    {
+      "idx": 128,
+      "en": "Sphir Meadows",
+      "pt": "Prados de Sphir"
+    },
+    {
+      "idx": 129,
+      "en": "Albion Greenwood",
+      "pt": "Bosque de Albion"
+    },
+    {
+      "idx": 130,
+      "en": "Tanner Plateau",
+      "pt": "Planalto de Tanner"
+    },
+    {
+      "idx": 131,
+      "en": "Garragis Wastes",
+      "pt": "Ermos de Garragis"
+    }
+  ],
+  "profile_fields_04_13": [
+    {
+      "idx": 0,
+      "en": "Sex   :",
+      "pt": "Sexo  :"
+    },
+    {
+      "idx": 1,
+      "en": "Race  :",
+      "pt": "Raça  :"
+    },
+    {
+      "idx": 2,
+      "en": "Ht.   :",
+      "pt": "Alt.  :"
+    },
+    {
+      "idx": 3,
+      "en": "Age   :",
+      "pt": "Idade :"
+    },
+    {
+      "idx": 4,
+      "en": "Alias :",
+      "pt": "Título:"
+    },
+    {
+      "idx": 5,
+      "en": "Wpn   :",
+      "pt": "Arma  :"
+    },
+    {
+      "idx": 6,
+      "en": "Male",
+      "pt": "Masculino"
+    },
+    {
+      "idx": 7,
+      "en": "Male",
+      "pt": "Masculino"
+    },
+    {
+      "idx": 8,
+      "en": "Female",
+      "pt": "Feminino"
+    },
+    {
+      "idx": 9,
+      "en": "Male",
+      "pt": "Masculino"
+    },
+    {
+      "idx": 10,
+      "en": "Male",
+      "pt": "Masculino"
+    },
+    {
+      "idx": 11,
+      "en": "Female",
+      "pt": "Feminino"
+    },
+    {
+      "idx": 12,
+      "en": "Male",
+      "pt": "Masculino"
+    },
+    {
+      "idx": 13,
+      "en": "Human",
+      "pt": "Humano"
+    },
+    {
+      "idx": 14,
+      "en": "Destruct",
+      "pt": "Destruidor"
+    },
+    {
+      "idx": 15,
+      "en": "Human",
+      "pt": "Humana"
+    },
+    {
+      "idx": 16,
+      "en": "Human",
+      "pt": "Humano"
+    },
+    {
+      "idx": 17,
+      "en": "Half-Blood",
+      "pt": "Meio-Sangue"
+    },
+    {
+      "idx": 18,
+      "en": "Dragonkin",
+      "pt": "Draconiana"
+    },
+    {
+      "idx": 19,
+      "en": "Ursa Minor",
+      "pt": "Ursa Menor"
+    },
+    {
+      "idx": 20,
+      "en": "5'8\"",
+      "pt": "1,73m"
+    },
+    {
+      "idx": 21,
+      "en": "5'8\"",
+      "pt": "1,73m"
+    },
+    {
+      "idx": 22,
+      "en": "5'4\"",
+      "pt": "1,63m"
+    },
+    {
+      "idx": 23,
+      "en": "5'10\"",
+      "pt": "1,78m"
+    },
+    {
+      "idx": 24,
+      "en": "6'0\"",
+      "pt": "1,83m"
+    },
+    {
+      "idx": 25,
+      "en": "5'2\"",
+      "pt": "1,57m"
+    },
+    {
+      "idx": 26,
+      "en": "2'7\"",
+      "pt": "0,79m"
+    },
+    {
+      "idx": 27,
+      "en": "17",
+      "pt": "17"
+    },
+    {
+      "idx": 28,
+      "en": "17",
+      "pt": "17"
+    },
+    {
+      "idx": 29,
+      "en": "16",
+      "pt": "16"
+    },
+    {
+      "idx": 30,
+      "en": "18",
+      "pt": "18"
+    },
+    {
+      "idx": 31,
+      "en": "17",
+      "pt": "17"
+    },
+    {
+      "idx": 32,
+      "en": "300",
+      "pt": "300"
+    },
+    {
+      "idx": 33,
+      "en": "?",
+      "pt": "?"
+    },
+    {
+      "idx": 41,
+      "en": "Daggers",
+      "pt": "Adagas"
+    },
+    {
+      "idx": 42,
+      "en": "Swords",
+      "pt": "Espadas"
+    },
+    {
+      "idx": 43,
+      "en": "Greatswords",
+      "pt": "Espadões"
+    },
+    {
+      "idx": 44,
+      "en": "Whips",
+      "pt": "Chicotes"
+    },
+    {
+      "idx": 45,
+      "en": "Throwing Weapons",
+      "pt": "Armas de Arremesso"
+    },
+    {
+      "idx": 46,
+      "en": "Pistols",
+      "pt": "Pistolas"
+    },
+    {
+      "idx": 47,
+      "en": "Martial Arts",
+      "pt": "Artes Marciais"
+    },
+    {
+      "idx": 48,
+      "en": "Country Boy",
+      "pt": "Garoto do Campo"
+    },
+    {
+      "idx": 49,
+      "en": "Front Rookie",
+      "pt": "Novato da Frente"
+    },
+    {
+      "idx": 50,
+      "en": "Dark Chef",
+      "pt": "Chef Sombrio"
+    },
+    {
+      "idx": 51,
+      "en": "Quickblade",
+      "pt": "Lâmina Veloz"
+    },
+    {
+      "idx": 52,
+      "en": "The Destroyer",
+      "pt": "O Destruidor"
+    },
+    {
+      "idx": 53,
+      "en": "Changer of Fates",
+      "pt": "Moldador de Destinos"
+    },
+    {
+      "idx": 54,
+      "en": "Country Boy",
+      "pt": "Garoto do Campo"
+    },
+    {
+      "idx": 55,
+      "en": "Front Rookie",
+      "pt": "Novato da Frente"
+    },
+    {
+      "idx": 56,
+      "en": "Dark Chef",
+      "pt": "Chef Sombrio"
+    },
+    {
+      "idx": 57,
+      "en": "Quickblade",
+      "pt": "Lâmina Veloz"
+    },
+    {
+      "idx": 58,
+      "en": "The Destroyer",
+      "pt": "O Destruidor"
+    },
+    {
+      "idx": 59,
+      "en": "Changer of Fates",
+      "pt": "Moldador de Destinos"
+    },
+    {
+      "idx": 60,
+      "en": "Scarlet Plague",
+      "pt": "Praga Escarlate"
+    },
+    {
+      "idx": 61,
+      "en": "Scarlet Plague",
+      "pt": "Praga Escarlate"
+    },
+    {
+      "idx": 62,
+      "en": "Sword of Chaos",
+      "pt": "Espada do Caos"
+    },
+    {
+      "idx": 63,
+      "en": "The Baneblade",
+      "pt": "Lâmina da Perdição"
+    },
+    {
+      "idx": 64,
+      "en": "Tyrannical Queen",
+      "pt": "Rainha Tirana"
+    },
+    {
+      "idx": 65,
+      "en": "The Restorer",
+      "pt": "A Restauradora"
+    },
+    {
+      "idx": 66,
+      "en": "Golden Lions 2nd",
+      "pt": "2º dos Leões Dourados"
+    },
+    {
+      "idx": 67,
+      "en": "Lions Outcast",
+      "pt": "Pária dos Leões"
+    },
+    {
+      "idx": 68,
+      "en": "Sandsea Maverick",
+      "pt": "Rebelde do Mar de Areia"
+    },
+    {
+      "idx": 69,
+      "en": "Bloodlash",
+      "pt": "Chicote de Sangue"
+    },
+    {
+      "idx": 70,
+      "en": "Storm of Ruin",
+      "pt": "Tormenta da Ruína"
+    },
+    {
+      "idx": 71,
+      "en": "Hand of Revolution",
+      "pt": "Mão da Revolução"
+    },
+    {
+      "idx": 72,
+      "en": "Committee Soldier",
+      "pt": "Soldado do Comitê"
+    },
+    {
+      "idx": 73,
+      "en": "Committee Traitor",
+      "pt": "Traidor do Comitê"
+    },
+    {
+      "idx": 74,
+      "en": "Lone Assassin",
+      "pt": "Assassino Solitário"
+    },
+    {
+      "idx": 75,
+      "en": "Silverwolf Fang",
+      "pt": "Presa do Lobo Prateado"
+    },
+    {
+      "idx": 76,
+      "en": "Souleater",
+      "pt": "Devorador de Almas"
+    },
+    {
+      "idx": 77,
+      "en": "Truth Seeker",
+      "pt": "Buscador da Verdade"
+    },
+    {
+      "idx": 78,
+      "en": "Mysterious Girl",
+      "pt": "Garota Misteriosa"
+    },
+    {
+      "idx": 79,
+      "en": "Scion of Ruin",
+      "pt": "Herdeira da Ruína"
+    },
+    {
+      "idx": 80,
+      "en": "Ebon Gunmaiden",
+      "pt": "Pistoleira de Ébano"
+    },
+    {
+      "idx": 81,
+      "en": "Dragonmaiden",
+      "pt": "Donzela Dracônica"
+    },
+    {
+      "idx": 82,
+      "en": "Cursed Songstress",
+      "pt": "Cantora Amaldiçoada"
+    },
+    {
+      "idx": 83,
+      "en": "Keeper of Memory",
+      "pt": "Guardiã da Memória"
+    },
+    {
+      "idx": 84,
+      "en": "Crack Bodyguard",
+      "pt": "Guarda-Costas de Elite"
+    },
+    {
+      "idx": 85,
+      "en": "Wandering Warrior",
+      "pt": "Guerreiro Errante"
+    },
+    {
+      "idx": 86,
+      "en": "Bloodied Warrior",
+      "pt": "Guerreiro Ensanguentado"
+    },
+    {
+      "idx": 87,
+      "en": "Cyclopean Wonder",
+      "pt": "Prodígio Ciclópico"
+    },
+    {
+      "idx": 88,
+      "en": "Fist of Abandon",
+      "pt": "Punho Desenfreado"
+    },
+    {
+      "idx": 89,
+      "en": "Master of the Way",
+      "pt": "Mestre do Caminho"
+    },
+    {
+      "idx": 188,
+      "en": "Kyrie",
+      "pt": "Kyrie"
+    },
+    {
+      "idx": 189,
+      "en": "Kyrie 2",
+      "pt": "Kyrie 2"
+    },
+    {
+      "idx": 190,
+      "en": "Morte",
+      "pt": "Morte"
+    },
+    {
+      "idx": 191,
+      "en": "Agan",
+      "pt": "Agan"
+    },
+    {
+      "idx": 192,
+      "en": "Naja",
+      "pt": "Naja"
+    },
+    {
+      "idx": 193,
+      "en": "Rhi'a",
+      "pt": "Rhi'a"
+    },
+    {
+      "idx": 194,
+      "en": "Taupy",
+      "pt": "Taupy"
+    }
+  ],
+  "character_bios_04_13": [
+    {
+      "character": "Kyrie 1 (Barni)",
+      "lines": [
+        {
+          "idx": 90,
+          "en": "A youth from the Hamlet of Barni.",
+          "pt": "Um jovem do Vilarejo de Barni. Apesar de"
+        },
+        {
+          "idx": 91,
+          "en": "Though gentle in demeanor and easily",
+          "pt": "ser gentil e facilmente influenciado"
+        },
+        {
+          "idx": 92,
+          "en": "swayed by others, he holds to his",
+          "pt": "pelos outros, ele sempre cumpre suas"
+        },
+        {
+          "idx": 93,
+          "en": "promises. Kyrie knows little of the",
+          "pt": "promessas. Kyrie sabe muito pouco sobre"
+        },
+        {
+          "idx": 94,
+          "en": "world beyond his village.",
+          "pt": "o mundo além de sua aldeia."
+        }
+      ]
+    },
+    {
+      "character": "Kyrie 2 (Destruct)",
+      "lines": [
+        {
+          "idx": 95,
+          "en": "A youth with the power to destroy the",
+          "pt": "Um jovem com o poder de destruir o"
+        },
+        {
+          "idx": 96,
+          "en": "world--a power whose source is a",
+          "pt": "mundo -- um poder cuja origem é um"
+        },
+        {
+          "idx": 97,
+          "en": "mystery even to him. He has promised",
+          "pt": "mistério até para ele. Ele prometeu a"
+        },
+        {
+          "idx": 98,
+          "en": "Morte he will help her bring ruin to",
+          "pt": "Morte que a ajudará a trazer ruína ao"
+        },
+        {
+          "idx": 99,
+          "en": "the world.",
+          "pt": "mundo."
+        }
+      ]
+    },
+    {
+      "character": "Kyrie 3 (Reborn)",
+      "lines": [
+        {
+          "idx": 100,
+          "en": "Resurrected by the power of the Crimson",
+          "pt": "Ressuscitado pelo poder do Sol Carmesim,"
+        },
+        {
+          "idx": 101,
+          "en": "Sun, Kyrie has turned from his destiny",
+          "pt": "Kyrie deu as costas ao seu destino de"
+        },
+        {
+          "idx": 102,
+          "en": "to destroy the world as the Destruct,",
+          "pt": "destruir o mundo como o Destruidor,"
+        },
+        {
+          "idx": 103,
+          "en": "choosing instead to help it be reborn.",
+          "pt": "escolhendo ajudá-lo a renascer."
+        }
+      ]
+    },
+    {
+      "character": "Morte 1 (Front)",
+      "lines": [
+        {
+          "idx": 104,
+          "en": "A young woman who wants to end the",
+          "pt": "Uma jovem que quer acabar com o mundo."
+        },
+        {
+          "idx": 105,
+          "en": "world. Born of the Sand Tribe, nomads of",
+          "pt": "Nascida na Tribo da Areia, nômades do"
+        },
+        {
+          "idx": 106,
+          "en": "the Sandsea, Morte goes by many names,",
+          "pt": "Mar de Areia, Morte usa vários nomes,"
+        },
+        {
+          "idx": 107,
+          "en": "all of which carry a heavy bounty for",
+          "pt": "todos com altas recompensas por seus"
+        },
+        {
+          "idx": 108,
+          "en": "her work with the World Annihilation",
+          "pt": "atos na Frente de Aniquilação Mundial."
+        },
+        {
+          "idx": 109,
+          "en": "Front. She is fearless, and fond of",
+          "pt": "Ela é destemida e adora investir de"
+        },
+        {
+          "idx": 110,
+          "en": "charging headlong into battle.",
+          "pt": "cabeça na batalha."
+        }
+      ]
+    },
+    {
+      "character": "Morte 2 (Heartbroken)",
+      "lines": [
+        {
+          "idx": 111,
+          "en": "A heartbroken young woman who had",
+          "pt": "Uma jovem de coração partido que buscava"
+        },
+        {
+          "idx": 112,
+          "en": "sought to end the world until hearing",
+          "pt": "o fim do mundo até ouvir as últimas"
+        },
+        {
+          "idx": 113,
+          "en": "Kyrie's dying words. It was not until",
+          "pt": "palavras de Kyrie. Só após a morte dele"
+        },
+        {
+          "idx": 114,
+          "en": "his death that Morte realized how much",
+          "pt": "Morte percebeu o quanto Kyrie havia se"
+        },
+        {
+          "idx": 115,
+          "en": "Kyrie had come to mean to her. She has",
+          "pt": "tornado importante para ela. Assim,"
+        },
+        {
+          "idx": 116,
+          "en": "taken up her sword once more to seek",
+          "pt": "empunhou sua espada outra vez para"
+        },
+        {
+          "idx": 117,
+          "en": "out some way to bring him back.",
+          "pt": "buscar um meio de trazê-lo de volta."
+        }
+      ]
+    },
+    {
+      "character": "Morte 3 (Reborn)",
+      "lines": [
+        {
+          "idx": 119,
+          "en": "A young woman who wants to see the",
+          "pt": "Uma jovem que deseja ver o mundo"
+        },
+        {
+          "idx": 120,
+          "en": "world reborn, not destroyed. Morte",
+          "pt": "renascer, e não destruído. Morte segue"
+        },
+        {
+          "idx": 121,
+          "en": "follows her heart, and Kyrie is never",
+          "pt": "seu coração, e Kyrie nunca se afasta"
+        },
+        {
+          "idx": 122,
+          "en": "far from her side. He is more dear to",
+          "pt": "dela. Ele é mais importante para ela"
+        },
+        {
+          "idx": 123,
+          "en": "her than any other, though she seldom",
+          "pt": "do que qualquer outra pessoa, embora"
+        },
+        {
+          "idx": 124,
+          "en": "shows it.",
+          "pt": "ela raramente demonstre."
+        }
+      ]
+    },
+    {
+      "character": "Agan 1 (Golden Lions)",
+      "lines": [
+        {
+          "idx": 125,
+          "en": "A youth of the Sand Tribe and Morte's",
+          "pt": "Um jovem da Tribo da Areia e amigo de"
+        },
+        {
+          "idx": 126,
+          "en": "childhood friend. No one draws the",
+          "pt": "infância de Morte. Ninguém fica com a"
+        },
+        {
+          "idx": 127,
+          "en": "proverbial short straw as often as Agan,",
+          "pt": "pior parte tanto quanto Agan, mas ele"
+        },
+        {
+          "idx": 128,
+          "en": "but he has learned to accept his lot in",
+          "pt": "aprendeu a aceitar sua sina. Ele é o"
+        },
+        {
+          "idx": 129,
+          "en": "life. He is second in command of the",
+          "pt": "segundo em comando dos Leões Dourados,"
+        },
+        {
+          "idx": 130,
+          "en": "Golden Lions, a human resistance group",
+          "pt": "um grupo de resistência humana que"
+        },
+        {
+          "idx": 131,
+          "en": "fighting the ferals.",
+          "pt": "combate os ferais."
+        }
+      ]
+    },
+    {
+      "character": "Agan 2 (Betrayal)",
+      "lines": [
+        {
+          "idx": 132,
+          "en": "A youth of the Sand Tribe and Morte's",
+          "pt": "Um jovem da Tribo da Areia e amigo de"
+        },
+        {
+          "idx": 133,
+          "en": "childhood friend. Agan long harbored",
+          "pt": "infância de Morte. Agan há muito tinha"
+        },
+        {
+          "idx": 134,
+          "en": "doubts about the Golden Lions, but it",
+          "pt": "dúvidas sobre os Leões Dourados, mas"
+        },
+        {
+          "idx": 135,
+          "en": "took a member's betrayal to push him",
+          "pt": "a traição de um membro foi a gota"
+        },
+        {
+          "idx": 136,
+          "en": "over the edge. Despite his reluctance,",
+          "pt": "d'água. Apesar de sua relutância, ele"
+        },
+        {
+          "idx": 137,
+          "en": "he has become a de facto member of the",
+          "pt": "se tornou membro de fato da Frente de"
+        },
+        {
+          "idx": 138,
+          "en": "World Annihilation Front.",
+          "pt": "Aniquilação Mundial."
+        }
+      ]
+    },
+    {
+      "character": "Agan 3 (Struggle)",
+      "lines": [
+        {
+          "idx": 139,
+          "en": "A youth of the Sand Tribe and Morte's",
+          "pt": "Um jovem da Tribo da Areia e amigo de"
+        },
+        {
+          "idx": 140,
+          "en": "childhood friend. Abiding by Kyrie and",
+          "pt": "infância de Morte. Seguindo os desejos"
+        },
+        {
+          "idx": 141,
+          "en": "Morte's wishes, he has joined their",
+          "pt": "de Kyrie e Morte, juntou-se à luta"
+        },
+        {
+          "idx": 142,
+          "en": "struggle for a new world, but his own",
+          "pt": "deles por um novo mundo, mas seu real"
+        },
+        {
+          "idx": 143,
+          "en": "motive is to ensure they don't end up",
+          "pt": "motivo é garantir que não acabem"
+        },
+        {
+          "idx": 144,
+          "en": "doing more harm than good.",
+          "pt": "fazendo mais mal do que bem."
+        }
+      ]
+    },
+    {
+      "character": "Naja 1 (Doubt)",
+      "lines": [
+        {
+          "idx": 145,
+          "en": "The half-blood offspring of a silverwolf",
+          "pt": "Um meio-sangue, filho de um lobo"
+        },
+        {
+          "idx": 146,
+          "en": "and a human. Naja vowed to defend order",
+          "pt": "prateado e uma humana. Naja jurou"
+        },
+        {
+          "idx": 147,
+          "en": "in the name of his deceased mother, but",
+          "pt": "defender a ordem em nome de sua falecida"
+        },
+        {
+          "idx": 148,
+          "en": "after slaying Kyrie he began to doubt",
+          "pt": "mãe, mas após matar Kyrie passou a"
+        },
+        {
+          "idx": 149,
+          "en": "his actions, and now he seeks to know",
+          "pt": "duvidar de seus atos e agora busca"
+        },
+        {
+          "idx": 150,
+          "en": "whether he has acted rightly.",
+          "pt": "saber se agiu da forma certa."
+        }
+      ]
+    },
+    {
+      "character": "Naja 2 (Joined)",
+      "lines": [
+        {
+          "idx": 151,
+          "en": "The half-blood offspring of a silverwolf",
+          "pt": "Um meio-sangue, filho de um lobo"
+        },
+        {
+          "idx": 152,
+          "en": "and a human. Naja believes the new world",
+          "pt": "prateado e uma humana. Naja crê que o"
+        },
+        {
+          "idx": 153,
+          "en": "sought by Kyrie and Morte holds the",
+          "pt": "novo mundo buscado por Kyrie e Morte"
+        },
+        {
+          "idx": 154,
+          "en": "peace for which his mother longed,",
+          "pt": "guarda a paz que sua mãe tanto almejou,"
+        },
+        {
+          "idx": 155,
+          "en": "but after joining them he is taken",
+          "pt": "mas, após unir-se a eles, espanta-se"
+        },
+        {
+          "idx": 156,
+          "en": "aback by Morte's irrational and",
+          "pt": "com o comportamento irracional e"
+        },
+        {
+          "idx": 157,
+          "en": "unpredictable behavior.",
+          "pt": "imprevisível de Morte."
+        }
+      ]
+    },
+    {
+      "character": "Rhi'a 1 (Dragonkin)",
+      "lines": [
+        {
+          "idx": 158,
+          "en": "A woman of the dragonkin. Rhi'a can",
+          "pt": "Uma mulher draconiana. Rhi'a consegue"
+        },
+        {
+          "idx": 159,
+          "en": "glimpse the future and is prone to",
+          "pt": "vislumbrar o futuro e tende a ter"
+        },
+        {
+          "idx": 160,
+          "en": "cryptic words and deeds.",
+          "pt": "palavras e ações enigmáticas."
+        }
+      ]
+    },
+    {
+      "character": "Rhi'a 2 (Joined)",
+      "lines": [
+        {
+          "idx": 161,
+          "en": "A woman of the dragonkin. Rhi'a has a",
+          "pt": "Uma mulher draconiana. Rhi'a nutre"
+        },
+        {
+          "idx": 162,
+          "en": "keen interest in Kyrie and Morte, who",
+          "pt": "grande interesse por Kyrie e Morte, que"
+        },
+        {
+          "idx": 163,
+          "en": "have upset the future she has foreseen.",
+          "pt": "mudaram o futuro que ela havia previsto."
+        },
+        {
+          "idx": 164,
+          "en": "Though dragonkin generally take the role",
+          "pt": "Embora draconianos em geral atuem como"
+        },
+        {
+          "idx": 165,
+          "en": "of neutral arbiters, Rhi'a did not",
+          "pt": "árbitros neutros, Rhi'a não hesitou em"
+        },
+        {
+          "idx": 166,
+          "en": "hesitate to join Kyrie and Morte on",
+          "pt": "se juntar a Kyrie e Morte na jornada"
+        },
+        {
+          "idx": 167,
+          "en": "their quest to revive the world.",
+          "pt": "para reviver o mundo."
+        }
+      ]
+    },
+    {
+      "character": "Taupy 1 (Bounty Hunter)",
+      "lines": [
+        {
+          "idx": 168,
+          "en": "A skilled martial artist and bounty",
+          "pt": "Um hábil artista marcial e caçador de"
+        },
+        {
+          "idx": 169,
+          "en": "hunter. Taupy is a consummate",
+          "pt": "recompensas. Taupy é um profissional"
+        },
+        {
+          "idx": 170,
+          "en": "professional, and once he accepts a job,",
+          "pt": "exemplar: quando aceita um serviço, ele"
+        },
+        {
+          "idx": 171,
+          "en": "he sees that it gets done. This hard-",
+          "pt": "garante que seja feito. Esse Ursa Menor"
+        },
+        {
+          "idx": 172,
+          "en": "boiled Ursa Minor has only one softness,",
+          "pt": "durão só tem um ponto fraco: sua amada"
+        },
+        {
+          "idx": 173,
+          "en": "his sweetheart named Muffy.",
+          "pt": "chamada Muffy."
+        }
+      ]
+    },
+    {
+      "character": "Taupy 2 (Front)",
+      "lines": [
+        {
+          "idx": 174,
+          "en": "This hard-boiled Ursa Minor has taken",
+          "pt": "Esse Ursa Menor durão simpatizou com"
+        },
+        {
+          "idx": 175,
+          "en": "a liking to Kyrie, going so far as to",
+          "pt": "Kyrie, a ponto de se unir a ele na"
+        },
+        {
+          "idx": 176,
+          "en": "join him in the World Annihilation",
+          "pt": "Frente de Aniquilação Mundial. Taupy"
+        },
+        {
+          "idx": 177,
+          "en": "Front. Taupy doesn't give a second",
+          "pt": "não dá a mínima para a retaliação que"
+        },
+        {
+          "idx": 178,
+          "en": "thought to the retribution he may face",
+          "pt": "pode sofrer do Comitê de Salvação por"
+        },
+        {
+          "idx": 179,
+          "en": "from the Salvation Committee for his",
+          "pt": "seus atos. Ele preza a honra acima de"
+        },
+        {
+          "idx": 180,
+          "en": "actions. He values honor above all else.",
+          "pt": "tudo."
+        }
+      ]
+    },
+    {
+      "character": "Taupy 3 (Loyal)",
+      "lines": [
+        {
+          "idx": 181,
+          "en": "This hard-boiled Ursa Minor never leaves",
+          "pt": "Esse Ursa Menor durão nunca sai do lado"
+        },
+        {
+          "idx": 182,
+          "en": "Kyrie's side. Taupy will back Kyrie in",
+          "pt": "de Kyrie. Taupy o apoia em tudo, mesmo"
+        },
+        {
+          "idx": 183,
+          "en": "anything, even if it means making",
+          "pt": "que isso signifique ter os Lordes das"
+        },
+        {
+          "idx": 184,
+          "en": "enemies of the beastlords or the Primal",
+          "pt": "Feras ou os próprios Lordes Primais como"
+        },
+        {
+          "idx": 185,
+          "en": "Lords themselves. All it takes is one",
+          "pt": "inimigos. Basta apenas uma palavra"
+        },
+        {
+          "idx": 186,
+          "en": "word from \"The Kid.\"",
+          "pt": "do \"Garoto\"."
+        }
+      ]
+    }
+  ]
+}
