@@ -6,7 +6,9 @@ import os
 import struct
 import ndspy.rom
 
+from tools.arm9_patch import patch_arm9, verify_arm9_patched
 from tools.iear import IearArchive
+from tools.menu_gfx import PATCHED_MENU_TARGETS, export_menu_previews, patch_all_menus
 from tools.nftr import NftrFont, patch_03_fonts
 from tools.text_formats import (
     FormatATable,
@@ -166,12 +168,36 @@ def main() -> None:
     rom.files[fid_nc] = patch_nc_player(nc_orig, nc_rep)
     print(f"NC_player.str: patched {len(nc_rep)} slots ({linked_count} auto-linked from 04.iear)")
 
+    # 6. Patch ARM9 (CP1252 unsigned char handling + bypass Shift-JIS lead-byte trap)
+    rom.arm9 = patch_arm9(bytes(rom.arm9))
+    print("ARM9: applied 13 CP1252 / unsigned-char patches")
+
+    # 7. Patch menu graphics (25, 27, 37, 38, 39, 41, 43, 44, 47, 49 .iear)
+    patch_all_menus(rom)
+    print("Menus: translated 20 NCBR/NCGR menu graphics across 10 archives")
+
     rom.saveToFile(PATCHED_ROM)
     print(f"Saved patched ROM to {PATCHED_ROM}")
 
-    # 6. Post-build verification on reloaded ROM
+    # Export side-by-side menu preview PNGs
+    clean_rom = ndspy.rom.NintendoDSRom.fromFile(CLEAN_ROM)
+    export_menu_previews(clean_rom, rom, out_dir=os.path.join("build", "menu_preview"))
+
+    # 8. Post-build verification on reloaded ROM
     verify_rom = ndspy.rom.NintendoDSRom.fromFile(PATCHED_ROM)
-    z_orig = bytes(ndspy.rom.NintendoDSRom.fromFile(CLEAN_ROM).files[rom.filenames.idOf("data/z.iefs")])
+    verify_arm9_patched(bytes(verify_rom.arm9))
+
+    for ar_name, g_idx, _, _ in PATCHED_MENU_TARGETS:
+        fid_m = verify_rom.filenames.idOf(ar_name)
+        ar_m_new = IearArchive.from_bytes(bytes(verify_rom.files[fid_m]))
+        ar_m_old = IearArchive.from_bytes(bytes(clean_rom.files[fid_m]))
+        p_new = ar_m_new.entries[g_idx].payload
+        p_old = ar_m_old.entries[g_idx].payload
+        assert len(p_new) == len(p_old), f"{ar_name}[{g_idx}] size changed"
+        assert p_new != p_old, f"{ar_name}[{g_idx}] was not modified"
+        assert p_new[:4] == b"RGCN" and b"RAHC" in p_new, f"{ar_name}[{g_idx}] invalid NCGR/NCBR header"
+
+    z_orig = bytes(clean_rom.files[rom.filenames.idOf("data/z.iefs")])
     z_new = bytes(verify_rom.files[verify_rom.filenames.idOf("data/z.iefs")])
     assert z_orig == z_new
 

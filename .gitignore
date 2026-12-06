@@ -1,7 +1,12 @@
-# ROMs e builds temporários
+# ROMs, saves e builds temporários
 *.nds
+*.sav
 *.zip
 build/
+
+# Capturas locais de análise
+Screenshot_*.png
+menu.png
 
 # Python cache
 **/__pycache__/
