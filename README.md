@@ -4,8 +4,9 @@
 - **Plataforma:** Nintendo DS
 - **ID do Jogo:** `YSLE` (`SANDSOFDESTR`)
 - **Idioma:** Português Brasileiro (`pt-BR`)
-- **Versão do Patch:** `1.1`
-- **Arquivo de Patch:** `Sands of Destruction (USA) [pt-BR].xdelta` (`190.346` bytes)
+- **Versão do Patch:** `Final (revisão completa)`
+- **Arquivo de Patch:** `sands_of_destruction_ptbr_final.xdelta` (`1.218.635` bytes)
+- **Crédito:** Traduções: TheNobre (tela de título e banner do DS)
 
 ---
 
@@ -29,6 +30,20 @@ Todo o texto jogável da versão americana foi traduzido para o português brasi
 
 **Total validado:** `9.234` entradas de tradução verificadas (`0` erros de codificação, tags de controle ou largura de caixa de diálogo).
 
+### Revisão final
+
+Sobre a tradução de texto, a revisão final fez uma auditoria completa da ROM e corrigiu/completou o restante:
+
+- **Texto faltante corrigido:** 321 slots de `ParameterData/NC_player.str` (incluindo "Special Attack" → "Ataque Especial" e 13 descrições que estavam em japonês na ROM USA) e 135 textos de debug em `data/04.iear`.
+- **Crash do Customizar corrigido:** a tela travava ao abrir na tradução anterior; agora abre normalmente, com os rótulos em português (ATQ/PRE/ACERT./ENCAD./HABIL./BÔNUS/POD/NÍVEL/CADEIA/TRAÇO).
+- **429 subarquivos gráficos redesenhados** em fonte legível: tela de título com o crédito "Traduções: TheNobre", menu principal, Grupo, Inventário, Customizar, Opções, HUD, loja completa (Comprar/Vender/Sair centralizados e abas do Vender — Tudo/Itens/Armas/Armaduras/Materiais), tela de Resultado/Espólios ("MÁX. COMB. 01 VEZES", PRÓX.), FIM DE JOGO e a pílula "B Voltar".
+- **398 placas de locais** traduzidas mantendo fundo, caixa e ícone originais — só o texto muda.
+- **Menu Wi-Fi/sem fio traduzido** (estava em japonês): Sim/Não/Confirmar/Excluir/Voltar, Batalha Sem Fio, Batalha Wi-Fi, Criar Grupo, Participar, Lista de Amigos, Registrar Código etc.
+- **Palavras de batalha em português:** CADEIA, BLOQUEIO, ESQUIVA, CRÍTICO, ATRASO, FUGIR, VOANDO, ERROU, BOM!, LEGAL!!, ÓTIMO!!!, EXCELENTE!!!! e VEZES (no lugar de HIT/HITS).
+- **Créditos finais com os cargos em português** (69 cargos).
+- **Cena final legendada em pt-BR** com o áudio original preservado — é o único dos 8 vídeos do jogo que tem fala; os demais não têm fala nem texto para legendar.
+- **Banner do DS** com "Sands of Destruction / Tradução PT-BR / Traduções: TheNobre", mantendo o ícone original.
+
 ### Fontes NFTR Modificadas (`data/03.iear`)
 - `03.iear[1]` (`5x9`, 1bpp), `03.iear[2]` (`4x9`, 1bpp) e `03.iear[3]` (`5x11`, 1bpp):
   - Codificação ajustada/mantida em **CP1252** (`encoding = 3`) usando o leitor nativo `NNSi_G2dGetCharCodeCP1252` da NITRO-SDK.
@@ -38,7 +53,7 @@ Todo o texto jogável da versão americana foi traduzido para o português brasi
 
 ## Verificação de Arquivos (Checksums)
 
-Certifique-se de aplicar o patch **somente** sobre uma ROM limpa americana (`Sands of Destruction (USA).nds`) com os hashes abaixo:
+Certifique-se de aplicar o patch **somente** sobre uma ROM limpa americana (`Sands of Destruction (USA).nds`) com os hashes abaixo. O patch recusa ROM errada ou já traduzida.
 
 ### ROM Original (`Sands of Destruction (USA).nds`)
 - **Tamanho:** `268.435.456` bytes (256 MiB)
@@ -47,19 +62,19 @@ Certifique-se de aplicar o patch **somente** sobre uma ROM limpa americana (`San
 - **SHA-1:** `6cd068f364eb235d7e2462bd5043c914ca5dd0e6`
 - **SHA-256:** `6bdcd33fbe2b3c09b6fdc8d1c9025d8e4ff28fd66ed323b01e52fa02652117eb`
 
-### Patch (`Sands of Destruction (USA) [pt-BR].xdelta`)
-- **Tamanho:** `190.346` bytes
-- **CRC32:** `68dd2f49`
-- **MD5:** `8b040eded5bdd2fe2aa6b33f3886ba44`
-- **SHA-1:** `3ac5f737b976cbc02d7f0d6b9c538942009dcbb8`
-- **SHA-256:** `d566d7b5f4ef7190941264d1ce45cb3da15235d49cb24f810e8e2d76a20bde99`
+### Patch (`sands_of_destruction_ptbr_final.xdelta`)
+- **Tamanho:** `1.218.635` bytes
+- **CRC32:** `29c4ddd8`
+- **MD5:** `85fb8acada888b67a4afffcb470c48f8`
+- **SHA-1:** `bc5fb8b1eb34b3181c52dd42528f83837b1c2d03`
+- **SHA-256:** `d5f4e8cf5b994d71f1435ed863ea96083c9856b169a987f3e8bd60c3ac36aa50`
 
 ### ROM Aplicada (Resultado Esperado)
-- **Tamanho:** `232.867.464` bytes
-- **CRC32:** `4345cdd8`
-- **MD5:** `e4c9a7e6ea3122c8fbdf1a6d0fedb406`
-- **SHA-1:** `48b574cb1569e45038316d616f5d9656b34cdbe1`
-- **SHA-256:** `94d37d79e0ec030b5c0b14daf1ae2d747ed6ff6e8658baeef7b5b58c4c8fd882`
+- **Tamanho:** `232.834.028` bytes
+- **CRC32:** `15b145d2`
+- **MD5:** `a8c1dac84332bd07e06ad3823ab0efae`
+- **SHA-1:** `9b70b2ba9963bd4dff2e7e5e1f9146f01eb8267b`
+- **SHA-256:** `3b85c0a69380b4795bb6b67b06db46f4d84aade7095a547b8d8b21b48782a9a8`
 
 ---
 
@@ -68,7 +83,7 @@ Certifique-se de aplicar o patch **somente** sobre uma ROM limpa americana (`San
 ### Opção 1: Delta Patcher (Windows / Linux / macOS — Interface Gráfica)
 1. Baixe o **Delta Patcher** (ou **xdelta UI**).
 2. Em **Original file**, selecione a ROM limpa `Sands of Destruction (USA).nds`.
-3. Em **XDelta patch**, selecione `Sands of Destruction (USA) [pt-BR].xdelta`.
+3. Em **XDelta patch**, selecione `sands_of_destruction_ptbr_final.xdelta`.
 4. Clique em **Apply patch** e aguarde a mensagem de conclusão.
 5. Abra a ROM gerada no seu emulador (melonDS, DeSmuME) ou flashcard.
 
@@ -76,7 +91,7 @@ Certifique-se de aplicar o patch **somente** sobre uma ROM limpa americana (`San
 No Windows (PowerShell/CMD), Linux ou macOS com `xdelta3` instalado:
 
 ```bash
-xdelta3 -d -s "Sands of Destruction (USA).nds" "Sands of Destruction (USA) [pt-BR].xdelta" "Sands of Destruction (pt-BR).nds"
+xdelta3 -d -s "Sands of Destruction (USA).nds" "sands_of_destruction_ptbr_final.xdelta" "Sands of Destruction (pt-BR).nds"
 ```
 
 ---
@@ -90,7 +105,7 @@ Todo o projeto pode ser validado e reconstruído a partir dos arquivos JSON em `
 - `tools/text_formats.py` — parsers/serializadores para os 5 formatos de texto da ROM (Formato A, Formato B com tags e pesos de comprimento, listas terminadas em nulo, slots de 64 bytes em `NC_player.str` e strings in-place do `Overlay 2`).
 - `tools/extract.py` — extração completa dos textos da ROM original para `translation/`.
 - `tools/arm9_patch.py` — aplica 13 patches binários no `ARM9` para desativar o parser Shift-JIS de 2 bytes, usar `ldrb` sem sinal nas rotinas de medição/renderização de texto e inicializar a fonte em CP1252.
-- `tools/menu_gfx.py` — traduz os gráficos de menus (`NCBR`/`NCGR` 4bpp) nos arquivos `data/25.iear`, `27.iear`, `37.iear`, `38.iear`, `39.iear`, `41.iear`, `43.iear`, `44.iear`, `47.iear` e `49.iear` (Tela Título, Opções, Menu Principal, Botões, Inventário, Lojas/Pousada/Ferreiro, Salvar/Carregar, Game Over, Customização e Frases).
+- `tools/menu_gfx.py` — traduz os gráficos de menus (`NCBR`/`NCGR` 4bpp) nos arquivos `data/25.iear`, `27.iear`, `37.iear`, `38.iear`, `39.iear`, `41.iear`, `43.iear`, `44.iear`, `47.iear` e `49.iear` (Tela Título, Opções, Menu Principal, Botões, Inventário, Lojas/Pousada/Ferreiro, Salvar/Carregar, Game Over, Customização e Frases). Na revisão final, os gráficos foram redesenhados em fonte legível em 20 arquivos `.iear` (429 subarquivos, incluindo as 398 placas de locais, o menu Wi-Fi, as palavras de batalha e os cargos dos créditos), a cena final (`movie/m03U.mods`) foi legendada com o áudio original preservado e o banner do DS ganhou o crédito da tradução.
 - `tools/validate.py` — validador automático de cobertura, CP1252, mapa de glifos NFTR, integridade de tags (`{STR0}`, `{NUM0}`, `{NUM1}`, `{C*}`, `{/C}`), quebras `\r\n`, limite de 3 linhas / 30 caracteres e largura máxima de `180 px` na fonte `5x11`.
 - `tools/build.py` — constrói `build/Sands of Destruction (pt-BR).nds`, gera previews em `build/menu_preview/` e valida o `ARM9`, menus e dados recarregados.
 
@@ -105,6 +120,12 @@ python -m tools.build
 
 ## Limitações Conhecidas
 
-- **Vídeos pré-renderizados (`.mods`) e áudios dublados (`.sad`):** permanecem em inglês.
-- **Gráficos com texto embutido (`NCGR`/`NCBR`):** os menus principais, opções, botões, inventário, lojas, telas de salvar/carregar e game over foram traduzidos para pt-BR; logotipos da tela título (`Sands of Destruction`) e gráficos exclusivos do modo multiplayer/Wi-Fi (`data/08.iear`) ou efeitos de batalha (`CRITICAL`, `GOOD!`, etc.) mantêm a arte original.
-- **Siglas de interface (`HP`, `SP`, `BP`, `CP`, `EXP`, `LV`, `STR`, `VIT`, `AGI`, `WIS`, `ATK`, `DEF`, `SATK`, `G`):** mantidas em consonância com os ícones e rótulos gráficos originais do jogo.
+- **Vídeos pré-renderizados (`.mods`):** a cena final, único vídeo com fala, está legendada em pt-BR com o áudio original preservado; os outros 7 vídeos não têm fala nem texto para legendar. As vozes originais do jogo foram mantidas.
+- **"LV.UP!"** sobre os números na tela de Resultado é do original e foi mantido.
+- **Customizar:** o acento de NÍVEL/BÔNUS corta na janela da tela (lê NIVEL/BONUS) e algumas sub-abas/categorias em japonês seguem como estavam.
+- **Legenda da cena final:** a fala da Morte ficou fiel ao áudio ("Nosso mundo...") e "Acta est fabula" foi mantido em latim, como no original.
+- **Siglas de interface (`HP`, `SP`, `BP`, `CP`, `EXP`, `LV`, `G`):** mantidas em consonância com os ícones e rótulos gráficos originais do jogo. Os atributos foram adaptados (FOR/VIT/AGI/SAB e ATQ/DEF/PRE/EVA).
+
+---
+
+**Traduções: TheNobre**
