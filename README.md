@@ -129,3 +129,6 @@ python -m tools.build
 ---
 
 **Traduções: TheNobre**
+
+<img width="1280" height="720" alt="sands_of_destruction_banner_ptbr" src="https://github.com/user-attachments/assets/f29496ce-5a7b-452f-ae3b-84ade0f9006f" />
+
